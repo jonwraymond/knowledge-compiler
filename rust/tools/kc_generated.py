@@ -99,20 +99,6 @@ def patch_shim(text: str) -> str:
     return text
 
 
-def patch_driver(text: str) -> str:
-    if "from pathlib import Path\n" not in text:
-        text = replace_once(text, "import time\n", "import time\nfrom pathlib import Path\n", "driver pathlib import")
-    if 'return {"$path": str(v)}' not in text:
-        text = replace_once(text, '    return {"$repr": type(v).__name__}\n',
-                            '    if isinstance(v, Path):\n        return {"$path": str(v)}\n    return {"$repr": type(v).__name__}\n',
-                            "driver Path encoding")
-    if "return Path(inner)" not in text:
-        text = replace_once(text, '        if key == "$bytes":\n            return bytes(inner)\n',
-                            '        if key == "$bytes":\n            return bytes(inner)\n        if key == "$path":\n            return Path(inner)\n',
-                            "driver Path decoding")
-    return text
-
-
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="verify without writing")
@@ -120,11 +106,9 @@ def main() -> None:
     args = parser.parse_args()
     pyconv = args.crate / "src/pyconv.rs"
     shim = args.crate / "python/log_tool_failure_rs/__init__.py"
-    driver = args.crate / ".rust-anything/driver.py"
     updates = {
         pyconv: patch_pyconv(pyconv.read_text()),
         shim: patch_shim(shim.read_text()),
-        driver: patch_driver(driver.read_text()),
     }
     for path in (shim,):
         text = updates[path]
