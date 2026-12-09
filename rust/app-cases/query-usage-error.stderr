@@ -1,0 +1,5 @@
+usage: vault_query.py [-h] [--vault VAULT] [--limit LIMIT] [--include-raw]
+                      [--federated] [--patterns-path PATTERNS_PATH]
+                      [--check-duplicate] [--json]
+                      [query]
+vault_query.py: error: unrecognized arguments: --nope

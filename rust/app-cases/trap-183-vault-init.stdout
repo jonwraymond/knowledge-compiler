@@ -1,0 +1,14 @@
+🚀 OKF v0.3 Knowledge Compiler Vault initialized at: [CWD]/日本語
+
+📁 Created Directory Hierarchy:
+  ├── raw/               (Immutable sources)
+  │   └── assets/        (Extracted diagrams & raster media)
+  ├── wiki/              (Structured knowledge graph)
+  │   ├── sources/       (Distilled source summaries)
+  │   ├── entities/      (Account, tool, product dossiers)
+  │   ├── concepts/      (Architectural deep-dives)
+  │   └── synthesis/     (Cross-cutting analyses)
+  ├── bases/             (Native Obsidian .base dynamic views)
+  ├── GEMINI.md          (Vault schema & compiler protocol)
+  ├── index.md           (Master catalog index)
+  └── log.md             (Chronological audit log)

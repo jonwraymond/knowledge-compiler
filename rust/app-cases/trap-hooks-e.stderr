@@ -1,0 +1,6 @@
+usage: vault-hooks [-h] [--hooks {all,sync,wikiskill}]
+                   [--scope {auto,plugin,user,workspace}]
+                   [--plugin-dir PLUGIN_DIR] [--config-dir CONFIG_DIR]
+                   [--vault VAULT] [--json]
+                   {status,enable,disable}
+vault-hooks: error: argument --scope: invalid choice: 'é' (choose from 'auto', 'plugin', 'user', 'workspace')

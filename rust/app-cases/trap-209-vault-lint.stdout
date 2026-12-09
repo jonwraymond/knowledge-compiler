@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "Vault directory not found: \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 family",
+  "vault_path": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 family",
+  "is_healthy": false
+}

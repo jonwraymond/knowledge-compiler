@@ -1,0 +1,2 @@
+❌ Egress security check failed for 'dirty-note.md':
+  - Disallowed pattern detected [raw] (GitHub Token)

@@ -1,0 +1,1 @@
+kc_run: unknown script 'a\xa0b'; expected one of: kc-install-plugin, vault-analyze-trace, vault-correct, vault-extract, vault-graph, vault-hooks, vault-init, vault-lint, vault-query, vault-sanitize-check, vault-sync-patterns, vault-wikiskill-eval

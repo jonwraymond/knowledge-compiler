@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "Vault directory not found: stra\u00dfe",
+  "vault_path": "stra\u00dfe",
+  "is_healthy": false
+}

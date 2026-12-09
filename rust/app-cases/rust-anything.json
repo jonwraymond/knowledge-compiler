@@ -1,0 +1,19 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "knowledge-compiler",
+  "run": [
+    "../venv/bin/python",
+    "../work/rust/tools/kc_run.py"
+  ],
+  "normalizers": {
+    "cache_mtime": "\"mtime\": [^,]+,",
+    "cache_time": "\"extracted_at\": \"[^\"]+\"",
+    "date": "20[0-9]{2}-[0-9]{2}-[0-9]{2}",
+    "md_time": "extracted_at: \"[^\"]+\"",
+    "workspace": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/(work|scratch)"
+  },
+  "timeout_secs": 120,
+  "fresh": [
+    "examples/starter-vault"
+  ]
+}

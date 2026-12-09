@@ -1,0 +1,20 @@
+============================================================
+🔍 OKF v0.3 Knowledge Compiler Vault Audit Report
+============================================================
+📁 Vault Path: [CWD]/fix-vault (OKF Bundle Root: ., Concepts: wiki/, Spec: 0.3)
+📄 Total Markdown Files: 5
+📚 Total Wiki Concepts: 2
+🛡️ Trust Tiers (OKF §5.3): human-reviewed=0, machine-confirmed=0, unverified=2
+🧭 Explicit 5-Way Epistemic Frontmatter Edges: 0 (CORROBORATES=0, COMPLEMENTS=0, EXTENDS=0, CONTRADICTS=0, SUPERSEDES=0)
+------------------------------------------------------------
+❌ Broken Links (1):
+   • [wiki/concepts/Broken Link.md] -> [[Missing Note]]
+📌 Wanted Pages (Ranked by Inbound Refs, 1):
+   • [[Missing Note]] (1 inbound: wiki/concepts/Broken Link.md)
+ℹ️ Orphan Notes (0 inbound links, 2):
+   • wiki/concepts/Broken Link.md
+   • wiki/concepts/Pipe Table.md
+ℹ️ Notes not mentioned in index.md (2):
+   • wiki/concepts/Broken Link.md
+   • wiki/concepts/Pipe Table.md
+============================================================

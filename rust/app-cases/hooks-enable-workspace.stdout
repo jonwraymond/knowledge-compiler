@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "plugin_dir": "[..]",
+  "plugin_hooks_file": "[..]/hooks.json",
+  "is_readonly_plugin": false,
+  "user_hooks_file": "[CWD]/demo-cfg/hooks.json",
+  "workspace_hooks_file": "[CWD]/examples/starter-vault/.agents/hooks.json",
+  "hooks": {
+    "vault-session-start": {
+      "group": "sync",
+      "user_mirror_key": "kc-user-session-start",
+      "effective_enabled": true,
+      "plugin_enabled": false,
+      "user_mirror_enabled": false,
+      "workspace_enabled": true,
+      "active_scope": "workspace"
+    },
+    "vault-stop-hook": {
+      "group": "sync",
+      "user_mirror_key": "kc-user-stop-hook",
+      "effective_enabled": true,
+      "plugin_enabled": false,
+      "user_mirror_enabled": false,
+      "workspace_enabled": true,
+      "active_scope": "workspace"
+    },
+    "wikiskill-error-recorder": {
+      "group": "wikiskill",
+      "user_mirror_key": "kc-user-wikiskill-recorder",
+      "effective_enabled": true,
+      "plugin_enabled": false,
+      "user_mirror_enabled": false,
+      "workspace_enabled": true,
+      "active_scope": "workspace"
+    }
+  },
+  "applied_scope": "workspace",
+  "action": "enable",
+  "selected_hooks": [
+    "vault-session-start",
+    "vault-stop-hook",
+    "wikiskill-error-recorder"
+  ]
+}

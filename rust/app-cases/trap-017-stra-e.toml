@@ -1,0 +1,4 @@
+bin.name = "knowledge-compiler"
+args = ["straße", "--vault", "examples/starter-vault"]
+status.code = 2
+fs.sandbox = true

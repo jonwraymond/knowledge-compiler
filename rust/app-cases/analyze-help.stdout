@@ -1,0 +1,22 @@
+usage: vault-analyze-trace [-h] [--transcript TRANSCRIPT_OPT]
+                           [--error-log ERROR_LOG] [--propose]
+                           [--proposal-dir PROPOSAL_DIR] [--json]
+                           [transcript_path]
+
+Analyze transcript.jsonl and error_traces.jsonl logs for WikiSkill.
+
+positional arguments:
+  transcript_path       Path to transcript.jsonl.
+
+options:
+  -h, --help            show this help message and exit
+  --transcript, -t TRANSCRIPT_OPT
+                        Path to transcript.jsonl.
+  --error-log, -e ERROR_LOG
+                        Path to error_traces.jsonl.
+  --propose             Cluster redacted failures into diff-only candidate
+                        proposals in an out-of-vault directory.
+  --proposal-dir PROPOSAL_DIR
+                        Override out-of-vault directory for diff-only
+                        proposals (mode 0700).
+  --json                Output machine-readable JSON.

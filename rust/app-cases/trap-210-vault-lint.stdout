@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "Vault directory not found: a\u00a0b",
+  "vault_path": "a\u00a0b",
+  "is_healthy": false
+}

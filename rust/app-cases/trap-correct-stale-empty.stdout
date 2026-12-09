@@ -1,0 +1,10 @@
+
+🔍 OKF v0.2 Vault Correction Sweep (PLAN / DIFF PREVIEW)
+📁 Vault: [CWD]/examples/starter-vault
+📌 Corrected Fact: "BigQuery partition pruning reduces scanned bytes"
+
+
+  ❌ ERRORS:
+    • Explicit stale_claim (--stale) is required to refactor restatements or perform in-place replacement.
+
+📊 Summary: 0 authoritative, 0 restatements, 0 historical notes preserved.

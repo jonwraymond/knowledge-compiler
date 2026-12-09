@@ -1,0 +1,14 @@
+
+🔍 OKF v0.2 Vault Correction Sweep (PLAN / DIFF PREVIEW)
+📁 Vault: [CWD]/examples/starter-vault
+📌 Corrected Fact: "é"
+
+
+  HISTORICAL RECORDS (2 notes preserved):
+    ✋ wiki/concepts/Legacy Unpartitioned Daily Batch Table.md  (Frontmatter status is 'deprecated')
+    ✋ wiki/sources/BigQuery Governance Notes Summary.md  (Source summaries in wiki/sources/ represent historical ingest snapshots)
+
+  ❌ ERRORS:
+    • No authoritative note identified. Provide --target <note> or name an entity/concept.
+
+📊 Summary: 0 authoritative, 0 restatements, 2 historical notes preserved.

@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "vault_path": "[CWD]/examples/starter-vault",
+  "proposals": [
+    {
+      "id": "dedup-001",
+      "keep_target": "wiki/entities/Cloud PubSub.md",
+      "merge_source": "wiki/entities/Cloud Run.md",
+      "reason": "high_title_heading_similarity",
+      "similarity": 0.7692,
+      "approved": false,
+      "keep_sha256": "7f201f97619b1d72c1cfba9e43cb7c95a6dff8f8e4570c34d0ed6f5aa143ddab",
+      "merge_sha256": "228c9468f7ce3cbeaa761fa879fc221e2664b8d29fa62548ccb28b817beedafc"
+    },
+    {
+      "id": "dedup-002",
+      "keep_target": "wiki/entities/BigQuery.md",
+      "merge_source": "wiki/entities/Cloud Run.md",
+      "reason": "high_title_heading_similarity",
+      "similarity": 0.75,
+      "approved": false,
+      "keep_sha256": "0cd7f0eb9ec74782a28ea50e74cb32a2d4ff711b9c5f0399265b23625bdf142c",
+      "merge_sha256": "228c9468f7ce3cbeaa761fa879fc221e2664b8d29fa62548ccb28b817beedafc"
+    }
+  ]
+}

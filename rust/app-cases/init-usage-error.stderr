@@ -1,0 +1,2 @@
+usage: vault-init [-h] [--target TARGET] [--force] [--json]
+vault-init: error: unrecognized arguments: --nope

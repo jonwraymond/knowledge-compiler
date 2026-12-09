@@ -1,0 +1,4 @@
+usage: vault-graph [-h] [--export [PATH]] [--serve] [--sidecar] [--host HOST]
+                   [--port PORT] [--json]
+                   [vault]
+vault-graph: error: unrecognized arguments: --nope

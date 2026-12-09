@@ -1,0 +1,155 @@
+{
+  "ok": false,
+  "strict": false,
+  "fix": false,
+  "scanned_files": 28,
+  "fixed_files": [],
+  "rewritten_links": [],
+  "violation_count": 24,
+  "violations": [
+    {
+      "file": "wiki/concepts/BigQuery Partition Pruning Check.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/concepts/BigQuery Partition Pruning Check.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/concepts/BigQuery Partitioning and Clustering.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/concepts/BigQuery Partitioning and Clustering.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/concepts/Cloud Run Serverless Containers.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/concepts/Cloud Run Serverless Containers.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/concepts/Event-Driven PubSub Pipelines.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/concepts/Event-Driven PubSub Pipelines.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/concepts/GKE Autopilot.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/concepts/GKE Autopilot.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/concepts/Legacy Unpartitioned Daily Batch Table.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/concepts/Legacy Unpartitioned Daily Batch Table.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/concepts/Workload Identity Federation.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/concepts/Workload Identity Federation.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/concepts/index.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing frontmatter opening '---'"
+    },
+    {
+      "file": "wiki/patterns/Idempotent Event Consumer and Dead-Letter Queue.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/patterns/Idempotent Event Consumer and Dead-Letter Queue.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/patterns/OpenTelemetry Trace Propagation Across Services.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/patterns/OpenTelemetry Trace Propagation Across Services.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/patterns/Partition Filter Enforcement Guardrail.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/patterns/Partition Filter Enforcement Guardrail.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/patterns/Revision Traffic Splitting and Canary Rollback.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'created'"
+    },
+    {
+      "file": "wiki/patterns/Revision Traffic Splitting and Canary Rollback.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing required OKF v0.2 frontmatter key 'updated'"
+    },
+    {
+      "file": "wiki/patterns/index.md",
+      "line": 1,
+      "category": "okf_frontmatter",
+      "message": "Missing frontmatter opening '---'"
+    }
+  ]
+}

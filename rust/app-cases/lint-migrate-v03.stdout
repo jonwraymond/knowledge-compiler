@@ -1,0 +1,21 @@
+============================================================
+🔍 OKF v0.3 Knowledge Compiler Vault Audit Report
+============================================================
+📁 Vault Path: [CWD]/legacy-vault (OKF Bundle Root: ., Concepts: wiki/, Spec: 0.3)
+📄 Total Markdown Files: 5
+📚 Total Wiki Concepts: 1
+🛡️ Trust Tiers (OKF §5.3): human-reviewed=0, machine-confirmed=0, unverified=1
+🧭 Explicit 5-Way Epistemic Frontmatter Edges: 0 (CORROBORATES=0, COMPLEMENTS=0, EXTENDS=0, CONTRADICTS=0, SUPERSEDES=0)
+------------------------------------------------------------
+🚀 Migrated Vault Files to OKF v0.3 (4):
+   • index.md
+   • log.md
+   • wiki/concepts/index.md
+   • wiki/index.md
+❌ Broken Links (1):
+   • [wiki/concepts/Legacy Note.md] -> wiki/concepts/Replacement.md
+📌 Wanted Pages (Ranked by Inbound Refs, 1):
+   • [[wiki/concepts/Replacement.md]] (1 inbound: wiki/concepts/Legacy Note.md)
+ℹ️ Legacy String `sources:` Notice (use --fix --migrate-sources, 1):
+   • wiki/concepts/Legacy Note.md
+============================================================

@@ -1,0 +1,10 @@
+{
+  "raw/sample.csv": {
+    "sha256": "0394058e9982968343814bc065dce7cd042a1a42d4e9c2c3f0b6c29158844879",
+    [..]
+    "size_bytes": 47,
+    "output_md": "raw/sample.md",
+    "asset_count": 0,
+    [..]
+  }
+}

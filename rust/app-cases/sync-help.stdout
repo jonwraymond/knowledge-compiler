@@ -1,0 +1,18 @@
+usage: vault-sync-patterns [-h] {audit,sanitize,share,pull,init-repo} ...
+
+Federated Pattern Exchange & Sanitization Engine for OKF v0.2 Vaults.
+
+positional arguments:
+  {audit,sanitize,share,pull,init-repo}
+    audit               Audit local vault concepts and patterns for privacy
+                        and customer mentions.
+    sanitize            Sanitize a markdown file by de-identifying customer
+                        references.
+    share               Share a concept or pattern to the shared patterns
+                        repository.
+    pull                Pull shared concepts and patterns from the shared
+                        patterns repository into the local vault.
+    init-repo           Scaffold a new OKF v0.2 shared patterns repository.
+
+options:
+  -h, --help            show this help message and exit

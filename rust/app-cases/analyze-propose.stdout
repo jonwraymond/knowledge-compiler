@@ -1,0 +1,48 @@
+{
+  "transcript_file": "transcript.jsonl",
+  "error_log_file": null,
+  "total_steps": 3,
+  "tool_error_count": 1,
+  "transcript_error_count": 1,
+  "error_trace_count": 0,
+  "user_correction_count": 1,
+  "errors": [
+    {
+      "step_index": 2,
+      "created_at": "",
+      "summary": "Encountered error in tool execution"
+    }
+  ],
+  "error_traces": [],
+  "corrections": [
+    {
+      "step_index": 3,
+      "source": "USER_EXPLICIT",
+      "content": "That failed, use gcloud run deploy instead"
+    }
+  ],
+  "proposals": [
+    {
+      "proposal_id": "prop-001-transcript",
+      "category": "tool-error-guardrail",
+      "trigger_count": 1,
+      "evidence": [
+        "Encountered error in tool execution"
+      ],
+      "proposed_guardrail": "Before calling `transcript`, validate inputs and pre-check error conditions (observed trigger: Encountered error in tool execution).",
+      "diff_preview": "--- baseline/SKILL.md\n+++ candidate/SKILL.md\n@@ -0,0 +1,2 @@\n+### Guardrail: `transcript`\n+- Before calling `transcript`, validate inputs and pre-check error conditions (observed trigger: Encountered error in tool execution).\n"
+    },
+    {
+      "proposal_id": "prop-002-user-correction",
+      "category": "user-correction-directive",
+      "trigger_count": 1,
+      "evidence": [
+        "That failed, use gcloud run deploy instead"
+      ],
+      "proposed_guardrail": "Enforce user-specified workflow constraint derived from explicit feedback: That failed, use gcloud run deploy instead",
+      "diff_preview": "--- baseline/SKILL.md\n+++ candidate/SKILL.md\n@@ -0,0 +1,2 @@\n+### Guardrail: User Correction\n+- Enforce user-specified workflow constraint derived from explicit feedback: That failed, use gcloud run deploy instead\n"
+    }
+  ],
+  "proposal_file": "[CWD]/proposals/latest_proposals.json",
+  "proposal_markdown_file": "[CWD]/proposals/latest_proposals.md"
+}

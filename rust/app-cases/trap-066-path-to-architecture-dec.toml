@@ -1,0 +1,4 @@
+bin.name = "knowledge-compiler"
+args = ["/path/to/architecture-deck.pptx", "--vault", "İstanbul"]
+status.code = 2
+fs.sandbox = true

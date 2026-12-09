@@ -1,0 +1,1 @@
+{"cases": [{"id": "c1", "required_patterns": ["vault_lint --fix"], "forbidden_patterns": []}, {"id": "c2", "required_patterns": ["--json"], "forbidden_patterns": []}]}

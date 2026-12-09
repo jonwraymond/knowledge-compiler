@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "Vault directory not found: \ud83d\udc4d\ud83c\udffd thumbs",
+  "vault_path": "\ud83d\udc4d\ud83c\udffd thumbs",
+  "is_healthy": false
+}

@@ -1,0 +1,35 @@
+name: OKF Vault Lint
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          pip install pyyaml
+      - name: Run Vault Linter
+        run: |
+          python3 -c "
+import sys
+from pathlib import Path
+# Basic link and frontmatter validation
+errors = 0
+for f in Path('wiki').rglob('*.md'):
+    content = f.read_text(encoding='utf-8')
+    if not content.startswith('---'):
+        print(f'Missing frontmatter: {f}')
+        errors += 1
+if errors > 0:
+    sys.exit(1)
+print('All patterns validated successfully!')
+"

@@ -1,0 +1,10 @@
+bin.name = "knowledge-compiler"
+args = ["vault-wikiskill-eval", "--baseline-skill", "base_SKILL.md", "--candidate-skill", "cand_SKILL.md", "--eval-suite", "eval_suite.json", "--max-bytes", "0.30000000000000004", "--json"]
+env.add.HOME = "home"
+env.add.LC_ALL = "C.UTF-8"
+env.add.PYTHONHASHSEED = "0"
+env.add.PYTHONUTF8 = "1"
+env.add.TZ = "Etc/UTC"
+status.code = 2
+fs.sandbox = true
+fs.base = "trap-wikiskill-max-bytes-0-30000000000000004.in"

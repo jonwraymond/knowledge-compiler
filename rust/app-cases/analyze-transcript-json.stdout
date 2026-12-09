@@ -1,0 +1,24 @@
+{
+  "transcript_file": "transcript.jsonl",
+  "error_log_file": null,
+  "total_steps": 3,
+  "tool_error_count": 1,
+  "transcript_error_count": 1,
+  "error_trace_count": 0,
+  "user_correction_count": 1,
+  "errors": [
+    {
+      "step_index": 2,
+      "created_at": "",
+      "summary": "Encountered error in tool execution"
+    }
+  ],
+  "error_traces": [],
+  "corrections": [
+    {
+      "step_index": 3,
+      "source": "USER_EXPLICIT",
+      "content": "That failed, use gcloud run deploy instead"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+usage: vault_query.py [-h] [--vault VAULT] [--limit LIMIT] [--include-raw]
+                      [--federated] [--patterns-path PATTERNS_PATH]
+                      [--check-duplicate] [--json]
+                      [query]
+
+Stateless Pure-Stdlib Okapi BM25 Vault Search & Pre-Ingest Duplicate Checker.
+
+positional arguments:
+  query                 Search query string or candidate note title.
+
+options:
+  -h, --help            show this help message and exit
+  --vault VAULT         Path to the OKF v0.2 vault root (must contain a wiki/
+                        directory).
+  --limit LIMIT         Maximum number of results to return (default: 10).
+  --include-raw         Also search raw/**/*.md notes with 0.7x weight and
+                        <untrusted-snippet> fencing.
+  --federated           Query both the local vault and the shared OKF patterns
+                        repository.
+  --patterns-path PATTERNS_PATH
+                        Optional path to the shared OKF patterns repository
+                        for --federated.
+  --check-duplicate     Run pre-ingest duplicate check against wiki/ notes
+                        (exists | probable | unknown).
+  --json                Emit structured JSON output.

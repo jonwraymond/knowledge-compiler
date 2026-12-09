@@ -1,0 +1,10 @@
+bin.name = "knowledge-compiler"
+args = ["vault-sync-patterns", "share", "wiki/concepts/BigQuery Partitioning and Clustering.md", "--vault", "examples/starter-vault", "--repo-dir", "patterns-repo", "--dry-run"]
+env.add.HOME = "home"
+env.add.LC_ALL = "C.UTF-8"
+env.add.PYTHONHASHSEED = "0"
+env.add.PYTHONUTF8 = "1"
+env.add.TZ = "Etc/UTC"
+status.code = 1
+fs.sandbox = true
+fs.base = "sync-share-dry-run.in"

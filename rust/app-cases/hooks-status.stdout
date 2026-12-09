@@ -1,0 +1,5 @@
+Plugin hooks.json : [..]/hooks.json (writable)
+User hooks.json   : [CWD]/home/.agents/hooks.json
+  - vault-session-start: disabled (scope=disabled)
+  - vault-stop-hook: disabled (scope=disabled)
+  - wikiskill-error-recorder: disabled (scope=disabled)

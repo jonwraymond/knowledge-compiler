@@ -1,0 +1,18 @@
+{
+  "vault_path": "[CWD]/correct-vault",
+  "fact": "Partition pruning keeps costs down",
+  "stale_claim": "partition pruning habit",
+  "replacement": null,
+  "dry_run": false,
+  "applied": false,
+  "cas_conflict": false,
+  "cas_conflicts": [],
+  "authoritative_updated": [],
+  "restatements_refactored": [],
+  "historical_preserved": [],
+  "diffs": [],
+  "warnings": [],
+  "errors": [
+    "No authoritative note identified. Provide --target <note> or name an entity/concept."
+  ]
+}

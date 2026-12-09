@@ -1,0 +1,24 @@
+usage: vault-hooks [-h] [--hooks {all,sync,wikiskill}]
+                   [--scope {auto,plugin,user,workspace}]
+                   [--plugin-dir PLUGIN_DIR] [--config-dir CONFIG_DIR]
+                   [--vault VAULT] [--json]
+                   {status,enable,disable}
+
+Inspect, enable, or disable Knowledge Compiler lifecycle hooks.
+
+positional arguments:
+  {status,enable,disable}
+                        Action to perform.
+
+options:
+  -h, --help            show this help message and exit
+  --hooks {all,sync,wikiskill}
+                        Hook group to target (default: all).
+  --scope {auto,plugin,user,workspace}
+                        Where hook settings should be written (default: auto).
+  --plugin-dir PLUGIN_DIR
+                        Override Knowledge Compiler plugin directory.
+  --config-dir CONFIG_DIR
+                        Override user config directory holding hooks.json.
+  --vault VAULT         Vault root directory (used with --scope workspace).
+  --json                Output machine-readable JSON.

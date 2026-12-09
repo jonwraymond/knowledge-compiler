@@ -1,0 +1,31 @@
+========================================================================
+🛡️  Knowledge Compiler — Sanitize Check [STANDARD (DLP + Air-Gap)]
+========================================================================
+📂 Scanned Markdown Files : 28
+🚨 Total Violations       : 24
+------------------------------------------------------------------------
+  ❌ [okf_frontmatter] wiki/concepts/BigQuery Partition Pruning Check.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/concepts/BigQuery Partition Pruning Check.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/concepts/BigQuery Partitioning and Clustering.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/concepts/BigQuery Partitioning and Clustering.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/concepts/Cloud Run Serverless Containers.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/concepts/Cloud Run Serverless Containers.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/concepts/Event-Driven PubSub Pipelines.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/concepts/Event-Driven PubSub Pipelines.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/concepts/GKE Autopilot.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/concepts/GKE Autopilot.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/concepts/Legacy Unpartitioned Daily Batch Table.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/concepts/Legacy Unpartitioned Daily Batch Table.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/concepts/Workload Identity Federation.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/concepts/Workload Identity Federation.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/concepts/index.md:1 — Missing frontmatter opening '---'
+  ❌ [okf_frontmatter] wiki/patterns/Idempotent Event Consumer and Dead-Letter Queue.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/patterns/Idempotent Event Consumer and Dead-Letter Queue.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/patterns/OpenTelemetry Trace Propagation Across Services.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/patterns/OpenTelemetry Trace Propagation Across Services.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/patterns/Partition Filter Enforcement Guardrail.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/patterns/Partition Filter Enforcement Guardrail.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/patterns/Revision Traffic Splitting and Canary Rollback.md:1 — Missing required OKF v0.2 frontmatter key 'created'
+  ❌ [okf_frontmatter] wiki/patterns/Revision Traffic Splitting and Canary Rollback.md:1 — Missing required OKF v0.2 frontmatter key 'updated'
+  ❌ [okf_frontmatter] wiki/patterns/index.md:1 — Missing frontmatter opening '---'
+========================================================================

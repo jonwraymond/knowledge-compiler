@@ -1,0 +1,37 @@
+
+🔍 OKF v0.2 Vault Correction Sweep (PLAN / DIFF PREVIEW)
+📁 Vault: [CWD]/examples/starter-vault
+📌 Corrected Fact: "BigQuery partitioning"
+
+  AUTHORITATIVE (Source of Truth):
+    ✓ wiki/entities/BigQuery.md  ← planned
+
+  HISTORICAL RECORDS (6 notes preserved):
+    ✋ log.md  (Operations audit log is immutable ledger)
+    ✋ raw/bigquery-governance-notes.md  (Located in record directory 'raw/')
+    ✋ raw/event-analytics-design-brief.md  (Located in record directory 'raw/')
+    ✋ wiki/concepts/Legacy Unpartitioned Daily Batch Table.md  (Frontmatter status is 'deprecated')
+    ✋ wiki/sources/BigQuery Governance Notes Summary.md  (Source summaries in wiki/sources/ represent historical ingest snapshots)
+    ... and 1 more historical notes.
+
+  PLANNED DIFFS:
+--- a/wiki/entities/BigQuery.md
++++ b/wiki/entities/BigQuery.md
+@@ -41,6 +41,7 @@
+   - "/wiki/concepts/BigQuery Partitioning and Clustering.md"
+   - "/wiki/patterns/Partition Filter Enforcement Guardrail.md"
+   - "/wiki/concepts/BigQuery Partition Pruning Check.md"
++updated: [..]
+ ---
+ 
+ # BigQuery
+@@ -84,3 +85,6 @@
+ - Pattern: [Partition Filter Enforcement Guardrail](../patterns/Partition%20Filter%20Enforcement%20Guardrail.md)
+ - Sources: [BigQuery Governance Notes Summary](../sources/BigQuery%20Governance%20Notes%20Summary.md), [Event Analytics Design Brief Summary](../sources/Event%20Analytics%20Design%20Brief%20Summary.md)
+ - Synthesis: [Google Cloud Serverless Analytics Reference](../synthesis/Google%20Cloud%20Serverless%20Analytics%20Reference.md), [Production Readiness and Observability Checklist](../synthesis/Production%20Readiness%20and%20Observability%20Checklist.md)
++
++> [!NOTE] Architectural Specification Update
++> BigQuery partitioning
+
+📊 Summary: 1 authoritative, 0 restatements, 6 historical notes preserved.
+Plan preview completed (0 files modified). Re-run with --apply to write changes.

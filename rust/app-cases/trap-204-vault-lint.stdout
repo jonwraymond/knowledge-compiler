@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "Vault wiki directory not found at [CWD]/wiki",
+  "vault_path": "[CWD]",
+  "is_healthy": false
+}

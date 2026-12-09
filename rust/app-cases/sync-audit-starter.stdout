@@ -1,0 +1,21 @@
+============================================================
+🔍 OKF Pattern Exchange Privacy & Sanitization Audit
+============================================================
+📁 Vault Root: [CWD]/examples/starter-vault
+✅ Ready to Share (13 clean patterns):
+   • BigQuery Partition Pruning Check (wiki/concepts/BigQuery Partition Pruning Check.md)
+   • BigQuery Partitioning and Clustering (wiki/concepts/BigQuery Partitioning and Clustering.md)
+   • Cloud Run Serverless Containers (wiki/concepts/Cloud Run Serverless Containers.md)
+   • Event-Driven PubSub Pipelines (wiki/concepts/Event-Driven PubSub Pipelines.md)
+   • GKE Autopilot (wiki/concepts/GKE Autopilot.md)
+   • Legacy Unpartitioned Daily Batch Table (wiki/concepts/Legacy Unpartitioned Daily Batch Table.md)
+   • Workload Identity Federation (wiki/concepts/Workload Identity Federation.md)
+   • index (wiki/concepts/index.md)
+   • Idempotent Event Consumer and Dead-Letter Queue (wiki/patterns/Idempotent Event Consumer and Dead-Letter Queue.md)
+   • OpenTelemetry Trace Propagation Across Services (wiki/patterns/OpenTelemetry Trace Propagation Across Services.md)
+   • Partition Filter Enforcement Guardrail (wiki/patterns/Partition Filter Enforcement Guardrail.md)
+   • Revision Traffic Splitting and Canary Rollback (wiki/patterns/Revision Traffic Splitting and Canary Rollback.md)
+   • index (wiki/patterns/index.md)
+
+⚠️ Requires Scrubbing (0 patterns with customer references/paths):
+============================================================

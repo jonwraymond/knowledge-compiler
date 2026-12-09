@@ -1,0 +1,4 @@
+bin.name = "knowledge-compiler"
+args = ["日本語", "--fix", "--migrate-v03"]
+status.code = 2
+fs.sandbox = true

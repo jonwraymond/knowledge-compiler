@@ -1,0 +1,4 @@
+usage: vault-sanitize-check [-h] [--strict] [--fix] [--repo-root REPO_ROOT]
+                            [--vault VAULT] [--json]
+                            [targets ...]
+vault-sanitize-check: error: unrecognized arguments: --nope

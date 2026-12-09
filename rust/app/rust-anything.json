@@ -1,0 +1,19 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "knowledge-compiler",
+  "commands": [
+    "kc-install-plugin",
+    "vault-analyze-trace",
+    "vault-correct",
+    "vault-extract",
+    "vault-graph",
+    "vault-hooks",
+    "vault-init",
+    "vault-lint",
+    "vault-query",
+    "vault-sanitize-check",
+    "vault-sync-patterns",
+    "vault-wikiskill-eval"
+  ],
+  "units": []
+}

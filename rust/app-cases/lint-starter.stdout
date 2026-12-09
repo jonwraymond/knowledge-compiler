@@ -1,0 +1,11 @@
+============================================================
+🔍 OKF v0.3 Knowledge Compiler Vault Audit Report
+============================================================
+📁 Vault Path: [CWD]/examples/starter-vault (OKF Bundle Root: ., Concepts: wiki/, Spec: 0.3)
+📄 Total Markdown Files: 32
+📚 Total Wiki Concepts: 21
+🛡️ Trust Tiers (OKF §5.3): human-reviewed=0, machine-confirmed=1, unverified=20
+🧭 Explicit 5-Way Epistemic Frontmatter Edges: 57 (CORROBORATES=8, COMPLEMENTS=39, EXTENDS=8, CONTRADICTS=1, SUPERSEDES=1)
+------------------------------------------------------------
+✨ 100% HEALTHY! All links resolve, OKF conformance passes, and index is synchronized.
+============================================================

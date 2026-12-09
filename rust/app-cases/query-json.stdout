@@ -1,0 +1,204 @@
+{
+  "query": "bigquery partitioning",
+  "tokens": [
+    "bigquery",
+    "partitioning"
+  ],
+  "vault": "[CWD]/examples/starter-vault",
+  "include_raw": false,
+  "total_results": 10,
+  "results": [
+    {
+      "id": "wiki/concepts/BigQuery Partitioning and Clustering.md",
+      "rel_path": "wiki/concepts/BigQuery Partitioning and Clustering.md",
+      "title": "BigQuery Partitioning and Clustering",
+      "label": "BigQuery Partitioning and Clustering",
+      "type": "concept",
+      "status": "stable",
+      "score": 9.359,
+      "bm25_score": 9.359,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [
+        "gcp/data",
+        "architecture/analytics",
+        "bigquery/storage-layout"
+      ],
+      "aliases": [],
+      "excerpt": "Partitioning divides a BigQuery table into segments by a time-unit column, ingestion time, or an integer range. Clustering sorts the storage blocks inside each segment by the values of up to four columns. Together they let BigQuery skip dat...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/patterns/Partition Filter Enforcement Guardrail.md",
+      "rel_path": "wiki/patterns/Partition Filter Enforcement Guardrail.md",
+      "title": "Partition Filter Enforcement Guardrail",
+      "label": "Partition Filter Enforcement Guardrail",
+      "type": "pattern",
+      "status": "stable",
+      "score": 5.3806,
+      "bm25_score": 5.3806,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [
+        "gcp/data",
+        "pattern/governance",
+        "bigquery/partitioning"
+      ],
+      "aliases": [],
+      "excerpt": "Setting require partition filter on a partitioned BigQuery table makes the engine reject any query that has no usable filter on the partitioning column. The guardrail turns a team convention (\"always filter by date\") into a rule that is enf...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/concepts/BigQuery Partition Pruning Check.md",
+      "rel_path": "wiki/concepts/BigQuery Partition Pruning Check.md",
+      "title": "BigQuery Partition Pruning Check",
+      "label": "BigQuery Partition Pruning Check",
+      "type": "Attested Computation",
+      "status": "stable",
+      "score": 4.1217,
+      "bm25_score": 4.1217,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [
+        "gcp/data",
+        "okf/attested-computation",
+        "observability/query-audit"
+      ],
+      "aliases": [],
+      "excerpt": "This Attested Computation turns the design rules in BigQuery Partitioning and Clustering into evidence. For each recent single-table query against a partitioned table, it compares the bytes the query processed with the logical size of the t...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/sources/BigQuery Governance Notes Summary.md",
+      "rel_path": "wiki/sources/BigQuery Governance Notes Summary.md",
+      "title": "BigQuery Governance Notes Summary",
+      "label": "BigQuery Governance Notes Summary",
+      "type": "source-summary",
+      "status": "stable",
+      "score": 3.9656,
+      "bm25_score": 3.9656,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [
+        "source/working-notes",
+        "gcp/bigquery",
+        "governance/data"
+      ],
+      "aliases": [],
+      "excerpt": "Distilled from BigQuery Governance Notes, working notes from a data platform governance review.[^governance-notes] Slow dashboards and unclear access to user-level columns had one root cause: a three-year-old unpartitioned table that every ...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/entities/BigQuery.md",
+      "rel_path": "wiki/entities/BigQuery.md",
+      "title": "BigQuery",
+      "label": "BigQuery",
+      "type": "entity",
+      "status": "stable",
+      "score": 3.9456,
+      "bm25_score": 3.9456,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [
+        "gcp/analytics",
+        "gcp/bigquery",
+        "entity/product"
+      ],
+      "aliases": [],
+      "excerpt": "BigQuery is Google Cloud's fully managed data platform for analytics. Its serverless architecture lets you query data with SQL without managing infrastructure, and its compute and storage layers are separate, so each can allocate resources ...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/concepts/index.md",
+      "rel_path": "wiki/concepts/index.md",
+      "title": "index",
+      "label": "index",
+      "type": "concept",
+      "status": "stable",
+      "score": 2.7875,
+      "bm25_score": 2.7875,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [],
+      "aliases": [],
+      "excerpt": "OKF v0.3 subdirectory index for wiki/concepts/ (see Master Index and Wiki Index). - BigQuery Partition Pruning Check: Attested BigQuery SQL computation that ranks recent single-table queries on partitioned tables by the share of the table t...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/synthesis/Google Cloud Serverless Analytics Reference.md",
+      "rel_path": "wiki/synthesis/Google Cloud Serverless Analytics Reference.md",
+      "title": "Google Cloud Serverless Analytics Reference",
+      "label": "Google Cloud Serverless Analytics Reference",
+      "type": "synthesis",
+      "status": "stable",
+      "score": 2.1858,
+      "bm25_score": 2.1858,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [
+        "gcp/architecture",
+        "synthesis/serverless",
+        "architecture/event-driven"
+      ],
+      "aliases": [],
+      "excerpt": "This synthesis connects stateless ingestion on Cloud Run, asynchronous delivery through Pub/Sub, stateful processing on Google Kubernetes Engine, a deduplication ledger in Cloud SQL for PostgreSQL, and partitioned analytics in BigQuery into...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/concepts/Cloud Run Serverless Containers.md",
+      "rel_path": "wiki/concepts/Cloud Run Serverless Containers.md",
+      "title": "Cloud Run Serverless Containers",
+      "label": "Cloud Run Serverless Containers",
+      "type": "concept",
+      "status": "stable",
+      "score": 2.1524,
+      "bm25_score": 2.1524,
+      "trust_tier": "machine-confirmed",
+      "is_stale": false,
+      "tags": [
+        "gcp/compute",
+        "architecture/serverless",
+        "architecture/containers"
+      ],
+      "aliases": [],
+      "excerpt": "Cloud Run runs a container image in one of two shapes. A service answers HTTP, gRPC, WebSocket, and event-push requests on a managed HTTPS endpoint. A job runs one or more tasks to completion and then exits. Google Cloud provisions the inst...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/sources/index.md",
+      "rel_path": "wiki/sources/index.md",
+      "title": "index",
+      "label": "index",
+      "type": "concept",
+      "status": "stable",
+      "score": 2.0142,
+      "bm25_score": 2.0142,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [],
+      "aliases": [],
+      "excerpt": "OKF v0.3 subdirectory index for wiki/sources/ (see Master Index and Wiki Index). - BigQuery Governance Notes Summary: Summary of data platform governance notes for BigQuery: partitioning and clustering rules, scan guardrails, access control...",
+      "untrusted": false
+    },
+    {
+      "id": "wiki/sources/Event Analytics Design Brief Summary.md",
+      "rel_path": "wiki/sources/Event Analytics Design Brief Summary.md",
+      "title": "Event Analytics Design Brief Summary",
+      "label": "Event Analytics Design Brief Summary",
+      "type": "source-summary",
+      "status": "stable",
+      "score": 1.7034,
+      "bm25_score": 1.7034,
+      "trust_tier": "unverified",
+      "is_stale": false,
+      "tags": [
+        "source/design-brief",
+        "gcp/architecture",
+        "architecture/event-driven"
+      ],
+      "aliases": [],
+      "excerpt": "Distilled from Event Analytics Platform Design Brief, a pre-implementation brief written by a cloud platform team.[^design-brief] Replace a nightly batch copy with a streaming path so that a product event becomes queryable within a minute, ...",
+      "untrusted": false
+    }
+  ]
+}

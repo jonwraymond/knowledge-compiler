@@ -1,0 +1,110 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/hooks/log_tool_failure.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "log-tool-failure-rs",
+  "exports": [
+    {
+      "name": "detect_harness",
+      "file": "scripts/hooks/log_tool_failure.py",
+      "line": 115,
+      "params": [
+        {
+          "name": "payload",
+          "ts_type": "dict | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_plugin_data_dir",
+      "file": "scripts/hooks/log_tool_failure.py",
+      "line": 144,
+      "params": [],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_default_trace_file",
+      "file": "scripts/hooks/log_tool_failure.py",
+      "line": 155,
+      "params": [
+        {
+          "name": "cwd",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "redact_secrets",
+      "file": "scripts/hooks/log_tool_failure.py",
+      "line": 166,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "process_hook",
+      "file": "scripts/hooks/log_tool_failure.py",
+      "line": 286,
+      "params": [
+        {
+          "name": "input_data",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "output_file",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "scripts/hooks/log_tool_failure.py",
+      "line": 356,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}

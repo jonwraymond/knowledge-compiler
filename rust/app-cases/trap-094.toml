@@ -1,0 +1,4 @@
+bin.name = "knowledge-compiler"
+args = ["", "--stale", "<old claim>", "[--target", "<authoritative note>]", "[--replacement", "<exact body substitution>]", "[--apply]"]
+status.code = 2
+fs.sandbox = true

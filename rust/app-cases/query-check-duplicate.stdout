@@ -1,0 +1,11 @@
+Duplicate Check for 'BigQuery': create_safety=exists
+  - [wiki/entities/BigQuery.md] BigQuery (similarity=1.00, bm25=5.34: exact normalized title/stem/alias match)
+  - [wiki/concepts/BigQuery Partitioning and Clustering.md] BigQuery Partitioning and Clustering (similarity=0.85, bm25=6.50: partial title/alias token overlap (0.60 >= 0.45))
+  - [wiki/concepts/BigQuery Partition Pruning Check.md] BigQuery Partition Pruning Check (similarity=0.85, bm25=6.44: partial title/alias token overlap (0.50 >= 0.45))
+  - [wiki/sources/BigQuery Governance Notes Summary.md] BigQuery Governance Notes Summary (similarity=0.85, bm25=5.64: partial title/alias token overlap (0.50 >= 0.45))
+  - [wiki/patterns/Partition Filter Enforcement Guardrail.md] Partition Filter Enforcement Guardrail (similarity=0.00, bm25=2.58: low token overlap in wiki/)
+  - [wiki/concepts/index.md] index (similarity=0.00, bm25=2.00: low token overlap in wiki/)
+  - [wiki/patterns/Idempotent Event Consumer and Dead-Letter Queue.md] Idempotent Event Consumer and Dead-Letter Queue (similarity=0.00, bm25=1.84: low token overlap in wiki/)
+  - [wiki/concepts/Cloud Run Serverless Containers.md] Cloud Run Serverless Containers (similarity=0.00, bm25=1.73: low token overlap in wiki/)
+  - [wiki/patterns/index.md] index (similarity=0.00, bm25=1.70: low token overlap in wiki/)
+  - [wiki/concepts/Event-Driven PubSub Pipelines.md] Event-Driven PubSub Pipelines (similarity=0.00, bm25=1.65: low token overlap in wiki/)

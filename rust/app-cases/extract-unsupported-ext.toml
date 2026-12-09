@@ -1,0 +1,10 @@
+bin.name = "knowledge-compiler"
+args = ["vault-extract", "notes.xyz", "--vault", "extract-vault"]
+env.add.HOME = "home"
+env.add.LC_ALL = "C.UTF-8"
+env.add.PYTHONHASHSEED = "0"
+env.add.PYTHONUTF8 = "1"
+env.add.TZ = "Etc/UTC"
+status.code = 1
+fs.sandbox = true
+fs.base = "extract-unsupported-ext.in"

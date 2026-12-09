@@ -1,0 +1,58 @@
+{
+  "clean": [
+    {
+      "file": "wiki/concepts/BigQuery Partition Pruning Check.md",
+      "title": "BigQuery Partition Pruning Check"
+    },
+    {
+      "file": "wiki/concepts/BigQuery Partitioning and Clustering.md",
+      "title": "BigQuery Partitioning and Clustering"
+    },
+    {
+      "file": "wiki/concepts/Cloud Run Serverless Containers.md",
+      "title": "Cloud Run Serverless Containers"
+    },
+    {
+      "file": "wiki/concepts/Event-Driven PubSub Pipelines.md",
+      "title": "Event-Driven PubSub Pipelines"
+    },
+    {
+      "file": "wiki/concepts/GKE Autopilot.md",
+      "title": "GKE Autopilot"
+    },
+    {
+      "file": "wiki/concepts/Legacy Unpartitioned Daily Batch Table.md",
+      "title": "Legacy Unpartitioned Daily Batch Table"
+    },
+    {
+      "file": "wiki/concepts/Workload Identity Federation.md",
+      "title": "Workload Identity Federation"
+    },
+    {
+      "file": "wiki/concepts/index.md",
+      "title": "index"
+    },
+    {
+      "file": "wiki/patterns/Idempotent Event Consumer and Dead-Letter Queue.md",
+      "title": "Idempotent Event Consumer and Dead-Letter Queue"
+    },
+    {
+      "file": "wiki/patterns/OpenTelemetry Trace Propagation Across Services.md",
+      "title": "OpenTelemetry Trace Propagation Across Services"
+    },
+    {
+      "file": "wiki/patterns/Partition Filter Enforcement Guardrail.md",
+      "title": "Partition Filter Enforcement Guardrail"
+    },
+    {
+      "file": "wiki/patterns/Revision Traffic Splitting and Canary Rollback.md",
+      "title": "Revision Traffic Splitting and Canary Rollback"
+    },
+    {
+      "file": "wiki/patterns/index.md",
+      "title": "index"
+    }
+  ],
+  "scrub_needed": [],
+  "blocked": []
+}

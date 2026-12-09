@@ -1,0 +1,4 @@
+usage: kc-install-plugin [-h] [--target-dir TARGET_DIR] [--sync-repo-bundle]
+                         [--enable-hooks [{all,sync,wikiskill}] |
+                         --disable-hooks [{all,sync,wikiskill}]]
+kc-install-plugin: error: unrecognized arguments: --nope

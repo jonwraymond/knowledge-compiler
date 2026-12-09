@@ -1,0 +1,7 @@
+usage: vault-lint [-h] [--fix] [--migrate-sources] [--migrate-v03]
+                  [--portable-links] [--strict] [--strict-drift] [--mentions]
+                  [--dedup-manifest OUT_JSON] [--apply-manifest IN_JSON]
+                  [--approve-human NOTE_PATH] [--actor ACTOR] [--json]
+                  [--check-okf-upstream]
+                  [vault]
+vault-lint: error: unrecognized arguments: --nope

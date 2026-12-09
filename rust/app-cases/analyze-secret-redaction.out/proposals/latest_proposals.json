@@ -1,0 +1,36 @@
+{
+  "transcript_file": "secret-transcript.jsonl",
+  "error_log_file": null,
+  "proposals": [
+    {
+      "proposal_id": "prop-001-transcript",
+      "category": "tool-error-guardrail",
+      "trigger_count": 1,
+      "evidence": [
+        "Permission error again with [REDACTED_API_KEY]"
+      ],
+      "proposed_guardrail": "Before calling `transcript`, validate inputs and pre-check error conditions (observed trigger: Permission error again with [REDACTED_API_KEY]).",
+      "diff_preview": "--- baseline/SKILL.md\n+++ candidate/SKILL.md\n@@ -0,0 +1,2 @@\n+### Guardrail: `transcript`\n+- Before calling `transcript`, validate inputs and pre-check error conditions (observed trigger: Permission error again with [REDACTED_API_KEY]).\n"
+    },
+    {
+      "proposal_id": "prop-002-transcript",
+      "category": "tool-error-guardrail",
+      "trigger_count": 1,
+      "evidence": [
+        "Permission error with [REDACTED_API_KEY] and Bearer [REDACTED]"
+      ],
+      "proposed_guardrail": "Before calling `transcript`, validate inputs and pre-check error conditions (observed trigger: Permission error with [REDACTED_API_KEY] and Bearer [REDACTED]).",
+      "diff_preview": "--- baseline/SKILL.md\n+++ candidate/SKILL.md\n@@ -0,0 +1,2 @@\n+### Guardrail: `transcript`\n+- Before calling `transcript`, validate inputs and pre-check error conditions (observed trigger: Permission error with [REDACTED_API_KEY] and Bearer [REDACTED]).\n"
+    },
+    {
+      "proposal_id": "prop-003-user-correction",
+      "category": "user-correction-directive",
+      "trigger_count": 1,
+      "evidence": [
+        "No, always use `--json` flag instead of plain text parsing."
+      ],
+      "proposed_guardrail": "Enforce user-specified workflow constraint derived from explicit feedback: No, always use `--json` flag instead of plain text parsing.",
+      "diff_preview": "--- baseline/SKILL.md\n+++ candidate/SKILL.md\n@@ -0,0 +1,2 @@\n+### Guardrail: User Correction\n+- Enforce user-specified workflow constraint derived from explicit feedback: No, always use `--json` flag instead of plain text parsing.\n"
+    }
+  ]
+}

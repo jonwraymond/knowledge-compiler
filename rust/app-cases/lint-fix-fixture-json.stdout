@@ -1,0 +1,64 @@
+{
+  "success": true,
+  "vault_path": "[CWD]/fix-vault",
+  "bundle_root": ".",
+  "concepts_dir": "wiki",
+  "supported_okf_version": "0.3",
+  "bundle_okf_version": "0.3",
+  "total_markdown_files": 5,
+  "total_wiki_notes": 2,
+  "broken_links": [
+    {
+      "source": "wiki/concepts/Broken Link.md",
+      "target": "Missing Note"
+    }
+  ],
+  "wanted_pages": [
+    {
+      "target": "Missing Note",
+      "inbound_count": 1,
+      "sources": [
+        "wiki/concepts/Broken Link.md"
+      ]
+    }
+  ],
+  "table_invariant_violations": [],
+  "fixed_files": [],
+  "migrated_sources_files": [],
+  "migrated_v03_files": [],
+  "portable_links_files": [],
+  "orphan_notes": [
+    "wiki/concepts/Broken Link.md",
+    "wiki/concepts/Pipe Table.md"
+  ],
+  "missing_from_index": [
+    "wiki/concepts/Broken Link.md",
+    "wiki/concepts/Pipe Table.md"
+  ],
+  "missing_frontmatter": [],
+  "conformance_errors": [],
+  "legacy_sources_notes": [],
+  "dangling_footnotes": [],
+  "stale_notes": [],
+  "stale_verification_notes": [],
+  "stale_syntheses": [],
+  "unlinked_mentions": [],
+  "workspace_profile_warnings": [],
+  "trust_tier_counts": {
+    "unverified": 2,
+    "machine-confirmed": 0,
+    "human-reviewed": 0
+  },
+  "epistemic_edge_counts": {
+    "CORROBORATES": 0,
+    "COMPLEMENTS": 0,
+    "EXTENDS": 0,
+    "CONTRADICTS": 0,
+    "SUPERSEDES": 0
+  },
+  "is_healthy": false,
+  "strict": false,
+  "strict_drift": false,
+  "strict_passed": false,
+  "strict_drift_passed": false
+}

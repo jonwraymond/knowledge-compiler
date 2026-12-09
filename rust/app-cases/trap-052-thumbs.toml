@@ -1,0 +1,4 @@
+bin.name = "knowledge-compiler"
+args = ["👍🏽 thumbs", "--vault", "~/KnowledgeVault"]
+status.code = 2
+fs.sandbox = true

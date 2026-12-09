@@ -1,0 +1,5 @@
+usage: vault-analyze-trace [-h] [--transcript TRANSCRIPT_OPT]
+                           [--error-log ERROR_LOG] [--propose]
+                           [--proposal-dir PROPOSAL_DIR] [--json]
+                           [transcript_path]
+vault-analyze-trace: error: unrecognized arguments: --nope

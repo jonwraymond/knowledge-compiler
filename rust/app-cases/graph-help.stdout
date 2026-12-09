@@ -1,0 +1,21 @@
+usage: vault-graph [-h] [--export [PATH]] [--serve] [--sidecar] [--host HOST]
+                   [--port PORT] [--json]
+                   [vault]
+
+Compile or serve an OKF v0.2 Obsidian Vault WebGL 2D/3D Graph Visualizer.
+
+positional arguments:
+  vault            Path to Obsidian Vault root (defaults to
+                   $OBSIDIAN_VAULT_PATH or ~/ObsidianVault).
+
+options:
+  -h, --help       show this help message and exit
+  --export [PATH]  Export a standalone self-contained WebGL HTML file
+                   (defaults to $XDG_CACHE_HOME/knowledge-
+                   compiler/exports/Obsidian_Vault_WebGL_Graph.html).
+  --serve          Start a local HTTP server on 127.0.0.1.
+  --sidecar        Run as a Antigravity / Antigravity UI Plugin Sidecar using
+                   ANTIGRAVITY_SIDECAR_WEB_PORT.
+  --host HOST      Bind host for --serve mode (default: 127.0.0.1).
+  --port PORT      HTTP server port for --serve mode (default: 8765).
+  --json           Output the compiled graph JSON topology to stdout.

@@ -1,0 +1,33 @@
+============================================================
+🔍 OKF v0.3 Knowledge Compiler Vault Audit Report
+============================================================
+📁 Vault Path: [CWD]/examples/starter-vault (OKF Bundle Root: ., Concepts: wiki/, Spec: 0.3)
+📄 Total Markdown Files: 32
+📚 Total Wiki Concepts: 21
+🛡️ Trust Tiers (OKF §5.3): human-reviewed=0, machine-confirmed=1, unverified=20
+🧭 Explicit 5-Way Epistemic Frontmatter Edges: 57 (CORROBORATES=8, COMPLEMENTS=39, EXTENDS=8, CONTRADICTS=1, SUPERSEDES=1)
+------------------------------------------------------------
+✨ 100% HEALTHY! All links resolve, OKF conformance passes, and index is synchronized.
+🔗 Unlinked Plain-Text Mentions (21):
+   • [wiki/concepts/Cloud Run Serverless Containers.md:66] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/concepts/GKE Autopilot.md:42] 'Workload Identity Federation' -> [[Workload Identity Federation]]
+   • [wiki/concepts/GKE Autopilot.md:51] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/concepts/GKE Autopilot.md:55] 'Workload Identity Federation' -> [[Workload Identity Federation]]
+   • [wiki/concepts/Workload Identity Federation.md:82] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/concepts/Workload Identity Federation.md:85] 'Cloud SQL for PostgreSQL' -> [[Cloud SQL for PostgreSQL]]
+   • [wiki/patterns/OpenTelemetry Trace Propagation Across Services.md:91] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/patterns/OpenTelemetry Trace Propagation Across Services.md:108] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/patterns/OpenTelemetry Trace Propagation Across Services.md:115] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/patterns/Revision Traffic Splitting and Canary Rollback.md:42] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/patterns/Revision Traffic Splitting and Canary Rollback.md:91] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Cloud Run vs GKE Autopilot Decision Matrix.md:47] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Cloud Run vs GKE Autopilot Decision Matrix.md:85] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Cloud Run vs GKE Autopilot Decision Matrix.md:97] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Cloud Run vs GKE Autopilot Decision Matrix.md:101] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Cloud Run vs GKE Autopilot Decision Matrix.md:103] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Cloud Run vs GKE Autopilot Decision Matrix.md:105] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Cloud Run vs GKE Autopilot Decision Matrix.md:110] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Google Cloud Serverless Analytics Reference.md:81] 'Cloud Run' -> [[Cloud Run]]
+   • [wiki/synthesis/Google Cloud Serverless Analytics Reference.md:83] 'Workload Identity Federation' -> [[Workload Identity Federation]]
+   • [wiki/synthesis/Google Cloud Serverless Analytics Reference.md:83] 'Cloud Run' -> [[Cloud Run]]
+============================================================

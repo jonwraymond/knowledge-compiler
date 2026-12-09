@@ -1,0 +1,8 @@
+============================================================
+ Knowledge Compiler — Global Plugin Installer (v1.3.2)
+============================================================
+ Detected Harnesses : Default (~/.gemini/config)
+ Plugin Directory   : [CWD]/日本語 🗄
+ Installed Skills   : distill-session, ingest, vault-correct, vault-graph, vault-lint, vault-pull, vault-query, vault-share, wikiskill
+ Installed Scripts  : __init__.py, analyze_trace.py, compile_graph_html.py, extract_source.py, federation_provider.py, hooks/__init__.py, hooks/auto_sync_vault.py, hooks/log_tool_failure.py, hooks/session_sync.py, init_vault.py, install_plugin.py, okf.py, sanitize_check.py, sync_patterns.py, vault_correct.py, vault_graph.py, vault_hooks.py, vault_lint.py, vault_query.py, wikiskill_eval.py
+============================================================

@@ -1,0 +1,176 @@
+
+🔍 OKF v0.2 Vault Correction Sweep (PLAN / DIFF PREVIEW)
+📁 Vault: [CWD]/examples/starter-vault
+📌 Corrected Fact: "BigQuery partition pruning reduces scanned bytes"
+
+  AUTHORITATIVE (Source of Truth):
+    ✓ wiki/entities/BigQuery.md  ← planned
+
+  RESTATEMENTS (Refactored to Wikilinks):
+    🔗 wiki/concepts/BigQuery Partition Pruning Check.md  → 1 assertion(s) (planned)
+    🔗 wiki/concepts/BigQuery Partitioning and Clustering.md  → 3 assertion(s) (planned)
+    🔗 wiki/patterns/Partition Filter Enforcement Guardrail.md  → 3 assertion(s) (planned)
+    🔗 wiki/synthesis/Google Cloud Serverless Analytics Reference.md  → 1 assertion(s) (planned)
+    🔗 wiki/synthesis/Production Readiness and Observability Checklist.md  → 2 assertion(s) (planned)
+
+  HISTORICAL RECORDS (6 notes preserved):
+    ✋ log.md  (Operations audit log is immutable ledger)
+    ✋ raw/bigquery-governance-notes.md  (Located in record directory 'raw/')
+    ✋ raw/event-analytics-design-brief.md  (Located in record directory 'raw/')
+    ✋ wiki/concepts/Legacy Unpartitioned Daily Batch Table.md  (Frontmatter status is 'deprecated')
+    ✋ wiki/sources/BigQuery Governance Notes Summary.md  (Source summaries in wiki/sources/ represent historical ingest snapshots)
+    ... and 1 more historical notes.
+
+  PLANNED DIFFS:
+--- a/wiki/entities/BigQuery.md
++++ b/wiki/entities/BigQuery.md
+@@ -41,6 +41,7 @@
+   - "/wiki/concepts/BigQuery Partitioning and Clustering.md"
+   - "/wiki/patterns/Partition Filter Enforcement Guardrail.md"
+   - "/wiki/concepts/BigQuery Partition Pruning Check.md"
++updated: [..]
+ ---
+ 
+ # BigQuery
+@@ -68,7 +69,7 @@
+ | Retention | Raw event partitions expire after 400 days | [Governance notes](../sources/BigQuery%20Governance%20Notes%20Summary.md) |
+ | Verification | Weekly pruning check over the last 7 days of jobs | [Governance notes](../sources/BigQuery%20Governance%20Notes%20Summary.md) |
+ 
+-Three notes build on this table layout. [BigQuery Partitioning and Clustering](../concepts/BigQuery%20Partitioning%20and%20Clustering.md) explains it, [Partition Filter Enforcement Guardrail](../patterns/Partition%20Filter%20Enforcement%20Guardrail.md) enforces it, and [BigQuery Partition Pruning Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) measures whether queries benefit from it. The table it replaces is described in [Legacy Unpartitioned Daily Batch Table](../concepts/Legacy%20Unpartitioned%20Daily%20Batch%20Table.md).
++Three notes build on this table layout. [BigQuery Partitioning and Clustering](../concepts/BigQuery%20Partitioning%20and%20Clustering.md) explains it, [Partition Filter Enforcement Guardrail](../patterns/Partition%20Filter%20Enforcement%20Guardrail.md) enforces it, and [BigQuery partition pruning reduces scanned bytes Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) measures whether queries benefit from it. The table it replaces is described in [Legacy Unpartitioned Daily Batch Table](../concepts/Legacy%20Unpartitioned%20Daily%20Batch%20Table.md).
+ 
+ ## Operating Notes
+ 
+@@ -80,7 +81,7 @@
+ 
+ ## Related Notes
+ 
+-- Concepts: [BigQuery Partitioning and Clustering](../concepts/BigQuery%20Partitioning%20and%20Clustering.md), [BigQuery Partition Pruning Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md), [Legacy Unpartitioned Daily Batch Table](../concepts/Legacy%20Unpartitioned%20Daily%20Batch%20Table.md)
++- Concepts: [BigQuery Partitioning and Clustering](../concepts/BigQuery%20Partitioning%20and%20Clustering.md), [BigQuery partition pruning reduces scanned bytes Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md), [Legacy Unpartitioned Daily Batch Table](../concepts/Legacy%20Unpartitioned%20Daily%20Batch%20Table.md)
+ - Pattern: [Partition Filter Enforcement Guardrail](../patterns/Partition%20Filter%20Enforcement%20Guardrail.md)
+ - Sources: [BigQuery Governance Notes Summary](../sources/BigQuery%20Governance%20Notes%20Summary.md), [Event Analytics Design Brief Summary](../sources/Event%20Analytics%20Design%20Brief%20Summary.md)
+ - Synthesis: [Google Cloud Serverless Analytics Reference](../synthesis/Google%20Cloud%20Serverless%20Analytics%20Reference.md), [Production Readiness and Observability Checklist](../synthesis/Production%20Readiness%20and%20Observability%20Checklist.md)
+--- a/wiki/concepts/BigQuery Partition Pruning Check.md
++++ b/wiki/concepts/BigQuery Partition Pruning Check.md
+@@ -33,9 +33,10 @@
+   at: "[..]T00:00:00Z"
+ x-kc-corroborates:
+   - "/wiki/concepts/BigQuery Partitioning and Clustering.md"
++updated: [..]
+ ---
+ 
+-# BigQuery Partition Pruning Check
++# BigQuery [[BigQuery]] Check
+ 
+ This Attested Computation turns the design rules in [BigQuery Partitioning and Clustering](BigQuery%20Partitioning%20and%20Clustering.md) into evidence. For each recent single-table query against a partitioned table, it compares the bytes the query processed with the logical size of the table it read. A `scan_ratio` near 1.0 means the query read about as much data as the table holds, so its partition filter, if it had one, pruned almost nothing.[^bq-jobs-view][^bq-table-storage]
+--- a/wiki/concepts/BigQuery Partitioning and Clustering.md
++++ b/wiki/concepts/BigQuery Partitioning and Clustering.md
+@@ -29,6 +29,7 @@
+   - "/wiki/patterns/Partition Filter Enforcement Guardrail.md"
+ x-kc-supersedes:
+   - "/wiki/concepts/Legacy Unpartitioned Daily Batch Table.md"
++updated: [..]
+ ---
+ 
+ # BigQuery Partitioning and Clustering
+@@ -44,7 +45,7 @@
+ - **Require Partition Filters**: Set `require_partition_filter = TRUE` on large tables so a query without a usable filter on the partitioning column fails instead of scanning the full history.[^bq-create-partitions]
+ - **Expire Old Partitions**: Set `partition_expiration_days` so partitions past their retention period are dropped automatically rather than removed with large `DELETE` statements.[^bq-create-partitions]
+ - **Order Clustering Columns Deliberately**: Column order sets the sort precedence. A query that filters on the first clustering column, or on the first and second together, benefits most, while a filter on only a later column benefits less.[^bq-clustered-tables]
+-- **Treat Estimates as Upper Bounds**: A dry run reflects partition pruning before execution, but block pruning from clustering is known only after the query runs. Measure the real effect with [BigQuery Partition Pruning Check](BigQuery%20Partition%20Pruning%20Check.md).[^bq-clustered-tables]
++- **Treat Estimates as Upper Bounds**: A dry run reflects [[BigQuery]] before execution, but block pruning from clustering is known only after the query runs. Measure the real effect with [BigQuery [[BigQuery]] Check](BigQuery%20Partition%20Pruning%20Check.md).[^bq-clustered-tables]
+ 
+ ## Reference Table Definition
+ 
+@@ -85,7 +86,7 @@
+ ## Related Notes
+ 
+ - [BigQuery](../entities/BigQuery.md)
+-- [BigQuery Partition Pruning Check](BigQuery%20Partition%20Pruning%20Check.md)
++- [BigQuery [[BigQuery]] Check](BigQuery%20Partition%20Pruning%20Check.md)
+ - [Partition Filter Enforcement Guardrail](../patterns/Partition%20Filter%20Enforcement%20Guardrail.md)
+ - [Legacy Unpartitioned Daily Batch Table](Legacy%20Unpartitioned%20Daily%20Batch%20Table.md) (deprecated predecessor)
+ - [Cloud Run Serverless Containers](Cloud%20Run%20Serverless%20Containers.md)
+--- a/wiki/patterns/Partition Filter Enforcement Guardrail.md
++++ b/wiki/patterns/Partition Filter Enforcement Guardrail.md
+@@ -29,6 +29,7 @@
+   - "/wiki/concepts/BigQuery Partitioning and Clustering.md"
+ x-kc-complements:
+   - "/wiki/concepts/BigQuery Partition Pruning Check.md"
++updated: [..]
+ ---
+ 
+ # Partition Filter Enforcement Guardrail
+@@ -97,7 +98,7 @@
+ ## Rollout on Existing Tables
+ 
+ - **Inventory**: List base tables that do not yet have the option, using the `TABLE_OPTIONS` view.[^bq-table-options]
+-- **Observe**: Find the queries that would start failing, using the job history that [BigQuery Partition Pruning Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) already reads.
++- **Observe**: Find the queries that would start failing, using the job history that [BigQuery [[BigQuery]] Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) already reads.
+ - **Enforce**: Apply the `ALTER TABLE` statement table by table, starting with the largest.
+ - **Retain**: Add `partition_expiration_days` so old partitions are removed automatically.[^bq-manage-partitioned]
+ 
+@@ -121,7 +122,7 @@
+ 
+ ## Trade-offs
+ 
+-- **A filter is required, a narrow filter is not**: `WHERE event_ts > TIMESTAMP('1970-01-01')` satisfies the rule and still reads everything. Pair the guardrail with [BigQuery Partition Pruning Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) to see how much each query actually scans. The governance notes add a second limit for the same reason: scheduled queries and dashboard connections set a maximum bytes billed value, so an over-wide query fails instead of running.
++- **A filter is required, a narrow filter is not**: `WHERE event_ts > TIMESTAMP('1970-01-01')` satisfies the rule and still reads everything. Pair the guardrail with [BigQuery [[BigQuery]] Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) to see how much each query actually scans. The governance notes add a second limit for the same reason: scheduled queries and dashboard connections set a maximum bytes billed value, so an over-wide query fails instead of running.
+ - **Existing queries break at once**: Turning the option on fails every unfiltered reader immediately. Stage the change and announce it.
+ - **Small or short-lived tables may not need it**: Reference tables that are read in full by design can leave the option off. Whether a short-lived sandbox dataset needs the rule is an open item in the governance notes.
+ - **Full-history jobs stay possible**: A backfill or training job can pass an explicit wide range. The intent is then visible in the SQL instead of implied by omission.
+@@ -129,6 +130,6 @@
+ ## Related Notes
+ 
+ - [BigQuery Partitioning and Clustering](../concepts/BigQuery%20Partitioning%20and%20Clustering.md) defines the layout this guardrail protects.
+-- [BigQuery Partition Pruning Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) measures whether queries prune in practice.
++- [BigQuery [[BigQuery]] Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) measures whether queries prune in practice.
+ - [BigQuery Governance Notes Summary](../sources/BigQuery%20Governance%20Notes%20Summary.md) records the rule that every partitioned table in the `analytics` dataset sets this option.
+ - [Production Readiness and Observability Checklist](../synthesis/Production%20Readiness%20and%20Observability%20Checklist.md) lists the guardrail as a launch gate.
+--- a/wiki/synthesis/Google Cloud Serverless Analytics Reference.md
++++ b/wiki/synthesis/Google Cloud Serverless Analytics Reference.md
+@@ -32,6 +32,7 @@
+   - "/wiki/concepts/BigQuery Partitioning and Clustering.md"
+   - "/wiki/concepts/BigQuery Partition Pruning Check.md"
+   - "/wiki/concepts/Event-Driven PubSub Pipelines.md"
++updated: [..]
+ ---
+ 
+ # Google Cloud Serverless Analytics Reference
+@@ -93,7 +94,7 @@
+ - **Stateless edge and ingestion**: Deploy bursty HTTP APIs and webhook receivers on [Cloud Run Serverless Containers](../concepts/Cloud%20Run%20Serverless%20Containers.md) so capacity follows demand, and release them with [Revision Traffic Splitting and Canary Rollback](../patterns/Revision%20Traffic%20Splitting%20and%20Canary%20Rollback.md).
+ - **Asynchronous backbone**: Use the delivery modes in [Event-Driven PubSub Pipelines](../concepts/Event-Driven%20PubSub%20Pipelines.md) to separate ingestion from processing and to absorb bursts.
+ - **Stateful and operator-driven services**: Run long-lived Kubernetes workloads, custom controllers, and multi-container pods on [GKE Autopilot](../concepts/GKE%20Autopilot.md).
+-- **Analytical storage layout**: Land telemetry in tables configured with [BigQuery Partitioning and Clustering](../concepts/BigQuery%20Partitioning%20and%20Clustering.md) and validate scan efficiency with [BigQuery Partition Pruning Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md).
++- **Analytical storage layout**: Land telemetry in tables configured with [BigQuery Partitioning and Clustering](../concepts/BigQuery%20Partitioning%20and%20Clustering.md) and validate scan efficiency with [BigQuery [[BigQuery]] Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md).
+ 
+ ## Operating the Reference
+--- a/wiki/synthesis/Production Readiness and Observability Checklist.md
++++ b/wiki/synthesis/Production Readiness and Observability Checklist.md
+@@ -43,6 +43,7 @@
+   - "/wiki/patterns/Revision Traffic Splitting and Canary Rollback.md"
+   - "/wiki/patterns/Idempotent Event Consumer and Dead-Letter Queue.md"
+   - "/wiki/concepts/BigQuery Partition Pruning Check.md"
++updated: [..]
+ ---
+ 
+ # Production Readiness and Observability Checklist
+@@ -87,13 +88,13 @@
+ - **Identity comes first**: Trace exporters, publishers, and database clients all authenticate as the workload. When identity is misconfigured the first symptom is often missing telemetry, which looks like an observability fault. Closing [Workload Identity Federation](../concepts/Workload%20Identity%20Federation.md) first removes that ambiguity.
+ - **Idempotency makes rollback safe**: A rollback replays work that was in flight. Without the deduplication keys from [Idempotent Event Consumer and Dead-Letter Queue](../patterns/Idempotent%20Event%20Consumer%20and%20Dead-Letter%20Queue.md), [Revision Traffic Splitting and Canary Rollback](../patterns/Revision%20Traffic%20Splitting%20and%20Canary%20Rollback.md) would trade one incident for another.
+ - **Tracing is the evidence for the other gates**: The revision attribute shows which revision handled a request, repeated process spans show retries, and the SQL comment ties a slow statement to its request. [OpenTelemetry Trace Propagation Across Services](../patterns/OpenTelemetry%20Trace%20Propagation%20Across%20Services.md) is therefore a dependency of the rollout and consumer gates, not an optional extra.
+-- **Prevention and measurement are different controls**: [Partition Filter Enforcement Guardrail](../patterns/Partition%20Filter%20Enforcement%20Guardrail.md) blocks unfiltered queries at query time, while [BigQuery Partition Pruning Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) measures what queries actually scanned. The gate asks for both because a required filter can still be too wide.
++- **Prevention and measurement are different controls**: [Partition Filter Enforcement Guardrail](../patterns/Partition%20Filter%20Enforcement%20Guardrail.md) blocks unfiltered queries at query time, while [BigQuery [[BigQuery]] Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) measures what queries actually scanned. The gate asks for both because a required filter can still be too wide.
+ 
+ ## Review Cadence
+ 
+ - **Before the first launch**: Pass all five gates and record the evidence.
+ - **Every release**: Run gates 2 and 3 in the delivery pipeline.
+-- **Weekly**: Run [BigQuery Partition Pruning Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) over the last 7 days of jobs, as the governance notes require, and review the dead-letter subscription.
++- **Weekly**: Run [BigQuery [[BigQuery]] Check](../concepts/BigQuery%20Partition%20Pruning%20Check.md) over the last 7 days of jobs, as the governance notes require, and review the dead-letter subscription.
+ - **After an incident**: Add the signal that would have caught it, then update this note.
+ 
+ ## Source Context
+
+📊 Summary: 1 authoritative, 5 restatements, 6 historical notes preserved.
+Plan preview completed (0 files modified). Re-run with --apply to write changes.

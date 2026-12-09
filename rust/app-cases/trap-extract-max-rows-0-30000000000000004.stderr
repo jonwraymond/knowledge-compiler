@@ -1,0 +1,4 @@
+usage: vault-extract [-h] [--vault VAULT] [--force] [--rebuild-cache]
+                     [--max-rows MAX_ROWS]
+                     [target]
+vault-extract: error: argument --max-rows: invalid int value: '0.30000000000000004'

@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "decision": "REJECTED",
+  "accepted": false,
+  "skill_name": "sample-skill",
+  "baseline_skill": "[CWD]/base_SKILL.md",
+  "candidate_skill": "[CWD]/cand_SKILL.md",
+  "eval_suite": "[CWD]/eval_suite.json",
+  "valid_frontmatter": true,
+  "size_ok": false,
+  "utf8_bytes": 150,
+  "max_bytes": -7,
+  "frontmatter_errors": [
+    "Candidate SKILL.md exceeds max byte budget (150 > -7 bytes)."
+  ],
+  "isolation_violations": [],
+  "total_cases": 2,
+  "baseline_passed": 1,
+  "candidate_passed": 2,
+  "regressions": [],
+  "case_results": [
+    {
+      "id": "c1",
+      "baseline_passed": true,
+      "candidate_passed": true,
+      "missing_required": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "c2",
+      "baseline_passed": false,
+      "candidate_passed": true,
+      "missing_required": [],
+      "forbidden_hits": []
+    }
+  ],
+  "diff_summary": "--- baseline/SKILL.md\n+++ candidate/SKILL.md\n@@ -1,7 +1,8 @@\n ---\n name: sample-skill\n-description: Baseline test skill.\n+description: Improved test skill.\n ---\n # Sample Skill\n \n Step 1: Run vault_lint --fix.\n+Step 2: Pass --json for structured checks.",
+  "impact_ledger_updated": null
+}

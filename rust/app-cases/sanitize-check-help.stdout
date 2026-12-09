@@ -1,0 +1,24 @@
+usage: vault-sanitize-check [-h] [--strict] [--fix] [--repo-root REPO_ROOT]
+                            [--vault VAULT] [--json]
+                            [targets ...]
+
+Strict Semantic DLP, Air-Gap & Private Entity Link Scanner/Rewriter for shared
+OKF pattern repositories.
+
+positional arguments:
+  targets               Files or directories to scan (defaults to ~/shared-
+                        okf-patterns).
+
+options:
+  -h, --help            show this help message and exit
+  --strict              Enforce zero broken [[wikilinks]] and zero private
+                        vault link prefixes.
+  --fix, --rewrite-entities
+                        Automatically convert private wiki/entities/ &
+                        customer wikilinks into clean archetype prose.
+  --repo-root REPO_ROOT
+                        Root of shared patterns repository for wikilink
+                        resolution.
+  --vault VAULT         Optional local ObsidianVault root to load dynamic
+                        customer names & archetypes.
+  --json                Emit JSON report.

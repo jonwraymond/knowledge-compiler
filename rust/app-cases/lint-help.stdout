@@ -1,0 +1,47 @@
+usage: vault-lint [-h] [--fix] [--migrate-sources] [--migrate-v03]
+                  [--portable-links] [--strict] [--strict-drift] [--mentions]
+                  [--dedup-manifest OUT_JSON] [--apply-manifest IN_JSON]
+                  [--approve-human NOTE_PATH] [--actor ACTOR] [--json]
+                  [--check-okf-upstream]
+                  [vault]
+
+Audit and lint an OKF v0.3/v0.2 Knowledge Compiler Obsidian Vault.
+
+positional arguments:
+  vault                 Path to vault root (default: current directory or
+                        auto-detected).
+
+options:
+  -h, --help            show this help message and exit
+  --fix                 Automatically fix table pipe escaping invariants.
+  --migrate-sources     With --fix, deterministically convert legacy string
+                        `sources:` entries in wiki/ to `{id, resource}`.
+  --migrate-v03         With --fix, deterministically upgrade index.md
+                        (okf_version: '0.3'), log.md (frontmatter-free ##
+                        YYYY-MM-DD), bare bundle-root path fields, bare
+                        epistemic keys (-> x-kc-*), and missing
+                        wiki/**/index.md files to OKF v0.3.
+  --portable-links      With --fix, deterministically rewrite resolved
+                        Obsidian [[wikilinks]] in living notes to OKF v0.3 RFC
+                        3986 relative Markdown links and x-kc-* bundle-root
+                        paths.
+  --strict              Fail with exit code 1 on stale_notes, orphan_notes,
+                        missing_from_index, or legacy_sources_notes.
+  --strict-drift        Fail with exit code 1 if stale_syntheses or strict
+                        warnings are present.
+  --mentions            Scan living wiki/ prose for plain-text mentions of
+                        entities/concepts not yet [[wikilinked]].
+  --dedup-manifest OUT_JSON
+                        Read-only scan for duplicate entities/concepts; write
+                        review manifest JSON without modifying vault files.
+  --apply-manifest IN_JSON
+                        Apply ONLY approved entries in a dedup manifest using
+                        SHA-256 CAS verification.
+  --approve-human NOTE_PATH
+                        Stamp human verification (`verified: [{by: human:<id>,
+                        at: ...}]`) onto a wiki/ note.
+  --actor ACTOR         Human actor for --approve-human (default:
+                        human:<USER>).
+  --json                Output audit results in JSON format.
+  --check-okf-upstream  Check https://github.com/open-knowledge-format/open-
+                        knowledge-format for a newer OKF spec version.

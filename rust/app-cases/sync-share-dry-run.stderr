@@ -1,0 +1,6 @@
+🚨 Security Violation: Mandatory egress security check failed for 'wiki/concepts/BigQuery Partitioning and Clustering.md':
+  - Customer name detected in note path/stem: 'BigQuery'
+  - Customer name detected in frontmatter 'title': 'BigQuery'
+  - Customer name detected in frontmatter list item: 'BigQuery'
+  - Customer name detected [raw]: 'BigQuery'
+  - Customer name detected [raw]: 'bigquery'

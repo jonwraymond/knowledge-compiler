@@ -1,0 +1,5 @@
+usage: vault-wikiskill-eval [-h] --baseline-skill BASELINE_SKILL
+                            --candidate-skill CANDIDATE_SKILL
+                            --eval-suite EVAL_SUITE [--max-bytes MAX_BYTES]
+                            [--vault VAULT] [--apply-impact] [--json]
+vault-wikiskill-eval: error: argument --max-bytes: invalid int value: '0.30000000000000004'

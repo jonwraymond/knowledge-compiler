@@ -1,0 +1,16 @@
+{
+  "raw/bigquery-governance-notes.md": {
+    "sha256": "f34fad4a5767e9ee21a0cb2f003060dcf6d3ad4e36c3e7e43148ddee26fb45f6",
+    [..]
+    "size_bytes": 5895,
+    "output_md": "raw/bigquery-governance-notes.md",
+    [..]
+  },
+  "raw/event-analytics-design-brief.md": {
+    "sha256": "de7795d98ba229a0fb149adc493fcda9b3b82279738ed871bfbe08f40d4d6c23",
+    [..]
+    "size_bytes": 10164,
+    "output_md": "raw/event-analytics-design-brief.md",
+    [..]
+  }
+}

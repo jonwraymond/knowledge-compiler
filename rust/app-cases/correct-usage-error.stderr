@@ -1,0 +1,5 @@
+usage: vault-correct [-h] [--stale STALE] [--target TARGET]
+                     [--replacement REPLACEMENT] [--vault-path VAULT_PATH]
+                     [--apply] [--dry-run] [--auto] [--json]
+                     [fact]
+vault-correct: error: unrecognized arguments: --nope

@@ -1,0 +1,4 @@
+bin.name = "knowledge-compiler"
+args = ["BigQuery partition pruning", "--vault", "İstanbul"]
+status.code = 2
+fs.sandbox = true

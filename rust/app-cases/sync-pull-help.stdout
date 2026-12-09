@@ -1,0 +1,21 @@
+usage: vault-sync-patterns pull [-h] [--repo-dir REPO_DIR]
+                                [--repo-url REPO_URL] [--no-auto-clone]
+                                [--no-git-pull] [--overwrite] [--vault VAULT]
+                                [--dry-run]
+
+options:
+  -h, --help            show this help message and exit
+  --repo-dir, --patterns-repo REPO_DIR
+                        Local directory of the shared patterns clone (auto-
+                        resolved or auto-cloned if omitted).
+  --repo-url REPO_URL   Optional Git URL to auto-clone if the shared patterns
+                        repository is not present locally.
+  --no-auto-clone       Disable automatic git clone when the shared patterns
+                        repository is not found locally.
+  --no-git-pull         Skip running `git pull --ff-only` on an existing local
+                        shared patterns clone.
+  --overwrite           Overwrite existing local vault files even if local
+                        `updated:` is newer.
+  --vault VAULT         Path to local vault root.
+  --dry-run             Preview incoming patterns without modifying local
+                        vault.

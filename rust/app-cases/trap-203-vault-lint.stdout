@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "error": "Vault directory not found: \u65e5\u672c\u8a9e",
+  "vault_path": "\u65e5\u672c\u8a9e",
+  "is_healthy": false
+}
