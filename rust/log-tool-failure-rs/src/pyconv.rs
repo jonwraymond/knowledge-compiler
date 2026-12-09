@@ -94,6 +94,19 @@ pub fn from_py(obj: &Bound<'_, PyAny>) -> Result<Value, String> {
     if obj.is_instance_of::<PyBytes>() {
         return Ok(json!({"$bytes": obj.extract::<Vec<u8>>().map_err(|e| e.to_string())?}));
     }
+    if let Ok(path_type) = obj
+        .py()
+        .import("pathlib")
+        .and_then(|module| module.getattr("Path"))
+    {
+        if obj.is_instance(&path_type).map_err(|e| e.to_string())? {
+            let path = obj
+                .call_method0("__fspath__")
+                .and_then(|value| value.extract::<String>())
+                .map_err(|e| e.to_string())?;
+            return Ok(json!({"$path": path}));
+        }
+    }
     Err(type_error(obj))
 }
 

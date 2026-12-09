@@ -133,8 +133,7 @@ pub fn detect_harness(payload: Option<serde_json::Value>) -> Result<String, Stri
     Ok("antigravity".to_string())
 }
 
-/// Port of `get_plugin_data_dir` (`scripts/hooks/log_tool_failure.py:144`).
-pub fn get_plugin_data_dir() -> Result<serde_json::Value, String> {
+fn plugin_data_dir() -> PathBuf {
     for env_key in [
         "PLUGIN_DATA",
         "ANTIGRAVITY_EXECUTABLE_DATA_DIR",
@@ -145,39 +144,43 @@ pub fn get_plugin_data_dir() -> Result<serde_json::Value, String> {
             if !val.is_empty() {
                 let path = expand_user(PathBuf::from(val));
                 if path.is_absolute() {
-                    return Ok(serde_json::json!({"$path": path.to_string_lossy().to_string()}));
+                    return path;
                 }
             }
         }
     }
-    // Default fallback
-    let home = std::env::var("HOME").unwrap_or_else(|_| "/root".to_string());
-    Ok(serde_json::json!({"$path": format!("{}/.local/share/knowledge-compiler", home)}))
+    expand_user(PathBuf::from("~/.local/share/knowledge-compiler"))
+}
+
+fn path_marker(path: &Path) -> serde_json::Value {
+    serde_json::json!({"$path": path.to_string_lossy()})
+}
+
+/// Port of `get_plugin_data_dir` (`scripts/hooks/log_tool_failure.py:144`).
+pub fn get_plugin_data_dir() -> Result<serde_json::Value, String> {
+    Ok(path_marker(&plugin_data_dir()))
 }
 
 /// Port of `resolve_default_trace_file` (`scripts/hooks/log_tool_failure.py:155`).
 ///
 /// `cwd` defaults to `None` in the source.
 pub fn resolve_default_trace_file(
-    _cwd: Option<serde_json::Value>,
+    cwd: Option<serde_json::Value>,
 ) -> Result<serde_json::Value, String> {
+    let _ = cwd;
     if let Ok(xdg) = std::env::var("XDG_STATE_HOME") {
         let xdg = xdg.trim();
         if !xdg.is_empty() {
             let path = expand_user(PathBuf::from(xdg));
             if path.is_absolute() {
-                return Ok(
-                    serde_json::json!({"$path": path.join("knowledge-compiler/logs/error_traces.jsonl").to_string_lossy().to_string()}),
-                );
+                return Ok(path_marker(
+                    &path.join("knowledge-compiler/logs/error_traces.jsonl"),
+                ));
             }
         }
     }
-    // Fallback to plugin data dir + logs
-    let data_dir: String = get_plugin_data_dir()?
-        .as_str()
-        .unwrap_or("/root/.local/share/knowledge-compiler")
-        .to_string();
-    Ok(serde_json::json!({"$path": format!("{}/logs/error_traces.jsonl", data_dir)}))
+    let data_dir = plugin_data_dir();
+    Ok(path_marker(&data_dir.join("logs/error_traces.jsonl")))
 }
 
 /// Port of `redact_secrets` (`scripts/hooks/log_tool_failure.py:166`).
