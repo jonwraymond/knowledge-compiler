@@ -20,3 +20,12 @@ Live, append-only record of every gated unit. One row per unit. Update only afte
 
 **Next planned**  
 Wave 0 leaf modules listed in `PORTING.md`.
+
+**Blocked attempt (not a gated row)**
+| Date (UTC) | Unit | Command | Exit | Pass counts | Why stopped |
+|------------|------|---------|------|-------------|-------------|
+| 2026-12-20 | `sidecars/vault_graph/` | `rust-anything bridge . 'sidecars/vault_graph/' -o rust/vault-graph-sidecar-rs --name vault-graph-sidecar-rs` | 2 | no crate, no record, no diff, no gate | `server.py` has no `def`/`class`. rust-anything: `unit sidecars/vault_graph/ exports no functions; bridge a unit with an exported function API`. No files written. |
+
+**Next leaf the analysis names**
+- Wave-0 table row after this unit: `rust/tools/` (blocked: dynamic code). The next wave-0 unit with exported functions is `scripts/hooks/` (`auto_sync_vault.py` 25 defs, `session_sync.py` 13 defs; `log_tool_failure.py` already gated).
+- Start-here #1: `skills/wikiskill/scripts/` (`analyze_trace.py`, 12 defs, readiness 41).
