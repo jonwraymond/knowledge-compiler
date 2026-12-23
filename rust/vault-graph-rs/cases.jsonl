@@ -385,6 +385,14 @@
 {"fn": "get_or_create_owner_token", "args": [9007199254740993], "error": "ValueError: VAULT_GRAPH_OWNER_TOKEN must be at least 32 characters long."}
 {"fn": "get_or_create_owner_token", "args": [9223372036854775807], "error": "ValueError: VAULT_GRAPH_OWNER_TOKEN must be at least 32 characters long."}
 {"fn": "get_or_create_owner_token", "args": [-9223372036854775808], "error": "ValueError: VAULT_GRAPH_OWNER_TOKEN must be at least 32 characters long."}
+{"fn": "build_vault_graph", "args": [true, 0], "kwargs": {"include_remote_tier": true, "has_sample_vault": false, "is_sample_mode": false}, "error": "AttributeError: 'bool' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [["a", 1], null], "kwargs": {"include_remote_tier": false, "has_sample_vault": true, "is_sample_mode": false}, "error": "AttributeError: 'list' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [true, 0], "kwargs": {"has_sample_vault": false, "is_sample_mode": false}, "error": "AttributeError: 'bool' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [true, 0], "kwargs": {"include_remote_tier": true, "is_sample_mode": false}, "error": "AttributeError: 'bool' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [true, 0], "kwargs": {"include_remote_tier": true, "has_sample_vault": false}, "error": "AttributeError: 'bool' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": [true, null, true], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'bool'"}
+{"fn": "export_graph_html", "args": [true, "a😀b😀c"], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'bool'"}
+{"fn": "export_graph_html", "args": [true, null, {"$undefined": true}], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'bool'"}
 {"fn": "infer_epistemic_edge_type", "args": [""], "ok": "LINKS_TO"}
 {"fn": "infer_epistemic_edge_type", "args": ["", null], "ok": "LINKS_TO"}
 {"fn": "infer_epistemic_edge_type", "args": ["plain text"], "ok": "LINKS_TO"}
@@ -3457,3 +3465,68 @@
 {"fn": "discover_remote_tier_nodes", "args": [], "ok": []}
 {"fn": "resolve_sample_vault_root", "args": [], "ok": {"$repr": "PosixPath"}}
 {"fn": "resolve_sample_vault_bundle", "args": [], "ok": null}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", null], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true], "error": "TypeError: build_vault_graph() takes from 1 to 2 positional arguments but 5 were given"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault/wiki"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault/wiki", null], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault/wiki", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true], "error": "TypeError: build_vault_graph() takes from 1 to 2 positional arguments but 5 were given"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/does-not-exist"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/does-not-exist", null], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/does-not-exist", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true], "error": "TypeError: build_vault_graph() takes from 1 to 2 positional arguments but 5 were given"}
+{"fn": "build_vault_graph", "args": [""], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["", null], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true], "error": "TypeError: build_vault_graph() takes from 1 to 2 positional arguments but 5 were given"}
+{"fn": "build_vault_graph", "args": ["."], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [".", null], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [".", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true], "error": "TypeError: build_vault_graph() takes from 1 to 2 positional arguments but 5 were given"}
+{"fn": "build_vault_graph", "args": ["examples/starter-vault"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["examples/starter-vault", null], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true], "error": "TypeError: build_vault_graph() takes from 1 to 2 positional arguments but 5 were given"}
+{"fn": "build_vault_graph", "args": [null], "error": "AttributeError: 'NoneType' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [null, 5], "error": "AttributeError: 'NoneType' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [5], "error": "AttributeError: 'int' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [5, 5], "error": "AttributeError: 'int' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [true], "error": "AttributeError: 'bool' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [true, 5], "error": "AttributeError: 'bool' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [["x"]], "error": "AttributeError: 'list' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [["x"], 5], "error": "AttributeError: 'list' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [{"a": 1}], "error": "AttributeError: 'dict' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": [{"a": 1}, 5], "error": "AttributeError: 'dict' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", 5], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["a", "b", true, false, true], "error": "TypeError: build_vault_graph() takes from 1 to 2 positional arguments but 5 were given"}
+{"fn": "build_vault_graph", "args": ["a", "b"], "kwargs": {"include_remote_tier": true, "has_sample_vault": true, "is_sample_mode": true}, "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["a", null], "kwargs": {"include_remote_tier": true}, "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["a", null], "kwargs": {"has_sample_vault": true}, "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "build_vault_graph", "args": ["a", null], "kwargs": {"is_sample_mode": true}, "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html", true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", 5], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", null, true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": [""], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html", true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["", 5], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "export_graph_html", "args": ["", null, true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["."], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": [".", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": [".", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html", true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": [".", 5], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "export_graph_html", "args": [".", null, true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["examples/starter-vault"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html", true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": ["examples/starter-vault", 5], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "export_graph_html", "args": ["examples/starter-vault", null, true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "export_graph_html", "args": [null, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'NoneType'"}
+{"fn": "export_graph_html", "args": [null], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'NoneType'"}
+{"fn": "export_graph_html", "args": [5, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "export_graph_html", "args": [5], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "export_graph_html", "args": [["x"], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'list'"}
+{"fn": "export_graph_html", "args": [["x"]], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'list'"}
+{"fn": "export_graph_html", "args": [{"a": 1}, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'"}
+{"fn": "export_graph_html", "args": [{"a": 1}], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'dict'"}
+{"fn": "export_graph_html", "args": ["a", "", false], "error": "ValueError: Export output path is a directory, expected file path: /home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/tmp-engineer/rust-anything-app-unit-1715707-0"}
+{"fn": "export_graph_html", "args": ["a", ".", true], "error": "ValueError: Export output path is a directory, expected file path: /home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/tmp-engineer/rust-anything-app-unit-1715707-0"}
+{"fn": "export_graph_html", "args": ["a", "sub/dir/out.html", false], "error": "AttributeError: 'str' object has no attribute 'resolve'"}

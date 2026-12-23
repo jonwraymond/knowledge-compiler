@@ -88,6 +88,32 @@ dependencies = [
 ]
 
 [[package]]
+name = "fancy-regex"
+version = "0.20.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0a2e16b9a584b602f1e0e5e22c30ca0906786088c27500653e432d086def8b53"
+dependencies = [
+ "bit-set",
+ "regex-automata",
+ "regex-syntax",
+]
+
+[[package]]
+name = "federation-provider-rs"
+version = "0.1.0"
+dependencies = [
+ "fancy-regex 0.20.2",
+ "kc-vault-shared",
+ "okf-rs",
+ "pyo3",
+ "serde",
+ "serde_json",
+ "sync-patterns-rs",
+ "vault-lint-rs",
+ "vault-query-rs",
+]
+
+[[package]]
 name = "foldhash"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -126,10 +152,30 @@ dependencies = [
 ]
 
 [[package]]
+name = "init-vault-rs"
+version = "0.1.0"
+dependencies = [
+ "kc-vault-shared",
+ "pyo3",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "itoa"
 version = "1.0.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
+
+[[package]]
+name = "kc-vault-shared"
+version = "0.1.0"
+dependencies = [
+ "ryu",
+ "serde",
+ "serde_json",
+ "sha2",
+]
 
 [[package]]
 name = "libc"
@@ -142,6 +188,16 @@ name = "memchr"
 version = "2.8.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36"
+
+[[package]]
+name = "okf-rs"
+version = "0.1.0"
+dependencies = [
+ "kc-vault-shared",
+ "pyo3",
+ "serde",
+ "serde_json",
+]
 
 [[package]]
 name = "once_cell"
@@ -332,10 +388,31 @@ dependencies = [
 ]
 
 [[package]]
+name = "sync-patterns-rs"
+version = "0.1.0"
+dependencies = [
+ "fancy-regex 0.20.2",
+ "init-vault-rs",
+ "kc-vault-shared",
+ "okf-rs",
+ "pyo3",
+ "serde",
+ "serde_json",
+ "sha2",
+ "unicode-normalization",
+]
+
+[[package]]
 name = "target-lexicon"
 version = "0.13.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8c447be3a2abfa84b2d91680c56600bd6b2873866de27b36ec911be705e291da"
+
+[[package]]
+name = "tinyvec"
+version = "1.13.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
 
 [[package]]
 name = "typenum"
@@ -350,10 +427,21 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
+name = "unicode-normalization"
+version = "0.1.26"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d"
+dependencies = [
+ "tinyvec",
+]
+
+[[package]]
 name = "vault-graph-rs"
 version = "0.1.0"
 dependencies = [
- "fancy-regex",
+ "fancy-regex 0.19.2",
+ "federation-provider-rs",
+ "okf-rs",
  "once_cell",
  "pyo3",
  "regex",
@@ -361,6 +449,33 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+ "sync-patterns-rs",
+]
+
+[[package]]
+name = "vault-lint-rs"
+version = "0.1.0"
+dependencies = [
+ "fancy-regex 0.20.2",
+ "kc-vault-shared",
+ "okf-rs",
+ "pyo3",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
+name = "vault-query-rs"
+version = "0.1.0"
+dependencies = [
+ "fancy-regex 0.20.2",
+ "kc-vault-shared",
+ "okf-rs",
+ "pyo3",
+ "serde",
+ "serde_json",
+ "unicode-normalization",
 ]
 
 [[package]]

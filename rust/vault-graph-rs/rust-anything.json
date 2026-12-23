@@ -407,6 +407,87 @@
       "is_generator": false,
       "type_params": [],
       "uses_instanceof": false
+    },
+    {
+      "name": "build_vault_graph",
+      "file": "scripts/vault_graph.py",
+      "line": 872,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "ce_patterns_root",
+          "ts_type": "Path | null",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "include_remote_tier",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        },
+        {
+          "name": "has_sample_vault",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        },
+        {
+          "name": "is_sample_mode",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "export_graph_html",
+      "file": "scripts/vault_graph.py",
+      "line": 8298,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "output_path",
+          "ts_type": "Path | string | null",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "sidecar_mode",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
     }
   ],
   "classes": [],
@@ -442,12 +523,6 @@
       "reason": "calls build_vault_graph, an unported sibling; port it with the graph builder"
     },
     {
-      "name": "build_vault_graph",
-      "file": "scripts/vault_graph.py",
-      "line": 872,
-      "reason": "takes `**kwargs`"
-    },
-    {
       "name": "compute_vault_graph_fingerprint",
       "file": "scripts/vault_graph.py",
       "line": 1260,
@@ -458,12 +533,6 @@
       "file": "scripts/vault_graph.py",
       "line": 1713,
       "reason": "takes `**kwargs`"
-    },
-    {
-      "name": "export_graph_html",
-      "file": "scripts/vault_graph.py",
-      "line": 8298,
-      "reason": "calls build_vault_graph, an unported sibling; port it with the graph builder"
     },
     {
       "name": "create_graph_request_handler",

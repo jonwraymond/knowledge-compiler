@@ -81,7 +81,7 @@ fn is_case_ignorable(c: char) -> bool {
 }
 
 /// Python `str.lower()` (including the Greek capital sigma final-sigma rule).
-fn py_lower(s: &str) -> String {
+pub(crate) fn py_lower(s: &str) -> String {
     let chars: Vec<char> = s.chars().collect();
     let mut out = String::with_capacity(s.len());
     for (i, &c) in chars.iter().enumerate() {
@@ -125,7 +125,7 @@ fn py_lower(s: &str) -> String {
 }
 
 /// Python `str.upper()`.
-fn py_upper(s: &str) -> String {
+pub(crate) fn py_upper(s: &str) -> String {
     let mut out = String::with_capacity(s.len());
     for c in s.chars() {
         for uc in c.to_uppercase() {
@@ -366,7 +366,7 @@ fn py_repr_str(s: &str) -> String {
     out
 }
 
-fn py_str(v: &Value) -> String {
+pub(crate) fn py_str(v: &Value) -> String {
     match v {
         Value::Null => "None".to_string(),
         Value::Bool(b) => if *b { "True" } else { "False" }.to_string(),
@@ -403,7 +403,7 @@ fn py_repr(v: &Value) -> String {
     }
 }
 
-fn py_truthy(v: &Value) -> bool {
+pub(crate) fn py_truthy(v: &Value) -> bool {
     match v {
         Value::Null => false,
         Value::Bool(b) => *b,
@@ -422,7 +422,7 @@ fn py_truthy(v: &Value) -> bool {
     }
 }
 
-fn py_type_name(v: &Value) -> &'static str {
+pub(crate) fn py_type_name(v: &Value) -> &'static str {
     match v {
         Value::Null => "NoneType",
         Value::Bool(_) => "bool",
@@ -443,7 +443,7 @@ fn py_type_name(v: &Value) -> &'static str {
 /// round, ties to even, on the exact binary value).  Returns `x` for
 /// NaN/infinity/zero.  On decimal overflow (Python raises OverflowError) this
 /// returns +/-infinity because the public signature cannot fail.
-pub fn py_round(x: f64, ndigits: i32) -> f64 {
+pub(crate) fn py_round(x: f64, ndigits: i32) -> f64 {
     if x.is_nan() || x.is_infinite() {
         return x;
     }

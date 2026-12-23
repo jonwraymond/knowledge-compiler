@@ -209,9 +209,24 @@ pub fn py_type_name(value: &serde_json::Value) -> &'static str {
     }
 }
 
-/// `Path(value)` for a JSON argument: a string becomes a path, anything else
-/// raises the `TypeError` CPython 3.13 raises.
+/// The path inside a `{"$path": "..."}` marker (a Python `pathlib.Path` that
+/// crossed the bridge), if `value` is one.
+pub fn marker_path(value: &serde_json::Value) -> Option<&str> {
+    if let serde_json::Value::Object(obj) = value
+        && obj.len() == 1
+        && let Some(serde_json::Value::String(s)) = obj.get("$path")
+    {
+        return Some(s.as_str());
+    }
+    None
+}
+
+/// `Path(value)` for a JSON argument: a string or a `$path` marker becomes a
+/// path, anything else raises the `TypeError` CPython 3.13 raises.
 pub fn path_from_value(value: &serde_json::Value) -> Result<PathBuf, String> {
+    if let Some(s) = marker_path(value) {
+        return Ok(PathBuf::from(pure_path_string(s)));
+    }
     match value {
         serde_json::Value::String(s) => Ok(PathBuf::from(pure_path_string(s))),
         other => Err(format!(

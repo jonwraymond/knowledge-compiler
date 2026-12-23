@@ -19,8 +19,8 @@ use std::path::{Path, PathBuf};
 use serde_json::{Value, json};
 
 use super::pypath::{
-    exists, is_symlink, is_within, path_from_value, pure_path_string, py_abspath, py_expanduser,
-    py_home, py_normpath, py_path_name, py_resolve,
+    exists, is_symlink, is_within, marker_path, path_from_value, pure_path_string, py_abspath,
+    py_expanduser, py_home, py_normpath, py_path_name, py_resolve,
 };
 use super::pytext::py_strip;
 
@@ -100,7 +100,7 @@ pub fn current_uid() -> Option<u32> {
 }
 
 /// `os.urandom(n)` through `/dev/urandom`.
-fn random_bytes(n: usize) -> Result<Vec<u8>, String> {
+pub(crate) fn random_bytes(n: usize) -> Result<Vec<u8>, String> {
     let mut file = std::fs::File::open("/dev/urandom").map_err(|e| format!("OSError: {e}"))?;
     let mut buf = vec![0u8; n];
     file.read_exact(&mut buf)
@@ -468,9 +468,12 @@ pub fn resolve_sample_vault_bundle() -> Result<Option<Value>, String> {
 /// Containment Guard and symlink rejection on HTML export targets.
 pub fn validate_export_output_path(vault_root: Value, output_path: Value) -> Result<Value, String> {
     let raw_vault = py_expanduser(&path_from_value(&vault_root)?);
-    let raw_out_arg = match &output_path {
-        Value::String(s) => s.clone(),
-        _ => String::new(),
+    let raw_out_arg = match marker_path(&output_path) {
+        Some(s) => s.to_string(),
+        None => match &output_path {
+            Value::String(s) => s.clone(),
+            _ => String::new(),
+        },
     };
     let raw_out = py_expanduser(&path_from_value(&output_path)?);
     // Any OS call on a path with an embedded NUL raises in Python; the first

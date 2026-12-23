@@ -434,6 +434,44 @@ def misc() -> None:
     add("resolve_sample_vault_bundle")
 
 
+def graph_build(repo: str, home: str) -> None:
+    """Curated cases for the graph builder and HTML exporter.
+
+    The recorder passes JSON arguments, so a `Path` parameter arrives as a
+    string here: both functions then raise the source's own AttributeError /
+    TypeError contracts. Real `pathlib.Path` behavior is proven value-by-value
+    by kc_verify_vault_graph.py.
+    """
+    v = f"{repo}/examples/starter-vault"
+    for vr in (v, v + "/wiki", f"{repo}/does-not-exist", "", ".", "examples/starter-vault"):
+        add("build_vault_graph", vr)
+        add("build_vault_graph", vr, None)
+        add("build_vault_graph", vr, v, True, True, True)
+    for vr in (None, 5, True, ["x"], {"a": 1}):
+        add("build_vault_graph", vr)
+        add("build_vault_graph", vr, 5)
+    add("build_vault_graph", v, 5)
+    add("build_vault_graph", "a", "b", True, False, True)
+    add("build_vault_graph", "a", "b", include_remote_tier=True, has_sample_vault=True, is_sample_mode=True)
+    add("build_vault_graph", "a", None, include_remote_tier=True)
+    add("build_vault_graph", "a", None, has_sample_vault=True)
+    add("build_vault_graph", "a", None, is_sample_mode=True)
+
+    out = f"{home}/graph-export-test.html"
+    for vr in (v, "", ".", "examples/starter-vault"):
+        add("export_graph_html", vr)
+        add("export_graph_html", vr, out)
+        add("export_graph_html", vr, out, True)
+        add("export_graph_html", vr, 5)
+        add("export_graph_html", vr, None, True)
+    for vr in (None, 5, ["x"], {"a": 1}):
+        add("export_graph_html", vr, out)
+        add("export_graph_html", vr)
+    add("export_graph_html", "a", "", False)
+    add("export_graph_html", "a", ".", True)
+    add("export_graph_html", "a", "sub/dir/out.html", False)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--repo", default=os.getcwd(), help="checkout root (default: current directory)")
@@ -454,6 +492,7 @@ def main() -> int:
     export_paths(repo, home)
     origins()
     misc()
+    graph_build(repo, home)
     for case in OUT:
         sys.stdout.write(json.dumps(case, ensure_ascii=True) + "\n")
     return 0

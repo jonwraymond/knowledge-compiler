@@ -225,6 +225,7 @@ fn verify_ce_patterns_isolation(
 
 #[pymodule]
 #[pyo3(name = "_native")]
+#[cfg(feature = "extension")]
 fn native_module(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(detect_canonical_products, m)?)?;
     m.add_function(wrap_pyfunction!(resolve_ce_patterns_root, m)?)?;

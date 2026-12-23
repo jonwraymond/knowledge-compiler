@@ -8,6 +8,7 @@
 #![forbid(unsafe_code)]
 
 mod fsops;
+mod graphbuild;
 mod graphmath;
 mod markdown;
 mod origin;
@@ -164,4 +165,36 @@ pub fn is_valid_host_header(
 /// `port` defaults to `None` in the source.
 pub fn get_or_create_owner_token(port: Option<i64>) -> Result<String, String> {
     fsops::get_or_create_owner_token(port)
+}
+
+/// Port of `build_vault_graph` (`scripts/vault_graph.py:872`).
+///
+/// `include_remote_tier`, `has_sample_vault` and `is_sample_mode` default to
+/// `False` in the source; the `**_extra_kwargs` escape hatch is only used by
+/// the cache layer and is not part of the exported contract.
+pub fn build_vault_graph(
+    vault_root: serde_json::Value,
+    ce_patterns_root: Option<serde_json::Value>,
+    include_remote_tier: bool,
+    has_sample_vault: bool,
+    is_sample_mode: bool,
+) -> Result<serde_json::Value, String> {
+    graphbuild::build_vault_graph(
+        vault_root,
+        ce_patterns_root,
+        include_remote_tier,
+        has_sample_vault,
+        is_sample_mode,
+    )
+}
+
+/// Port of `export_graph_html` (`scripts/vault_graph.py:8298`).
+///
+/// `output_path` and `sidecar_mode` default to `None` and `False` in the source.
+pub fn export_graph_html(
+    vault_root: serde_json::Value,
+    output_path: Option<serde_json::Value>,
+    sidecar_mode: bool,
+) -> Result<serde_json::Value, String> {
+    graphbuild::export_graph_html(vault_root, output_path, sidecar_mode)
 }

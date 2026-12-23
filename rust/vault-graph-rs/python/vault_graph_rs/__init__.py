@@ -122,5 +122,7 @@ is_valid_conversation_id = _native.is_valid_conversation_id
 redact_token_in_log = _native.redact_token_in_log
 is_valid_host_header = _native.is_valid_host_header
 get_or_create_owner_token = _native.get_or_create_owner_token
+build_vault_graph = _native.build_vault_graph
+export_graph_html = _native.export_graph_html
 
-__all__ = ['discover_remote_tier_nodes', 'infer_epistemic_edge_type', 'classify_note', 'extract_clean_body_and_excerpt', 'compute_pagerank', 'deterministic_initial_coords', 'resolve_sample_vault_root', 'resolve_sample_vault_bundle', 'render_graph_html', 'resolve_default_export_html_path', 'validate_export_output_path', 'resolve_allowed_origin', 'is_allowed_origin', 'is_valid_conversation_id', 'redact_token_in_log', 'is_valid_host_header', 'get_or_create_owner_token']
+__all__ = ['discover_remote_tier_nodes', 'infer_epistemic_edge_type', 'classify_note', 'extract_clean_body_and_excerpt', 'compute_pagerank', 'deterministic_initial_coords', 'resolve_sample_vault_root', 'resolve_sample_vault_bundle', 'render_graph_html', 'resolve_default_export_html_path', 'validate_export_output_path', 'resolve_allowed_origin', 'is_allowed_origin', 'is_valid_conversation_id', 'redact_token_in_log', 'is_valid_host_header', 'get_or_create_owner_token', 'build_vault_graph', 'export_graph_html']

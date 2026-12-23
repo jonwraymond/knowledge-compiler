@@ -3070,3 +3070,68 @@
 {"fn": "discover_remote_tier_nodes", "args": []}
 {"fn": "resolve_sample_vault_root", "args": []}
 {"fn": "resolve_sample_vault_bundle", "args": []}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault"]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", null]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault/wiki"]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault/wiki", null]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault/wiki", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/does-not-exist"]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/does-not-exist", null]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/does-not-exist", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true]}
+{"fn": "build_vault_graph", "args": [""]}
+{"fn": "build_vault_graph", "args": ["", null]}
+{"fn": "build_vault_graph", "args": ["", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true]}
+{"fn": "build_vault_graph", "args": ["."]}
+{"fn": "build_vault_graph", "args": [".", null]}
+{"fn": "build_vault_graph", "args": [".", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true]}
+{"fn": "build_vault_graph", "args": ["examples/starter-vault"]}
+{"fn": "build_vault_graph", "args": ["examples/starter-vault", null]}
+{"fn": "build_vault_graph", "args": ["examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", true, true, true]}
+{"fn": "build_vault_graph", "args": [null]}
+{"fn": "build_vault_graph", "args": [null, 5]}
+{"fn": "build_vault_graph", "args": [5]}
+{"fn": "build_vault_graph", "args": [5, 5]}
+{"fn": "build_vault_graph", "args": [true]}
+{"fn": "build_vault_graph", "args": [true, 5]}
+{"fn": "build_vault_graph", "args": [["x"]]}
+{"fn": "build_vault_graph", "args": [["x"], 5]}
+{"fn": "build_vault_graph", "args": [{"a": 1}]}
+{"fn": "build_vault_graph", "args": [{"a": 1}, 5]}
+{"fn": "build_vault_graph", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", 5]}
+{"fn": "build_vault_graph", "args": ["a", "b", true, false, true]}
+{"fn": "build_vault_graph", "args": ["a", "b"], "kwargs": {"include_remote_tier": true, "has_sample_vault": true, "is_sample_mode": true}}
+{"fn": "build_vault_graph", "args": ["a", null], "kwargs": {"include_remote_tier": true}}
+{"fn": "build_vault_graph", "args": ["a", null], "kwargs": {"has_sample_vault": true}}
+{"fn": "build_vault_graph", "args": ["a", null], "kwargs": {"is_sample_mode": true}}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault"]}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"]}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html", true]}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", 5]}
+{"fn": "export_graph_html", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch/examples/starter-vault", null, true]}
+{"fn": "export_graph_html", "args": [""]}
+{"fn": "export_graph_html", "args": ["", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"]}
+{"fn": "export_graph_html", "args": ["", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html", true]}
+{"fn": "export_graph_html", "args": ["", 5]}
+{"fn": "export_graph_html", "args": ["", null, true]}
+{"fn": "export_graph_html", "args": ["."]}
+{"fn": "export_graph_html", "args": [".", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"]}
+{"fn": "export_graph_html", "args": [".", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html", true]}
+{"fn": "export_graph_html", "args": [".", 5]}
+{"fn": "export_graph_html", "args": [".", null, true]}
+{"fn": "export_graph_html", "args": ["examples/starter-vault"]}
+{"fn": "export_graph_html", "args": ["examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"]}
+{"fn": "export_graph_html", "args": ["examples/starter-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html", true]}
+{"fn": "export_graph_html", "args": ["examples/starter-vault", 5]}
+{"fn": "export_graph_html", "args": ["examples/starter-vault", null, true]}
+{"fn": "export_graph_html", "args": [null, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"]}
+{"fn": "export_graph_html", "args": [null]}
+{"fn": "export_graph_html", "args": [5, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"]}
+{"fn": "export_graph_html", "args": [5]}
+{"fn": "export_graph_html", "args": [["x"], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"]}
+{"fn": "export_graph_html", "args": [["x"]]}
+{"fn": "export_graph_html", "args": [{"a": 1}, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vg-record-home/graph-export-test.html"]}
+{"fn": "export_graph_html", "args": [{"a": 1}]}
+{"fn": "export_graph_html", "args": ["a", "", false]}
+{"fn": "export_graph_html", "args": ["a", ".", true]}
+{"fn": "export_graph_html", "args": ["a", "sub/dir/out.html", false]}

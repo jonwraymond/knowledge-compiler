@@ -331,8 +331,81 @@ fn get_or_create_owner_token(port: Option<i64>) -> PyResult<String> {
     get_or_create_owner_token_inner(port).map_err(error)
 }
 
+fn build_vault_graph_inner(
+    vault_root: Bound<'_, PyAny>,
+    ce_patterns_root: Option<Bound<'_, PyAny>>,
+    include_remote_tier: bool,
+    has_sample_vault: bool,
+    is_sample_mode: bool,
+) -> Result<serde_json::Value, String> {
+    let vault_root: serde_json::Value = crate::pyconv::FromPy::from_py(&vault_root)?;
+    let ce_patterns_root: Option<serde_json::Value> = match &ce_patterns_root {
+        None => None,
+        Some(v) => Some(crate::pyconv::FromPy::from_py(v)?),
+    };
+    let out = port::build_vault_graph(
+        vault_root,
+        ce_patterns_root,
+        include_remote_tier,
+        has_sample_vault,
+        is_sample_mode,
+    )?;
+    Ok(out)
+}
+
+/// `build_vault_graph`.
+#[pyfunction]
+#[pyo3(name = "build_vault_graph", signature = (vault_root, ce_patterns_root=None, *, include_remote_tier=false, has_sample_vault=false, is_sample_mode=false))]
+fn build_vault_graph(
+    py: Python<'_>,
+    vault_root: Bound<'_, PyAny>,
+    ce_patterns_root: Option<Bound<'_, PyAny>>,
+    include_remote_tier: bool,
+    has_sample_vault: bool,
+    is_sample_mode: bool,
+) -> PyResult<Py<PyAny>> {
+    build_vault_graph_inner(
+        vault_root,
+        ce_patterns_root,
+        include_remote_tier,
+        has_sample_vault,
+        is_sample_mode,
+    )
+    .map_err(error)
+    .and_then(|v| crate::pyconv::ToPy::to_py(&v, py))
+}
+
+fn export_graph_html_inner(
+    vault_root: Bound<'_, PyAny>,
+    output_path: Option<Bound<'_, PyAny>>,
+    sidecar_mode: bool,
+) -> Result<serde_json::Value, String> {
+    let vault_root: serde_json::Value = crate::pyconv::FromPy::from_py(&vault_root)?;
+    let output_path: Option<serde_json::Value> = match &output_path {
+        None => None,
+        Some(v) => Some(crate::pyconv::FromPy::from_py(v)?),
+    };
+    let out = port::export_graph_html(vault_root, output_path, sidecar_mode)?;
+    Ok(out)
+}
+
+/// `export_graph_html`.
+#[pyfunction]
+#[pyo3(name = "export_graph_html", signature = (vault_root, output_path=None, sidecar_mode=false))]
+fn export_graph_html(
+    py: Python<'_>,
+    vault_root: Bound<'_, PyAny>,
+    output_path: Option<Bound<'_, PyAny>>,
+    sidecar_mode: bool,
+) -> PyResult<Py<PyAny>> {
+    export_graph_html_inner(vault_root, output_path, sidecar_mode)
+        .map_err(error)
+        .and_then(|v| crate::pyconv::ToPy::to_py(&v, py))
+}
+
 #[pymodule]
 #[pyo3(name = "_native")]
+#[cfg(feature = "extension")]
 fn native_module(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(discover_remote_tier_nodes, m)?)?;
     m.add_function(wrap_pyfunction!(infer_epistemic_edge_type, m)?)?;
@@ -351,5 +424,7 @@ fn native_module(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(redact_token_in_log, m)?)?;
     m.add_function(wrap_pyfunction!(is_valid_host_header, m)?)?;
     m.add_function(wrap_pyfunction!(get_or_create_owner_token, m)?)?;
+    m.add_function(wrap_pyfunction!(build_vault_graph, m)?)?;
+    m.add_function(wrap_pyfunction!(export_graph_html, m)?)?;
     Ok(())
 }

@@ -30,6 +30,7 @@ Exit code 0 only when every check agrees.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import stat
@@ -40,9 +41,9 @@ from pathlib import Path
 LONG_TOKEN = "VG_VERIFY_" + "t" * 40  # a dummy, not a secret
 
 
-def call(fn, *args):
+def call(fn, *args, **kwargs):
     try:
-        return {"ok": fn(*args)}
+        return {"ok": fn(*args, **kwargs)}
     except Exception as exc:  # noqa: BLE001 - the error text is the evidence
         return {"error": f"{type(exc).__name__}: {exc}"}
 
@@ -205,6 +206,106 @@ def run_side(mod) -> dict:
     ]
     for i, (vr, out) in enumerate(pairs):
         R[f"validate[{i}]"] = norm(call(mod.validate_export_output_path, vr, out), home)
+
+    # ---- build_vault_graph / export_graph_html ------------------------------
+    # Real pathlib.Path arguments, the way the source calls them. The fixture
+    # exercises frontmatter epistemic links, superseded_by, wikilinks, relative
+    # and absolute markdown links, raw notes, ignored dirs and invalid UTF-8.
+    fixture = Path(home) / "graph-fixture"
+    (fixture / "wiki" / "concepts").mkdir(parents=True, exist_ok=True)
+    (fixture / "wiki" / "entities").mkdir(parents=True, exist_ok=True)
+    (fixture / "raw").mkdir(parents=True, exist_ok=True)
+    (fixture / "GEMINI.md").write_text("# schema\n")
+    (fixture / "index.md").write_text("---\ntitle: Home\n---\n[[Alpha]]\n")
+    (fixture / "wiki" / "concepts" / "index.md").write_text("# Concept Index ##\n")
+    (fixture / "wiki" / "concepts" / "alpha.md").write_text(
+        "---\ntitle: Alpha\ntype: concept\nstatus: draft\ntags: \"one, two\"\n"
+        "aliases: [A1, A2]\nx-kc-corroborates: [\"[[Beta]]\"]\n"
+        "superseded_by: \"[[Gamma.md]]\"\n---\n"
+        "Body [[Beta|alias]] [[Alpha#frag]] [rel](../entities/Delta.md) "
+        "[enc](../entities/my%20delta.md)\ncorroborates::[[Gamma]]\n"
+        "```\n[[Ignored]]\n```\n`[[Inline]]`\n<!-- [[Hidden]] -->\n"
+    )
+    (fixture / "wiki" / "concepts" / "beta.md").write_bytes(
+        b"---\ntitle: Beta\ntype: pattern\ntags:\n  - t1\n---\nBody \xff\xfe [[Alpha]]\n"
+    )
+    (fixture / "wiki" / "concepts" / "gamma.md").write_text(
+        "---\ntitle: Gamma\ntype: synthesis\n---\n[[Alpha]]\n"
+    )
+    (fixture / "wiki" / "entities" / "delta.md").write_text(
+        "---\ntitle: Delta\ntype: entity\n---\n[[Alpha]]\n"
+    )
+    (fixture / "wiki" / "entities" / "my delta.md").write_text(
+        "---\ntitle: My Delta\n---\n[[Delta]]\n"
+    )
+    (fixture / "raw" / "r.md").write_text("raw [[Alpha]]\n")
+    (fixture / ".obsidian").mkdir(exist_ok=True)
+    (fixture / ".obsidian" / "ignored.md").write_text("ignored\n")
+    (fixture / "no-fm.md").write_text("no frontmatter [[Alpha]]\n")
+    ce = Path(home) / "graph-ce"
+    (ce / "wiki" / "patterns").mkdir(parents=True, exist_ok=True)
+    (ce / "wiki" / "patterns" / "pat.md").write_text(
+        "---\ntitle: Pat One\ntype: pattern\ntags: [x, y]\n---\nBody [[Alpha]]\n"
+    )
+
+    def canon(value):
+        return hashlib.sha256(
+            json.dumps(norm(value, home), sort_keys=True, ensure_ascii=False).encode("utf-8")
+        ).hexdigest()
+
+    starter = Path(repo) / "examples" / "starter-vault"
+    g_starter = call(mod.build_vault_graph, starter)
+    R["build_starter_sha"] = canon(g_starter)
+    R["build_starter_counts"] = canon(
+        (g_starter.get("ok") or {}).get("stats") if isinstance(g_starter.get("ok"), dict) else g_starter
+    )
+    g_ce = call(
+        mod.build_vault_graph,
+        fixture,
+        ce,
+        include_remote_tier=False,
+        has_sample_vault=True,
+        is_sample_mode=True,
+    )
+    R["build_fixture_sha"] = canon(g_ce)
+    g_noce = call(mod.build_vault_graph, fixture)
+    R["build_fixture_noce_sha"] = canon(g_noce)
+    if isinstance(g_noce.get("ok"), dict):
+        ok = g_noce["ok"]
+        R["build_fixture_summary"] = {
+            "stats": norm(ok["stats"], home),
+            "labels": [(n["id"], n["label"], n["group"]) for n in ok["nodes"]],
+            "edges": [(e["source"], e["target"], e["type"]) for e in ok["edges"]],
+            "tags": ok["tags"],
+            "customerNames": ok["customerNames"],
+            "isStarterVault": ok["isStarterVault"],
+        }
+    R["build_str_vault"] = call(mod.build_vault_graph, str(fixture))
+    R["build_none_vault"] = call(mod.build_vault_graph, None)
+    R["build_bad_ce"] = call(mod.build_vault_graph, fixture, 5)
+
+    out_dir = Path(home) / "graph-out"
+    exp = call(mod.export_graph_html, fixture, out_dir / "graph.html")
+    R["export_result"] = norm(exp, home)
+    out_file = out_dir / "graph.html"
+    R["export_file"] = {
+        "exists": out_file.exists(),
+        "mode": mode(out_file),
+        "sha": hashlib.sha256(out_file.read_bytes().replace(str(home).encode(), b"$HOME")).hexdigest()
+        if out_file.exists()
+        else None,
+    }
+    exp_sidecar = call(mod.export_graph_html, fixture, out_dir / "sidecar.html", True)
+    R["export_sidecar_result"] = norm(exp_sidecar, home)
+    if (out_dir / "sidecar.html").exists():
+        R["export_sidecar_sha"] = hashlib.sha256(
+            (out_dir / "sidecar.html").read_bytes().replace(str(home).encode(), b"$HOME")
+        ).hexdigest()
+    R["export_inside_vault"] = call(mod.export_graph_html, fixture, fixture / "graph.html")
+    R["export_is_dir"] = call(mod.export_graph_html, fixture, out_dir)
+    os.symlink(out_file, out_dir / "link.html")
+    R["export_symlink_target"] = call(mod.export_graph_html, fixture, out_dir / "link.html")
+    R["export_str_vault"] = call(mod.export_graph_html, str(fixture), out_dir / "s.html")
     return R
 
 
