@@ -15,5 +15,114 @@
     "vault-sync-patterns",
     "vault-wikiskill-eval"
   ],
-  "units": []
+  "units": [
+    {
+      "name": "init-vault",
+      "crate": "init-vault-rs",
+      "path": "../init-vault-rs",
+      "commands": [
+        "vault-init"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_INIT_VAULT"
+    },
+    {
+      "name": "extract-source",
+      "crate": "extract-source-rs",
+      "path": "../extract-source-rs",
+      "commands": [
+        "vault-extract"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_EXTRACT_SOURCE"
+    },
+    {
+      "name": "vault-lint",
+      "crate": "vault-lint-rs",
+      "path": "../vault-lint-rs",
+      "commands": [
+        "vault-lint"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_VAULT_LINT"
+    },
+    {
+      "name": "vault-correct",
+      "crate": "vault-correct-rs",
+      "path": "../vault-correct-rs",
+      "commands": [
+        "vault-correct"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_VAULT_CORRECT"
+    },
+    {
+      "name": "vault-query",
+      "crate": "vault-query-rs",
+      "path": "../vault-query-rs",
+      "commands": [
+        "vault-query"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_VAULT_QUERY"
+    },
+    {
+      "name": "sync-patterns",
+      "crate": "sync-patterns-rs",
+      "path": "../sync-patterns-rs",
+      "commands": [
+        "vault-sync-patterns"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_SYNC_PATTERNS"
+    },
+    {
+      "name": "sanitize-check",
+      "crate": "sanitize-check-rs",
+      "path": "../sanitize-check-rs",
+      "commands": [
+        "vault-sanitize-check"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_SANITIZE_CHECK"
+    },
+    {
+      "name": "analyze-trace",
+      "crate": "analyze-trace-rs",
+      "path": "../analyze-trace-rs",
+      "commands": [
+        "vault-analyze-trace"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_ANALYZE_TRACE"
+    },
+    {
+      "name": "wikiskill-eval",
+      "crate": "wikiskill-eval-rs",
+      "path": "../wikiskill-eval-rs",
+      "commands": [
+        "vault-wikiskill-eval"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_WIKISKILL_EVAL"
+    },
+    {
+      "name": "vault-hooks",
+      "crate": "vault-hooks-rs",
+      "path": "../vault-hooks-rs",
+      "commands": [
+        "vault-hooks"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_VAULT_HOOKS"
+    },
+    {
+      "name": "vault-graph",
+      "crate": "vault-graph-rs",
+      "path": "../vault-graph-rs",
+      "commands": [
+        "vault-graph"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_VAULT_GRAPH"
+    },
+    {
+      "name": "install-plugin",
+      "crate": "install-plugin-rs",
+      "path": "../install-plugin-rs",
+      "commands": [
+        "kc-install-plugin"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_INSTALL_PLUGIN"
+    }
+  ]
 }

@@ -11,5 +11,18 @@ path = "src/main.rs"
 
 [dependencies]
 clap = "4"
+serde_json = { version = "1", features = ["preserve_order"] }
+init-vault-rs = { path = "../init-vault-rs" }
+extract-source-rs = { path = "../extract-source-rs" }
+vault-lint-rs = { path = "../vault-lint-rs" }
+vault-correct-rs = { path = "../vault-correct-rs" }
+vault-query-rs = { path = "../vault-query-rs" }
+sync-patterns-rs = { path = "../sync-patterns-rs" }
+sanitize-check-rs = { path = "../sanitize-check-rs" }
+analyze-trace-rs = { path = "../analyze-trace-rs" }
+wikiskill-eval-rs = { path = "../wikiskill-eval-rs" }
+vault-hooks-rs = { path = "../vault-hooks-rs" }
+vault-graph-rs = { path = "../vault-graph-rs" }
+install-plugin-rs = { path = "../install-plugin-rs" }
 
 [workspace]
