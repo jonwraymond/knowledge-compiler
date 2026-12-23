@@ -1,0 +1,499 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/vault_graph.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "vault-graph-rs",
+  "exports": [
+    {
+      "name": "discover_remote_tier_nodes",
+      "file": "scripts/vault_graph.py",
+      "line": 82,
+      "params": [],
+      "returns": "Record<string, unknown>[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "infer_epistemic_edge_type",
+      "file": "scripts/vault_graph.py",
+      "line": 209,
+      "params": [
+        {
+          "name": "context_line",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "explicit_type",
+          "ts_type": "string | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "classify_note",
+      "file": "scripts/vault_graph.py",
+      "line": 419,
+      "params": [
+        {
+          "name": "rel_path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fm",
+          "ts_type": "Record<string, unknown> | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_clean_body_and_excerpt",
+      "file": "scripts/vault_graph.py",
+      "line": 446,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "max_body_chars",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "18000"
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_pagerank",
+      "file": "scripts/vault_graph.py",
+      "line": 467,
+      "params": [
+        {
+          "name": "node_ids",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "edges",
+          "ts_type": "Record<string, string>[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "damping",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.85"
+        },
+        {
+          "name": "iterations",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "24"
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "deterministic_initial_coords",
+      "file": "scripts/vault_graph.py",
+      "line": 503,
+      "params": [
+        {
+          "name": "rel_path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "group",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "index",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "total",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_sample_vault_root",
+      "file": "scripts/vault_graph.py",
+      "line": 689,
+      "params": [],
+      "returns": "Path | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_sample_vault_bundle",
+      "file": "scripts/vault_graph.py",
+      "line": 703,
+      "params": [],
+      "returns": "Path | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "render_graph_html",
+      "file": "scripts/vault_graph.py",
+      "line": 8198,
+      "params": [
+        {
+          "name": "graph_data",
+          "ts_type": "Record<string, unknown>",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sidecar_mode",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        },
+        {
+          "name": "csp_nonce",
+          "ts_type": "string | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_default_export_html_path",
+      "file": "scripts/vault_graph.py",
+      "line": 8210,
+      "params": [
+        {
+          "name": "filename",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"Obsidian_Vault_WebGL_Graph.html\""
+        }
+      ],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "validate_export_output_path",
+      "file": "scripts/vault_graph.py",
+      "line": 8261,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "output_path",
+          "ts_type": "Path | string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_allowed_origin",
+      "file": "scripts/vault_graph.py",
+      "line": 8379,
+      "params": [
+        {
+          "name": "origin",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "allowed_port",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "allow_any_local_port",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_allowed_origin",
+      "file": "scripts/vault_graph.py",
+      "line": 8424,
+      "params": [
+        {
+          "name": "origin",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "allowed_port",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "allow_any_local_port",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_valid_conversation_id",
+      "file": "scripts/vault_graph.py",
+      "line": 8445,
+      "params": [
+        {
+          "name": "conv_id",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "redact_token_in_log",
+      "file": "scripts/vault_graph.py",
+      "line": 8452,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_valid_host_header",
+      "file": "scripts/vault_graph.py",
+      "line": 8457,
+      "params": [
+        {
+          "name": "host_header",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "allowed_port",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_or_create_owner_token",
+      "file": "scripts/vault_graph.py",
+      "line": 8499,
+      "params": [
+        {
+          "name": "port",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "prepare_pattern_for_remote_tier",
+      "file": "scripts/vault_graph.py",
+      "line": 85,
+      "reason": "takes `**kwargs`"
+    },
+    {
+      "name": "run_federated_query",
+      "file": "scripts/vault_graph.py",
+      "line": 88,
+      "reason": "takes `**kwargs`"
+    },
+    {
+      "name": "run_remote_tier_preflight",
+      "file": "scripts/vault_graph.py",
+      "line": 91,
+      "reason": "takes `**kwargs`"
+    },
+    {
+      "name": "submit_to_remote_tier",
+      "file": "scripts/vault_graph.py",
+      "line": 94,
+      "reason": "takes `**kwargs`"
+    },
+    {
+      "name": "export_sample_vault_bundle",
+      "file": "scripts/vault_graph.py",
+      "line": 714,
+      "reason": "calls build_vault_graph, an unported sibling; port it with the graph builder"
+    },
+    {
+      "name": "build_vault_graph",
+      "file": "scripts/vault_graph.py",
+      "line": 872,
+      "reason": "takes `**kwargs`"
+    },
+    {
+      "name": "compute_vault_graph_fingerprint",
+      "file": "scripts/vault_graph.py",
+      "line": 1260,
+      "reason": "takes `**kwargs`"
+    },
+    {
+      "name": "build_vault_graph_cached",
+      "file": "scripts/vault_graph.py",
+      "line": 1713,
+      "reason": "takes `**kwargs`"
+    },
+    {
+      "name": "export_graph_html",
+      "file": "scripts/vault_graph.py",
+      "line": 8298,
+      "reason": "calls build_vault_graph, an unported sibling; port it with the graph builder"
+    },
+    {
+      "name": "create_graph_request_handler",
+      "file": "scripts/vault_graph.py",
+      "line": 8615,
+      "reason": "returns a request-handler class, not a JSON value; implemented inside the native Rust server"
+    },
+    {
+      "name": "serve_vault_graph",
+      "file": "scripts/vault_graph.py",
+      "line": 9354,
+      "reason": "blocking HTTP server loop (serve_forever); ported natively in the Rust binary with a live localhost parity test"
+    },
+    {
+      "name": "resolve_default_vault",
+      "file": "scripts/vault_graph.py",
+      "line": 9390,
+      "reason": "calls init_vault on its fallback path, an unported sibling; port it with init_vault"
+    },
+    {
+      "name": "main",
+      "file": "scripts/vault_graph.py",
+      "line": 9411,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    },
+    {
+      "name": "VaultGraphCache",
+      "file": "scripts/vault_graph.py",
+      "line": 1511,
+      "reason": "class: public attribute `hits`, public attribute `misses`"
+    }
+  ]
+}
