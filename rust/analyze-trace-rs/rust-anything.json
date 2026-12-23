@@ -1,0 +1,61 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "skills/wikiskill/scripts/analyze_trace.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "analyze-trace-rs",
+  "exports": [
+    {
+      "name": "analyze_transcript",
+      "file": "skills/wikiskill/scripts/analyze_trace.py",
+      "line": 435,
+      "params": [
+        {
+          "name": "transcript_path",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "error_log_path",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "propose",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        },
+        {
+          "name": "proposal_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "skills/wikiskill/scripts/analyze_trace.py",
+      "line": 565,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}

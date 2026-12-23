@@ -345,3 +345,33 @@ pub fn py_home_dir() -> PathBuf {
     }
     PathBuf::from("/")
 }
+
+/// `Path(value)` where the source builds a Path from a `str` or `Path`.
+pub fn path_from_any(value: &Value) -> Result<PathBuf, String> {
+    if let Some(p) = marker_path(value) {
+        return Ok(p);
+    }
+    match value {
+        Value::String(s) => Ok(PathBuf::from(pure_path_string(s))),
+        other => Err(format!(
+            "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not '{}'",
+            py_type_name(other)
+        )),
+    }
+}
+
+/// `PurePosixPath(path).parts`: absolute paths lead with `/`, `.` vanishes.
+pub fn py_parts(path: &str) -> Vec<String> {
+    let normalized = pure_path_string(path);
+    let mut parts: Vec<String> = Vec::new();
+    if normalized.starts_with('/') {
+        parts.push("/".to_string());
+    }
+    for comp in normalized.split('/') {
+        if comp.is_empty() || comp == "." {
+            continue;
+        }
+        parts.push(comp.to_string());
+    }
+    parts
+}

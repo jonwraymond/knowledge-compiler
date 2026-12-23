@@ -1,0 +1,30 @@
+{"tool_name": "bash", "error": "permission denied on file", "timestamp": "t1", "harness": "h1", "step_index": 1, "conversation_id": "c1"}
+{"tool_name": {"name": "run"}, "error": "kaboom failure", "timestamp": 5}
+{"tool_name": {"name": ""}, "error": "kaboom failure"}
+{"tool_name": null, "error": "repeat error", "step_index": null}
+{"tool_name": "bash", "error": "permission denied on file"}
+{"tool_name": "bash", "error": "permission denied on file"}
+{"tool_name": "bash", "error": "permission denied on file"}
+{"tool_name": "bash", "error": "permission denied on file"}
+{"tool_name": "bash", "error": "permission denied on file"}
+{"tool_name": "bash", "error": "permission denied on file"}
+not json
+[1, 2]
+{"tool_name": "bash", "error": 123}
+{"tool_name": "bash", "error": "mail a@b.co"}
+{"tool_name": 5, "error": "num tool"}
+{"tool_name": false, "error": "falsy tool"}
+{"tool_name": {"name": 5}, "error": "dict name int"}
+{"tool_name": {"name": []}, "error": "dict name list"}
+{"tool_name": "zsh", "error": "permission denied on file"}
+{"tool_name": "Bash", "error": "permission denied on file"}
+{"tool_name": "bash", "error": "  File   \n  line 42   not found "}
+{"tool_name": "bash", "error": "open 'foo bar' failed with 3"}
+{"tool_name": "bash", "error": "long xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"tool_name": "bash", "error": "unicode café 日本語 👍🏽 failed"}
+{"tool_name": "bash", "error": "Bearer dummy.token-value-123456"}
+{"tool_name": "bash", "error": "password: hunter2 token=abc123"}
+{"tool_name": "bash", "error": "----"}
+{"tool_name": "bash", "error": "numeric", "timestamp": 1e-05, "step_index": 1e+16, "conversation_id": 12345678901234567890, "harness": false}
+{"tool_name": "bash", "error": "unicode field", "harness": "café ☕", "conversation_id": [1, {"a": []}], "timestamp": -0.0}
+{"tool_name": "bash", "error": "tiny", "timestamp": 1e-07, "step_index": 0.1}

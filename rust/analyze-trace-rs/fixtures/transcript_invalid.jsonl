@@ -1,0 +1,7 @@
+not json
+[]
+"str"
+42
+null
+{"a": 1}
+{"type": "TOOL_CALL", "status": 5, "content": []}

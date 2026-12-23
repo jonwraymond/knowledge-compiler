@@ -1,0 +1,2 @@
+{"type": "TOOL_CALL", "status": "ERROR", "content": "first error recorded"}
+{"type": "TOOL_CALL", "status": "ERROR", "content": "second", "tool_calls": 5}
