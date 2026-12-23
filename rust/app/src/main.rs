@@ -1,14 +1,12 @@
 mod argparse;
 mod cli;
 mod common;
-mod original;
 mod units;
 
 use std::ffi::OsString;
 use std::process::ExitCode;
 
 fn main() -> ExitCode {
-    original::report_fallbacks();
     let argv: Vec<OsString> = std::env::args_os().collect();
     if let Some(code) = argparse::intercept(&argv) {
         return code;
@@ -19,5 +17,6 @@ fn main() -> ExitCode {
             return code;
         }
     }
-    original::run(&argv[1..])
+    eprintln!("knowledge-compiler: unknown command or arguments");
+    ExitCode::from(2)
 }

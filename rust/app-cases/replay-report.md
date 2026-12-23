@@ -4,6 +4,6 @@ Build: `rust/app/target/debug/knowledge-compiler`
 
 Passed: 526/526
 
-Fallback rate: 0.0% (0/526 cases answered by the original)
+Fallback rate: not reported by this build
 
 Every case matches.

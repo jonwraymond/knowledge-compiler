@@ -4,14 +4,11 @@ use std::ffi::OsString;
 
 use serde_json::Value;
 
-/// The original argv (command first), as `crate::original::run` expects it.
-pub fn original_args() -> Vec<OsString> {
-    std::env::args_os().skip(1).collect()
-}
-
-/// Send the whole invocation back to the original Python implementation.
+/// Error out when a unit cannot handle its invocation (fallback path is removed
+/// after `app lift`; this should not be reachable in the recorded corpus).
 pub fn fallback() -> std::process::ExitCode {
-    crate::original::run(&original_args())
+    eprintln!("knowledge-compiler: unhandled command or internal error");
+    std::process::ExitCode::from(1)
 }
 
 /// Arguments after the command name.
