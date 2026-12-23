@@ -1,0 +1,77 @@
+{"fn": "resolve_plugin_dir", "args": []}
+{"fn": "resolve_plugin_dir", "args": [null]}
+{"fn": "resolve_plugin_dir", "args": ["~/plugin-ok"]}
+{"fn": "resolve_plugin_dir", "args": ["~/plugin-ok/"]}
+{"fn": "resolve_plugin_dir", "args": [""]}
+{"fn": "resolve_plugin_dir", "args": ["  spaced  "]}
+{"fn": "resolve_plugin_dir", "args": ["/tmp/x/../y"]}
+{"fn": "resolve_plugin_dir", "args": ["~"]}
+{"fn": "resolve_plugin_dir", "args": [5]}
+{"fn": "resolve_plugin_dir", "args": [true]}
+{"fn": "resolve_plugin_dir", "args": [["~/plugin-ok"]]}
+{"fn": "resolve_plugin_dir", "args": [{"a": 1}]}
+{"fn": "resolve_user_config_dir", "args": []}
+{"fn": "resolve_user_config_dir", "args": [null, null]}
+{"fn": "resolve_user_config_dir", "args": ["~/user-cfg"]}
+{"fn": "resolve_user_config_dir", "args": ["~/user-cfg", "~/home-no-gemini"]}
+{"fn": "resolve_user_config_dir", "args": [null, "~/home-no-gemini"]}
+{"fn": "resolve_user_config_dir", "args": [null, "~/home-gemini"]}
+{"fn": "resolve_user_config_dir", "args": [null, "~/home-gemini-symlink"]}
+{"fn": "resolve_user_config_dir", "args": [null, "~/home-with-agents"]}
+{"fn": "resolve_user_config_dir", "args": [null, "~/does-not-exist"]}
+{"fn": "resolve_user_config_dir", "args": [null, "~"]}
+{"fn": "resolve_user_config_dir", "args": [""]}
+{"fn": "resolve_user_config_dir", "args": ["~/user-cfg/../user-cfg"]}
+{"fn": "resolve_user_config_dir", "args": [null, 5]}
+{"fn": "resolve_user_config_dir", "args": [5]}
+{"fn": "resolve_user_config_dir", "args": ["~/user-cfg", 5]}
+{"fn": "resolve_user_config_dir", "args": [false]}
+{"fn": "get_hooks_status", "args": []}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-empty", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-missing", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-json-array", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-empty-file", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-link", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "config_dir": "~/user-array"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "config_dir": "~/user-symlink"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "vault_dir": "~/vault-ws"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "vault_dir": "~/vault-ws-empty"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "vault_dir": "~/vault-missing"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg", "home_dir": "~/home-no-gemini", "vault_dir": "~/vault-ws"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": 5}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"config_dir": 5}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"home_dir": 5}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"vault_dir": 5}}
+{"fn": "set_hooks_state", "args": ["bogus"]}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"hooks_group": "bogus"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "bogus"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "workspace"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "workspace", "vault_dir": "~/vault-missing"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "workspace", "vault_dir": "~/vault-file"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "workspace", "vault_dir": "~/vault-symlink"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "workspace", "vault_dir": 5}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "plugin", "plugin_dir": "~/plugin-missing", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "plugin", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["disable"], "kwargs": {"hooks_group": "sync", "scope": "plugin", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"hooks_group": "sync", "scope": "plugin", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"hooks_group": "wikiskill", "scope": "plugin", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "auto", "plugin_dir": "~/plugin-empty", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["disable"], "kwargs": {"scope": "auto", "plugin_dir": "~/plugin-empty", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "auto", "plugin_dir": "~/plugin-missing", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["disable"], "kwargs": {"hooks_group": "wikiskill", "scope": "user", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"hooks_group": "wikiskill", "scope": "user", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["disable"], "kwargs": {"hooks_group": "all", "scope": "user", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["disable"], "kwargs": {"scope": "user", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg-absent"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "user", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-symlink"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "user", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-array"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "user", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-symlink"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"scope": "workspace", "vault_dir": "~/vault-ws", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"hooks_group": "wikiskill", "scope": "workspace", "vault_dir": "~/vault-ws", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["disable"], "kwargs": {"scope": "workspace", "vault_dir": "~/vault-ws-empty", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "set_hooks_state", "args": ["enable"], "kwargs": {"hooks_group": "all", "scope": "workspace", "vault_dir": "~/vault-ws", "plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-empty", "config_dir": "~/user-cfg"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-empty", "config_dir": "~/user-cfg-absent"}}
+{"fn": "get_hooks_status", "args": [], "kwargs": {"plugin_dir": "~/plugin-ok", "config_dir": "~/user-cfg", "vault_dir": "~/vault-ws"}}

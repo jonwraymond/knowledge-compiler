@@ -1,0 +1,174 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/vault_hooks.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "vault-hooks-rs",
+  "exports": [
+    {
+      "name": "resolve_plugin_dir",
+      "file": "scripts/vault_hooks.py",
+      "line": 59,
+      "params": [
+        {
+          "name": "plugin_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_user_config_dir",
+      "file": "scripts/vault_hooks.py",
+      "line": 69,
+      "params": [
+        {
+          "name": "config_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "home_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_hooks_status",
+      "file": "scripts/vault_hooks.py",
+      "line": 216,
+      "params": [
+        {
+          "name": "plugin_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "config_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "home_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "vault_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "set_hooks_state",
+      "file": "scripts/vault_hooks.py",
+      "line": 297,
+      "params": [
+        {
+          "name": "action",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "hooks_group",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"all\"",
+          "keyword_only": true
+        },
+        {
+          "name": "scope",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"auto\"",
+          "keyword_only": true
+        },
+        {
+          "name": "plugin_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "config_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "home_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "vault_dir",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "scripts/vault_hooks.py",
+      "line": 434,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}
