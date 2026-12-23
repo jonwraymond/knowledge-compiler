@@ -1,0 +1,966 @@
+{"fn": "split_frontmatter", "args": ["---\ntype: note\ntitle: Hello\n---\nBody\n"]}
+{"fn": "split_frontmatter", "args": ["---\r\ntype: note\r\n---\r\nLine\r\n"]}
+{"fn": "split_frontmatter", "args": ["﻿---\ntype: note\n---\nBody\n"]}
+{"fn": "split_frontmatter", "args": ["no frontmatter\n---\na: 1\n---\n"]}
+{"fn": "split_frontmatter", "args": ["---\ntype: note"]}
+{"fn": "split_frontmatter", "args": ["---   \ntype: note\n---  \nbody"]}
+{"fn": "split_frontmatter", "args": ["---\t\ntype: note\n---\t\nbody"]}
+{"fn": "split_frontmatter", "args": ["---\n---\nbody"]}
+{"fn": "split_frontmatter", "args": ["---\n---"]}
+{"fn": "split_frontmatter", "args": ["---\n"]}
+{"fn": "split_frontmatter", "args": ["---\r\n\r\ntype: note\r\n---\r\nbody"]}
+{"fn": "split_frontmatter", "args": ["---\na: 1\n---\n---\nsecond"]}
+{"fn": "split_frontmatter", "args": ["---\na: 1\n----\nb"]}
+{"fn": "split_frontmatter", "args": ["---\na: 1\n--- \nbody---more"]}
+{"fn": "split_frontmatter", "args": ["---\na: 1\n---x\nbody"]}
+{"fn": "split_frontmatter", "args": ["---\na: 1\r\n---\r\nbody"]}
+{"fn": "split_frontmatter", "args": ["---\n\n---\n"]}
+{"fn": "split_frontmatter", "args": [""]}
+{"fn": "split_frontmatter", "args": []}
+{"fn": "split_frontmatter", "args": ["a", "b"]}
+{"fn": "split_frontmatter", "args": [5]}
+{"fn": "parse_frontmatter", "args": ["type: note\ntitle: Hello world\nempty:\nnull1: null\nnull2: ~\nnull3: Null\nnull4: NULL\nnull5: None\nbool1: true\nbool2: True\nbool3: TRUE\nbool4: false\nbool5: False\nbool6: FALSE\nbool7: yes\nbool8: ON\nint1: 0\nint2: 42\nint3: -17\nint4: +9\nint5: 0x2A\nint6: -0XfF\nfloat1: 1.5\nfloat2: -0.25\nfloat3: .5\nfloat4: 1.\nfloat5: 1.0e+3\nfloat6: -2.5E-2\nfloat7: 6.02e+23\ninf1: .inf\ninf2: +.inf\ninf3: -.INF\nnan1: .nan\ndate1: 2024-01-02\nstamp1: 2024-01-02T03:04:05Z\ndq1: \"hello\\nworld\"\ndq2: \"quote: \\\" and slash\\\\\"\ndq3: \"hex \\x41 \\u00e9 \\U0001F600\"\ndq4: \"bad \\xZZ\"\ndq5: \"tab\\tcr\\rnull\\0\"\ndq6: \"unknown \\q escape\"\nsq1: 'it''s fine'\nsq2: 'single: colon, hash # not comment'\nqs: \"a # b\" # real comment\nplain_hash: value # comment\nplain_hash2: value#notcomment\nurl: https://example.com/a:b?x=1#f\ntime_like: 12:30\ndash_mid: Trends of the '90s\nstar_mid: Fast, *really* fast\ncolon_mid: a:b\nunicode: café 日本語\ntab_val: hello\tworld"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["type: note\ntitle: Hello world\nempty:\nnull1: null\nnull2: ~\nnull3: Null\nnull4: NULL\nnull5: None\nbool1: true\nbool2: True\nbool3: TRUE\nbool4: false\nbool5: False\nbool6: FALSE\nbool7: yes\nbool8: ON\nint1: 0\nint2: 42\nint3: -17\nint4: +9\nint5: 0x2A\nint6: -0XfF\nfloat1: 1.5\nfloat2: -0.25\nfloat3: .5\nfloat4: 1.\nfloat5: 1.0e+3\nfloat6: -2.5E-2\nfloat7: 6.02e+23\ninf1: .inf\ninf2: +.inf\ninf3: -.INF\nnan1: .nan\ndate1: 2024-01-02\nstamp1: 2024-01-02T03:04:05Z\ndq1: \"hello\\nworld\"\ndq2: \"quote: \\\" and slash\\\\\"\ndq3: \"hex \\x41 \\u00e9 \\U0001F600\"\ndq4: \"bad \\xZZ\"\ndq5: \"tab\\tcr\\rnull\\0\"\ndq6: \"unknown \\q escape\"\nsq1: 'it''s fine'\nsq2: 'single: colon, hash # not comment'\nqs: \"a # b\" # real comment\nplain_hash: value # comment\nplain_hash2: value#notcomment\nurl: https://example.com/a:b?x=1#f\ntime_like: 12:30\ndash_mid: Trends of the '90s\nstar_mid: Fast, *really* fast\ncolon_mid: a:b\nunicode: café 日本語\ntab_val: hello\tworld"], "kwargs": {"strict": false, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["type: note\ntitle: Hello world\nempty:\nnull1: null\nnull2: ~\nnull3: Null\nnull4: NULL\nnull5: None\nbool1: true\nbool2: True\nbool3: TRUE\nbool4: false\nbool5: False\nbool6: FALSE\nbool7: yes\nbool8: ON\nint1: 0\nint2: 42\nint3: -17\nint4: +9\nint5: 0x2A\nint6: -0XfF\nfloat1: 1.5\nfloat2: -0.25\nfloat3: .5\nfloat4: 1.\nfloat5: 1.0e+3\nfloat6: -2.5E-2\nfloat7: 6.02e+23\ninf1: .inf\ninf2: +.inf\ninf3: -.INF\nnan1: .nan\ndate1: 2024-01-02\nstamp1: 2024-01-02T03:04:05Z\ndq1: \"hello\\nworld\"\ndq2: \"quote: \\\" and slash\\\\\"\ndq3: \"hex \\x41 \\u00e9 \\U0001F600\"\ndq4: \"bad \\xZZ\"\ndq5: \"tab\\tcr\\rnull\\0\"\ndq6: \"unknown \\q escape\"\nsq1: 'it''s fine'\nsq2: 'single: colon, hash # not comment'\nqs: \"a # b\" # real comment\nplain_hash: value # comment\nplain_hash2: value#notcomment\nurl: https://example.com/a:b?x=1#f\ntime_like: 12:30\ndash_mid: Trends of the '90s\nstar_mid: Fast, *really* fast\ncolon_mid: a:b\nunicode: café 日本語\ntab_val: hello\tworld"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["type: note\ntitle: Hello world\nempty:\nnull1: null\nnull2: ~\nnull3: Null\nnull4: NULL\nnull5: None\nbool1: true\nbool2: True\nbool3: TRUE\nbool4: false\nbool5: False\nbool6: FALSE\nbool7: yes\nbool8: ON\nint1: 0\nint2: 42\nint3: -17\nint4: +9\nint5: 0x2A\nint6: -0XfF\nfloat1: 1.5\nfloat2: -0.25\nfloat3: .5\nfloat4: 1.\nfloat5: 1.0e+3\nfloat6: -2.5E-2\nfloat7: 6.02e+23\ninf1: .inf\ninf2: +.inf\ninf3: -.INF\nnan1: .nan\ndate1: 2024-01-02\nstamp1: 2024-01-02T03:04:05Z\ndq1: \"hello\\nworld\"\ndq2: \"quote: \\\" and slash\\\\\"\ndq3: \"hex \\x41 \\u00e9 \\U0001F600\"\ndq4: \"bad \\xZZ\"\ndq5: \"tab\\tcr\\rnull\\0\"\ndq6: \"unknown \\q escape\"\nsq1: 'it''s fine'\nsq2: 'single: colon, hash # not comment'\nqs: \"a # b\" # real comment\nplain_hash: value # comment\nplain_hash2: value#notcomment\nurl: https://example.com/a:b?x=1#f\ntime_like: 12:30\ndash_mid: Trends of the '90s\nstar_mid: Fast, *really* fast\ncolon_mid: a:b\nunicode: café 日本語\ntab_val: hello\tworld"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["\"quoted key\": 1\n'single''key': 2\nplain-key: 3"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["1: one\n2024-01-02: date\nnull: nil"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\na: 2\nb: 3"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a:\n"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: !!str 123"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: !!str"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: !custom 123"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: !custom"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: !!str \"123\""], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["  a: 1\n  b: 2"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["  a: 1"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["   # comment\n\n  a: 1\n"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["{ \"a\": 1, b: [2, 3] }"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["{a: 1, a: 2}"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["{\n  a: 1,\n  b: [2, 3]\n}"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["{a: 1}\nb: 2"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["{a: 1}\n...\nb: 2"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n...\nb: 2"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n...\n"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n...#comment\nb: 2"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: [1, 2, 3]"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: []\nb: {}"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: [\n  1,\n  2,\n]"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: [1, [2, [3, {b: c}]]]"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: [\"x, y\", 'z, w', plain]"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: {k: [x, y], n: {d: e}}"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {k: \"x # y\"} # trailing"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: [1, 2 # comment\n]"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: [\n  1, # comment\n  2\n]"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["lit: |\n  line one\n  line two\n\nlit_strip: |-\n  no newline\nlit_keep: |+\n  keep\n\n\nexplicit: |2\n    indented\n  base\nfolded: >\n  one\n  two\n\n  three\nfolded_strip: >-\n  a\n  b\nfolded_keep: >+\n  a\n  b\n\nhdr_comment: | # header comment\n  text\nhdr_digit_strip: |2-\n    x\nempty_lit: |\nnext: 1\nseq_lit:\n  - |\n    in seq\n    more\n  - >-\n    folded\n    seq\n    item"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["lit: |\n  line one\n  line two\n\nlit_strip: |-\n  no newline\nlit_keep: |+\n  keep\n\n\nexplicit: |2\n    indented\n  base\nfolded: >\n  one\n  two\n\n  three\nfolded_strip: >-\n  a\n  b\nfolded_keep: >+\n  a\n  b\n\nhdr_comment: | # header comment\n  text\nhdr_digit_strip: |2-\n    x\nempty_lit: |\nnext: 1\nseq_lit:\n  - |\n    in seq\n    more\n  - >-\n    folded\n    seq\n    item"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: |\n  a\tb\n"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: |\n\n\n"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: >\n  one\n    indented\n  two\n"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: |\n\tbad\n"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: \"one\n  two\n\n  three\""], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: 'one\n  two\n\n  three'"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: \"one\\\n  two\"\n"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: \"one\n  two\"\nb: 2"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: \"one\n\n  two\"\n"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 'it''s\n  still'"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["items:\n  - id: a\n    resource: one.md\n    nested:\n      - x\n      - y\n  - id: b\n    resource: two.md\n  -\n    id: c\n    resource: three.md\n  - - a\n    - b\n  - plain scalar\n  - 42"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n  - x\n  - y"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a:\n- x\n- y"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a:\n  -\n  - x"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: first line\n  second line\n  third"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: first\n\n  second"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: first\n  - seq"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: first\n  b: c"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n  b: 1\n  c: 2\nd: 3"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a:\n  b: 1\n    c: 2"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["? complex\n: value\n"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["? complex\nnext: 1\n"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["? a\n: 1\n? b\n: 2\n"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": [""], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["   \n\n"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["# only a comment\n"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["---\na: 1\n---\nbody"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["---\na: 1\n---"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["﻿---\na: 1\n---\nbody"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["---\na: 1"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["---\na: 1"], "kwargs": {"strict": false, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["---\n\n---\nbody"], "kwargs": {"strict": true, "use_pyyaml": true}}
+{"fn": "parse_frontmatter", "args": ["a: &anc 1"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: &anc 1"], "kwargs": {"strict": false}}
+{"fn": "parse_frontmatter", "args": ["a: *alias"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: *alias"], "kwargs": {"strict": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n  <<: *base"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["<<: {a: 1}"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: [1, &x 2]"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: [1, *x]"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n\tb: 2"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n\tb: 2"], "kwargs": {"strict": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n                                                                                                                                 b: 2"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: 1\t"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[1]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: [1}"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: @foo"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: `foo"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: \"unterminated"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: 'unterminated"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: [1, 2"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: {b: 1"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: \"x\" y"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: 'x' y"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: \"x\" : 1"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: [1, 2}"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: {b: 1]"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a:\n  b: [1, 2\n]"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": [": value"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": [": value"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["\"a\"x: 1"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["\"a\"x: 1"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["'a'x: 1"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["'a'x: 1"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a[b: 1"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a[b: 1"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {x}"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {x}"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: [\"x\" y]"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: [\"x\" y]"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: ['x' y]"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: ['x' y]"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: -"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: -"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: ? x"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: ? x"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: b: c"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: b: c"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n  - x\n    - y"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n  - x\n    - y"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n  b: 1\n    c: 2"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n  b: 1\n    c: 2"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n- b"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n- b"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\nfoo"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\nfoo"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: foo\n  bar: baz"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: foo\n  bar: baz"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["- a: 1\n   b: 2"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["- a: 1\n   b: 2"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n  b: 2"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: 1\n  b: 2"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n - x\n  - y"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a:\n - x\n  - y"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {b}"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {b}"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {b, c: 1}"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {b, c: 1}"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: [1, 2]]"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: [1, 2]]"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {{}}"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: {{}}"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": [": value"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: b: c"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: -"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: {b: 1]"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["- a\n- b"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["- a\n- b"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["[a, b]"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["[a, b]"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["just a scalar"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["just a scalar"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["42"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["42"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["true"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["true"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["null"], "kwargs": {"strict": true, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["null"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_frontmatter", "args": ["a: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "kwargs": {"strict": false}}
+{"fn": "parse_frontmatter", "args": ["a: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["a: éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"], "kwargs": {"strict": false}}
+{"fn": "parse_frontmatter", "args": ["---\na: 1"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["---\na: 1"], "kwargs": {"strict": false}}
+{"fn": "parse_frontmatter", "args": ["---"], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": ["---"], "kwargs": {"strict": false}}
+{"fn": "parse_frontmatter", "args": [5], "kwargs": {"strict": true}}
+{"fn": "parse_frontmatter", "args": []}
+{"fn": "parse_frontmatter", "args": ["a: 1", "b"]}
+{"fn": "parse_okf_document", "args": ["---\ntype: note\ntitle: Hi\n\n---\n# Heading\n\nBody text.\n"]}
+{"fn": "parse_okf_document", "args": ["---\ntype: note\ntitle: Hi\n\n---\n# Heading\n\nBody text.\n"], "kwargs": {"strict": true}}
+{"fn": "parse_okf_document", "args": ["---\ntype: note\ntitle: Hi\n\n---\n# Heading\n\nBody text.\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "parse_okf_document", "args": ["﻿---\ntype: note\ntitle: Hi\n\n---\n# Heading\n\nBody text.\n"]}
+{"fn": "parse_okf_document", "args": ["no frontmatter\n"]}
+{"fn": "parse_okf_document", "args": ["no frontmatter\n"], "kwargs": {"strict": true}}
+{"fn": "parse_okf_document", "args": ["---\ntype: note\n"]}
+{"fn": "parse_okf_document", "args": ["---\ntype: note\n"], "kwargs": {"strict": true}}
+{"fn": "parse_okf_document", "args": ["---\na: &anon 1\n\n---\nBody\n"]}
+{"fn": "parse_okf_document", "args": ["---\na: &anon 1\n\n---\nBody\n"], "kwargs": {"strict": true}}
+{"fn": "parse_okf_document", "args": ["---\na: [1, 2\n\n---\nBody\n"]}
+{"fn": "parse_okf_document", "args": ["---\na: [1, 2\n\n---\nBody\n"], "kwargs": {"strict": true}}
+{"fn": "parse_okf_document", "args": ["---\na: b: c\n\n---\nBody\n"], "kwargs": {"strict": false}}
+{"fn": "parse_okf_document", "args": ["---\na: b: c\n\n---\nBody\n"], "kwargs": {"strict": true}}
+{"fn": "parse_okf_document", "args": ["---\ntype: note\n\n---\nBody\n"], "kwargs": {"strict": false, "use_pyyaml": false}}
+{"fn": "parse_okf_document", "args": [""]}
+{"fn": "parse_okf_document", "args": [""], "kwargs": {"strict": true}}
+{"fn": "parse_okf_document", "args": []}
+{"fn": "parse_okf_document", "args": ["a", "b"]}
+{"fn": "extract_string_list", "args": ["aliases: [Acme, FinCorp]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [Acme, FinCorp]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [\"Acme, Inc\", FinCorp]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [\"Acme, Inc\", FinCorp]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases:\n  - NWB\n  - Initech\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases:\n  - NWB\n  - Initech\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: |\n  not a list\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: |\n  not a list\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [ON, Off, Yes, No]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [ON, Off, Yes, No]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [null, ~, \"-\", None, \"[\", \"]\"]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [null, ~, \"-\", None, \"[\", \"]\"]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: single\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: single\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: []\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: []\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases:\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases:\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [\"\", \" \", x]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [\"\", \" \", x]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [true, false, 1, 1.0]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [true, false, 1, 1.0]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [a, b, a, c]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [a, b, a, c]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["tags:\n  - a\n  - b\nother: c\n", "tags"]}
+{"fn": "extract_string_list", "args": ["tags:\n  - a\n  - b\nother: c\n", "tags"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["other: [x]\ntags: [a, b]\n", "tags"]}
+{"fn": "extract_string_list", "args": ["other: [x]\ntags: [a, b]\n", "tags"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["tags: [a, b # comment\n, c]\n", "tags"]}
+{"fn": "extract_string_list", "args": ["tags: [a, b # comment\n, c]\n", "tags"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["tags: [\n  a,\n  b,\n]\n", "tags"]}
+{"fn": "extract_string_list", "args": ["tags: [\n  a,\n  b,\n]\n", "tags"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["tags: {x: a, y: b}\n", "tags"]}
+{"fn": "extract_string_list", "args": ["tags: {x: a, y: b}\n", "tags"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["tags: [[a, b], [c]]\n", "tags"]}
+{"fn": "extract_string_list", "args": ["tags: [[a, b], [c]]\n", "tags"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["tags: [{x: a}, b]\n", "tags"]}
+{"fn": "extract_string_list", "args": ["tags: [{x: a}, b]\n", "tags"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["{ \"aliases\": [\"a\", \"b\"] }\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["{ \"aliases\": [\"a\", \"b\"] }\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["{\n  \"aliases\": [\"a\", \"b\"]\n}\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["{\n  \"aliases\": [\"a\", \"b\"]\n}\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["---\naliases: [a, b]\n---\nbody\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["---\naliases: [a, b]\n---\nbody\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["---\naliases: [a, b]\n---\nbody\n", "other"]}
+{"fn": "extract_string_list", "args": ["---\naliases: [a, b]\n---\nbody\n", "other"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["  aliases: [a, b]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["  aliases: [a, b]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["# comment\naliases: [a, b]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["# comment\naliases: [a, b]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["bad: [oops\naliases: [a, b]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["bad: [oops\naliases: [a, b]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["bad: &x [oops\naliases: [a, b]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["bad: &x [oops\naliases: [a, b]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [a, b]\nbad: [oops\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [a, b]\nbad: [oops\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["\\aliases: [a, b]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["\\aliases: [a, b]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["\"aliases\": [a, b]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["\"aliases\": [a, b]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["'aliases': [a, b]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["'aliases': [a, b]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [\n  a,\n  [b, c],\n  d\n]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [\n  a,\n  [b, c],\n  d\n]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [\n  a, # one\n  b\n]\n", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [\n  a, # one\n  b\n]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [0x10, 1.0, 0o10]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["base: &base [a, b]\naliases: *base\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["base: &base\n  - a\n  - b\naliases: *base\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["base: &base {a: x, b: y}\naliases: *base\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["a: &a [x, y]\nb: &b [z]\naliases: *a\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["base: &base [a, b]\naliases: *missing\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["base: &base\n  a: x\naliases:\n  <<: *base\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["a: &a [x]\nb: &b [y]\nmerged:\n  <<: [*a, *b]\naliases: [z]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["base: &base [a, b]\naliases:\n  - *base\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [*loop]\nloop: &loop [x]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: *\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["aliases: [*]\n", "aliases"], "kwargs": {"use_pyyaml": false}}
+{"fn": "extract_string_list", "args": ["", "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [a, b]\n", ""]}
+{"fn": "extract_string_list", "args": [5, "aliases"]}
+{"fn": "extract_string_list", "args": ["aliases: [a]", 5]}
+{"fn": "extract_string_list", "args": []}
+{"fn": "extract_string_list", "args": ["a", "b", true, "extra"]}
+{"fn": "is_valid_actor", "args": ["human:alice"]}
+{"fn": "is_valid_actor", "args": ["human:"]}
+{"fn": "is_valid_actor", "args": ["human: alice"]}
+{"fn": "is_valid_actor", "args": ["human:alice |"]}
+{"fn": "is_valid_actor", "args": ["process:build"]}
+{"fn": "is_valid_actor", "args": ["process:"]}
+{"fn": "is_valid_actor", "args": ["team:core"]}
+{"fn": "is_valid_actor", "args": ["tool/v1.2"]}
+{"fn": "is_valid_actor", "args": ["tool/v1.2/extra"]}
+{"fn": "is_valid_actor", "args": ["package/sub/tool"]}
+{"fn": "is_valid_actor", "args": ["producer/version"]}
+{"fn": "is_valid_actor", "args": ["/leading"]}
+{"fn": "is_valid_actor", "args": ["a/b c"]}
+{"fn": "is_valid_actor", "args": ["a:b:c"]}
+{"fn": "is_valid_actor", "args": ["a:b "]}
+{"fn": "is_valid_actor", "args": [" a/b "]}
+{"fn": "is_valid_actor", "args": [""]}
+{"fn": "is_valid_actor", "args": ["   "]}
+{"fn": "is_valid_actor", "args": ["email@example.com"]}
+{"fn": "is_valid_actor", "args": ["http://example.com"]}
+{"fn": "is_valid_actor", "args": ["urn:uuid:1234"]}
+{"fn": "is_valid_actor", "args": ["x:"]}
+{"fn": "is_valid_actor", "args": [":x"]}
+{"fn": "is_valid_actor", "args": [null]}
+{"fn": "is_valid_actor", "args": [5]}
+{"fn": "is_valid_actor", "args": [true]}
+{"fn": "is_valid_actor", "args": [1.5]}
+{"fn": "is_valid_actor", "args": [["human:x"]]}
+{"fn": "is_valid_actor", "args": [{"by": "human:x"}]}
+{"fn": "is_valid_actor", "args": []}
+{"fn": "is_valid_actor", "args": ["a", "b"]}
+{"fn": "normalize_verified_list", "args": [null]}
+{"fn": "derive_trust_tier", "args": [{"verified": null}]}
+{"fn": "has_stale_verifications", "args": [{"verified": null}]}
+{"fn": "normalize_verified_list", "args": [{}]}
+{"fn": "derive_trust_tier", "args": [{"verified": {}}]}
+{"fn": "has_stale_verifications", "args": [{"verified": {}}]}
+{"fn": "normalize_verified_list", "args": [{"by": "human:a", "at": "2024-01-01T00:00:00Z"}]}
+{"fn": "derive_trust_tier", "args": [{"verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "has_stale_verifications", "args": [{"verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "normalize_verified_list", "args": [[{"by": "human:a", "at": "2024-01-01T00:00:00Z"}]]}
+{"fn": "derive_trust_tier", "args": [{"verified": [{"by": "human:a", "at": "2024-01-01T00:00:00Z"}]}]}
+{"fn": "has_stale_verifications", "args": [{"verified": [{"by": "human:a", "at": "2024-01-01T00:00:00Z"}]}]}
+{"fn": "normalize_verified_list", "args": [[{"by": "human:a"}, "not a dict", null, 5]]}
+{"fn": "derive_trust_tier", "args": [{"verified": [{"by": "human:a"}, "not a dict", null, 5]}]}
+{"fn": "has_stale_verifications", "args": [{"verified": [{"by": "human:a"}, "not a dict", null, 5]}]}
+{"fn": "normalize_verified_list", "args": [[{"by": "human:a"}, {"by": "process:ci", "at": "2024-02-01T00:00:00Z"}]]}
+{"fn": "derive_trust_tier", "args": [{"verified": [{"by": "human:a"}, {"by": "process:ci", "at": "2024-02-01T00:00:00Z"}]}]}
+{"fn": "has_stale_verifications", "args": [{"verified": [{"by": "human:a"}, {"by": "process:ci", "at": "2024-02-01T00:00:00Z"}]}]}
+{"fn": "normalize_verified_list", "args": ["human:a"]}
+{"fn": "derive_trust_tier", "args": [{"verified": "human:a"}]}
+{"fn": "has_stale_verifications", "args": [{"verified": "human:a"}]}
+{"fn": "normalize_verified_list", "args": [5]}
+{"fn": "derive_trust_tier", "args": [{"verified": 5}]}
+{"fn": "has_stale_verifications", "args": [{"verified": 5}]}
+{"fn": "normalize_verified_list", "args": [true]}
+{"fn": "derive_trust_tier", "args": [{"verified": true}]}
+{"fn": "has_stale_verifications", "args": [{"verified": true}]}
+{"fn": "normalize_verified_list", "args": [[]]}
+{"fn": "derive_trust_tier", "args": [{"verified": []}]}
+{"fn": "has_stale_verifications", "args": [{"verified": []}]}
+{"fn": "normalize_verified_list", "args": [[{"by": "human:a", "extra": 1}]]}
+{"fn": "derive_trust_tier", "args": [{"verified": [{"by": "human:a", "extra": 1}]}]}
+{"fn": "has_stale_verifications", "args": [{"verified": [{"by": "human:a", "extra": 1}]}]}
+{"fn": "normalize_verified_list", "args": []}
+{"fn": "normalize_verified_list", "args": ["a", "b"]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": {"by": "human:a", "at": "2024-02-01T00:00:00Z"}}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": {"by": "human:a", "at": "2024-02-01T00:00:00Z"}}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "2024-03-01T00:00:00Z"}, {"by": "process:y", "at": "2024-01-01T00:00:00Z"}]}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "2024-03-01T00:00:00Z"}, {"by": "process:y", "at": "2024-01-01T00:00:00Z"}]}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": {"by": "process:y", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": {"by": "process:y", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "2024-01-01T00:00:00+02:00"}]}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "2024-01-01T00:00:00+02:00"}]}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "1970-01-01T00:00:00Z"}]}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "1970-01-01T00:00:00Z"}]}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "not-a-date"}]}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "not-a-date"}]}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a"}]}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a"}]}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "2024-01-01T00:00:00Z"}, {"by": "process:y", "at": "bad"}]}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": [{"by": "human:a", "at": "2024-01-01T00:00:00Z"}, {"by": "process:y", "at": "bad"}]}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x"}, "verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x"}, "verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "bad"}, "verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "bad"}, "verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "derive_trust_tier", "args": [{"verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "has_stale_verifications", "args": [{"verified": {"by": "human:a", "at": "2024-01-01T00:00:00Z"}}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": []}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": []}]}
+{"fn": "derive_trust_tier", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": null}]}
+{"fn": "has_stale_verifications", "args": [{"generated": {"by": "process:x", "at": "2024-02-01T00:00:00Z"}, "verified": null}]}
+{"fn": "derive_trust_tier", "args": [{"generated": "not a mapping"}]}
+{"fn": "has_stale_verifications", "args": [{"generated": "not a mapping"}]}
+{"fn": "derive_trust_tier", "args": ["not a mapping"]}
+{"fn": "has_stale_verifications", "args": ["not a mapping"]}
+{"fn": "derive_trust_tier", "args": []}
+{"fn": "has_stale_verifications", "args": []}
+{"fn": "derive_trust_tier", "args": ["a", "b"]}
+{"fn": "is_current_status", "args": [{"status": "stable"}]}
+{"fn": "is_current_status", "args": [{"status": "draft"}]}
+{"fn": "is_current_status", "args": [{"status": "deprecated"}]}
+{"fn": "is_current_status", "args": [{"status": "unknown"}]}
+{"fn": "is_current_status", "args": [{"status": ""}]}
+{"fn": "is_current_status", "args": [{"status": "  stable  "}]}
+{"fn": "is_current_status", "args": [{"status": null}]}
+{"fn": "is_current_status", "args": [{"status": 5}]}
+{"fn": "is_current_status", "args": [{}]}
+{"fn": "is_current_status", "args": ["not a mapping"]}
+{"fn": "is_current_status", "args": [null]}
+{"fn": "is_current_status", "args": []}
+{"fn": "is_current_status", "args": ["a", "b"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02t03:04:05z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02t03:04:05z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+00:00"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+00:00"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05-08:00"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05-08:00"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+05:30"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+05:30"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05.123456Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05.123456Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05.1234567Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05.1234567Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05.1Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05.1Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+0500"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+0500"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+05"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+05"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02 03:04:05"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02 03:04:05"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02X03:04:05"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02X03:04:05"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["20240102T030405"]}
+{"fn": "parse_iso_datetime", "args": ["20240102T030405"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["20240102T030405Z"]}
+{"fn": "parse_iso_datetime", "args": ["20240102T030405Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["20240102"]}
+{"fn": "parse_iso_datetime", "args": ["20240102"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [" 2024-01-02T03:04:05Z "]}
+{"fn": "parse_iso_datetime", "args": [" 2024-01-02T03:04:05Z "], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T24:00:00Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T24:00:00Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:60:00Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:60:00Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:60Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:60Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-02-30T00:00:00Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-02-30T00:00:00Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-02-29T00:00:00Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-02-29T00:00:00Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2023-02-29T00:00:00Z"]}
+{"fn": "parse_iso_datetime", "args": ["2023-02-29T00:00:00Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["0000-01-01T00:00:00Z"]}
+{"fn": "parse_iso_datetime", "args": ["0000-01-01T00:00:00Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["0001-01-01T00:00:00+01:00"]}
+{"fn": "parse_iso_datetime", "args": ["0001-01-01T00:00:00+01:00"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["9999-12-31T23:59:59-01:00"]}
+{"fn": "parse_iso_datetime", "args": ["9999-12-31T23:59:59-01:00"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+24:00"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+24:00"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+23:59"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+23:59"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+05:30:15"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05+05:30:15"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05.123456+05:30"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05.123456+05:30"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05Z\n"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05Z\n"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02\u0000T03:04:05Z"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02\u0000T03:04:05Z"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05Z\t"]}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02T03:04:05Z\t"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["not a date"]}
+{"fn": "parse_iso_datetime", "args": ["not a date"], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [""]}
+{"fn": "parse_iso_datetime", "args": [""], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": ["   "]}
+{"fn": "parse_iso_datetime", "args": ["   "], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [null]}
+{"fn": "parse_iso_datetime", "args": [null], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [5]}
+{"fn": "parse_iso_datetime", "args": [5], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [true]}
+{"fn": "parse_iso_datetime", "args": [true], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [1.5]}
+{"fn": "parse_iso_datetime", "args": [1.5], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [["2024-01-02"]]}
+{"fn": "parse_iso_datetime", "args": [["2024-01-02"]], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [{"$datetime": "2024-01-02T03:04:05+00:00"}]}
+{"fn": "parse_iso_datetime", "args": [{"$datetime": "2024-01-02T03:04:05+00:00"}], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [{"$date": "2024-01-02"}]}
+{"fn": "parse_iso_datetime", "args": [{"$date": "2024-01-02"}], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [{"$datetime": "2024-01-02T03:04:05"}]}
+{"fn": "parse_iso_datetime", "args": [{"$datetime": "2024-01-02T03:04:05"}], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": [{"$datetime": "bad"}]}
+{"fn": "parse_iso_datetime", "args": [{"$datetime": "bad"}], "kwargs": {"require_offset": true}}
+{"fn": "parse_iso_datetime", "args": []}
+{"fn": "parse_iso_datetime", "args": ["2024-01-02", true, "extra"]}
+{"fn": "is_stale", "args": [{"stale_after": "2024-01-01T00:00:00Z"}, "2024-01-02T00:00:00+00:00"]}
+{"fn": "is_stale", "args": [{"stale_after": "2024-01-01T00:00:00Z"}, {"$repr": "datetime"}]}
+{"fn": "is_stale", "args": [{"stale_after": "not a date"}, "ignored"]}
+{"fn": "is_stale", "args": [{"stale_after": "not a date"}]}
+{"fn": "is_stale", "args": [{"stale_after": ""}, "ignored"]}
+{"fn": "is_stale", "args": [{"stale_after": "  "}, "ignored"]}
+{"fn": "is_stale", "args": [{"stale_after": null}, "ignored"]}
+{"fn": "is_stale", "args": [{"stale_after": 5}, "ignored"]}
+{"fn": "is_stale", "args": [{"stale_after": []}, "ignored"]}
+{"fn": "is_stale", "args": [{}, "ignored"]}
+{"fn": "is_stale", "args": ["not a mapping", "ignored"]}
+{"fn": "is_stale", "args": [null, "ignored"]}
+{"fn": "is_stale", "args": [{"stale_after": "2024-01-01"}, "ignored"]}
+{"fn": "is_stale", "args": [{"stale_after": "2024-01-01T00:00:00"}, "ignored"]}
+{"fn": "is_stale", "args": [{"stale_after": "2024-01-01T00:00:00Z"}]}
+{"fn": "is_stale", "args": []}
+{"fn": "is_stale", "args": ["a", "b", "c"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", ""]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", ""], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "   "]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "   "], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "https://example.com/x.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "https://example.com/x.md"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "//example.com/x"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "//example.com/x"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "mailto:a@example.com"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "mailto:a@example.com"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "/notes/a.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "/notes/a.md"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes%2Fa.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes%2Fa.md"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md#frag"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md#frag"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md?x=1"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md?x=1"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/missing.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/missing.md"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "../outside.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "../outside.md"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "hello world.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "hello world.md"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "#frag"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "#frag"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "?query"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "?query"], "kwargs": {"field": false, "okf_version": "0.3"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md"], "kwargs": {"field": false, "okf_version": "0.2"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md"], "kwargs": {"okf_version": "0.2"}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md"], "kwargs": {"okf_version": "bad"}}
+{"fn": "resolve_okf_path", "args": [null, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "notes/a.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", null, "notes/a.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "https://example.com"], "kwargs": {"field": false}}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md"]}
+{"fn": "resolve_okf_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/okf-record-home/okf-fixtures/bundle/index.md", "a", true, "0.2", "extra"]}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\nupdated: 2024-01-01\n\n---\nBody\n"]}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\nupdated: 2024-01-01\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\nupdated: 2024-02-01\n\n---\nBody\n"]}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\nupdated: 2024-02-01\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\nz: 1\na: 2\nm: [b, a]\n\n---\nBody\n"]}
+{"fn": "canonical_content_hash", "args": ["---\nz: 1\na: 2\nm: [b, a]\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: 2\nz: 1\nm: [a, b]\n\n---\nBody\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: 2\nz: 1\nm: [a, b]\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\r\na: 1\n\r\n---\r\nBody\r\nline\r\n"]}
+{"fn": "canonical_content_hash", "args": ["---\r\na: 1\n\r\n---\r\nBody\r\nline\r\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\n\n---\nBody\nline\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\n\n---\nBody\nline\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: \"café\"\n\n---\nunïcode\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: \"café\"\n\n---\nunïcode\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: [1.0, -0.0, .inf, -.inf, .nan]\n\n---\nx\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: [1.0, -0.0, .inf, -.inf, .nan]\n\n---\nx\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: true\nb: null\n\n---\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: true\nb: null\n\n---\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: b: c\n\n---\nx\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: b: c\n\n---\nx\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: [1, 2\n\n---\nx\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: [1, 2\n\n---\nx\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\nupdated : 2024-01-01\n\n---\nx\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\nupdated : 2024-01-01\n\n---\nx\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\n updated: 2024-01-01\n\n---\nx\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\n updated: 2024-01-01\n\n---\nx\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["no frontmatter\n---\nbody\n"]}
+{"fn": "canonical_content_hash", "args": ["no frontmatter\n---\nbody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\n---\nBody\n"]}
+{"fn": "canonical_content_hash", "args": ["---\ntype: note\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["﻿---\ntype: note\n---\nBody\n"]}
+{"fn": "canonical_content_hash", "args": ["﻿---\ntype: note\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": [""]}
+{"fn": "canonical_content_hash", "args": [""], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\n\n---\n---\nbody---\n"]}
+{"fn": "canonical_content_hash", "args": ["---\na: 1\n\n---\n---\nbody---\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\ngenerated: string\n\n---\nx\n"]}
+{"fn": "canonical_content_hash", "args": ["---\ngenerated: string\n\n---\nx\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": ["---\ngenerated:\n  at: 2024-01-01T00:00:00Z\n\n---\nx\n"]}
+{"fn": "canonical_content_hash", "args": ["---\ngenerated:\n  at: 2024-01-01T00:00:00Z\n\n---\nx\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "canonical_content_hash", "args": []}
+{"fn": "canonical_content_hash", "args": ["a", "b"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntitle: Hi\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntitle: Hi\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: [a, b]\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: [a, b]\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: a, b\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: a, b\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: single\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: single\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: \"\"\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: \"\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: 5\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags: 5\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags:\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntags:\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntitle: missing type\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntitle: missing type\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: \"   \"\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: \"   \"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: 5\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: 5\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: draft\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: draft\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: stable\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: stable\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: deprecated\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: deprecated\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: bogus\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: bogus\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: \"\"\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: \"\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: 5\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: 5\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: deprecated\nsuperseded_by: notes/new.md\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: deprecated\nsuperseded_by: notes/new.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: deprecated\nsuperseded_by: \"\"\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstatus: deprecated\nsuperseded_by: \"\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsuperseded_by: notes/new.md\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsuperseded_by: notes/new.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: notes/a.md\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: \"\"\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: \"\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: 0\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: 0\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window:\n  from: 2024-01-01T00:00:00Z\n  to: 2024-02-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window:\n  from: 2024-01-01T00:00:00Z\n  to: 2024-02-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window:\n  from: 2024-01-01\n  to: 2024-02-01\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window:\n  from: 2024-01-01\n  to: 2024-02-01\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window: bad\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window: bad\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window: \"\"\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window: \"\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window: []\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window: []\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n  - notes/b.md\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n  - notes/b.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - \"  \"\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - \"  \"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - resource: notes/a.md\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - resource: notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: \"\"\n    resource: notes/a.md\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: \"\"\n    resource: notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n  - id: a\n    resource: notes/b.md\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n  - id: a\n    resource: notes/b.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    author: bad actor\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    author: bad actor\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    author: human:alice\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    author: human:alice\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    author: 5\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    author: 5\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    last_modified: bad\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    last_modified: bad\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    last_modified: 2024-01-01\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    last_modified: 2024-01-01\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    usage_window: bad\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    usage_window: bad\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    usage_window:\n      from: 2024-01-01T00:00:00Z\n      to: 2024-02-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    usage_window:\n      from: 2024-01-01T00:00:00Z\n      to: 2024-02-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    usage_count: 3\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    usage_count: 3\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window:\n  from: 2024-01-01T00:00:00Z\n  to: 2024-02-01T00:00:00Z\nsources:\n  - id: a\n    resource: notes/a.md\n    usage_count: 3\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nusage_window:\n  from: 2024-01-01T00:00:00Z\n  to: 2024-02-01T00:00:00Z\nsources:\n  - id: a\n    resource: notes/a.md\n    usage_count: 3\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources: 5\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources: 5\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources: {}\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources: {}\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources: null\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources: null\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources: []\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources: []\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - 5\n  - true\n  - null\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - 5\n  - true\n  - null\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: bad actor\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: bad actor\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: bad\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: bad\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated: {}\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated: {}\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated: []\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated: []\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated: bad\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated: bad\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  by: human:alice\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  by: human:alice\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: \"\"\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: \"\"\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: bad actor\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: bad actor\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: bad\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: bad\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified: 5\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified: 5\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified: []\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified: []\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - not a mapping\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nverified:\n  - not a mapping\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\nverified:\n  - by: human:alice\n    at: 2024-03-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\nverified:\n  - by: human:alice\n    at: 2024-03-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\nverified:\n  - by: process:y\n    at: 2024-03-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\nverified:\n  - by: process:y\n    at: 2024-03-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\nverified:\n  - by: human:alice\n    at: 2024-03-01T00:00:00Z\n  - by: process:y\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ngenerated:\n  by: process:x\n  at: 2024-02-01T00:00:00Z\nverified:\n  - by: human:alice\n    at: 2024-03-01T00:00:00Z\n  - by: process:y\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: 2024-01-01T00:00:00Z\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: 2024-01-01\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: 2024-01-01\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: bad\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: bad\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: 5\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: 5\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: \"\"\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: \"\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: null\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: null\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n[unclosed\n---\nbody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n[unclosed\n---\nbody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["no frontmatter\n"]}
+{"fn": "validate_okf_concept", "args": ["no frontmatter\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\na: &anchor 1\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\na: &anchor 1\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\na: [1, 2\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\na: [1, 2\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntype: duplicate\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntype: duplicate\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntitle: Hello\n\nBody.\n\n---\nBody with [^m1].\n\n[^m1]: note\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\ntitle: Hello\n\nBody.\n\n---\nBody with [^m1].\n\n[^m1]: note\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: src1\n    resource: notes/a.md\n\n---\nText [^src1].\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nsources:\n  - id: src1\n    resource: notes/a.md\n\n---\nText [^src1].\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nText [^id] and [^other].\n\n[^id]: def\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nText [^id] and [^other].\n\n[^id]: def\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nText `[^in-code]` and\n```\n[^fenced]\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nText `[^in-code]` and\n```\n[^fenced]\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\n<!-- [^comment] -->\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\n<!-- [^comment] -->\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\n[^a]: def only\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\n[^a]: def only\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\n[^a] ref and [^a]: def\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\n[^a] ref and [^a]: def\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime:\n  name: python\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime:\n  name: python\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputation: calc.py\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputation: calc.py\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputation:\n  path: calc.py\n\n---\nBody\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputation:\n  path: calc.py\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\n\n---\n# Computation\n\n```python\n1+1\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\n\n---\n# Computation\n\n```python\n1+1\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\n\n---\n# Computation\n\nno fence\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\n\n---\n# Computation\n\nno fence\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\n\n---\n# Computation\n\n```\na\n```\n\n```\nb\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\n\n---\n# Computation\n\n```\na\n```\n\n```\nb\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputation: calc.py\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputation: calc.py\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputations:\n  - a\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputations:\n  - a\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nparameters: []\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nparameters: []\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nparameters:\n  - name: x\n    type: number\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nparameters:\n  - name: x\n    type: number\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nparameters:\n  - name: x\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nparameters:\n  - name: x\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nparameters: bad\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nparameters: bad\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nexecutor:\n  resource: calc.py\n  receipt: [a, b]\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nexecutor:\n  resource: calc.py\n  receipt: [a, b]\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nexecutor:\n  resource: calc.py\n  receipt: bad\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nexecutor:\n  resource: calc.py\n  receipt: bad\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nexecutor:\n  resource: \"\"\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nexecutor:\n  resource: \"\"\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nexecutor: bad\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nexecutor: bad\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nattester:\n  resource: calc.py\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\nattester:\n  resource: calc.py\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime:\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime:\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: 5\n\n---\n# Computation\n\n```\na\n```\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: 5\n\n---\n# Computation\n\n```\na\n```\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputation: \"\"\n\n---\nno heading\n"]}
+{"fn": "validate_okf_concept", "args": ["---\ntype: Attested Computation\nruntime: python\ncomputation: \"\"\n\n---\nno heading\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nBody\n"], "kwargs": {"is_reserved": true}}
+{"fn": "validate_okf_concept", "args": ["no frontmatter"], "kwargs": {"is_reserved": true}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: reserved\n\n---\nBody\n"], "kwargs": {"is_reserved": true, "okf_version": "0.2"}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nBody\n"], "kwargs": {"okf_version": "0.2"}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nBody\n"], "kwargs": {"okf_version": "0.3"}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nBody\n"], "kwargs": {"okf_version": ""}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\n\n---\nBody\n"], "kwargs": {"okf_version": "v0.2"}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: notes/a.md\n\n---\nBody\n"], "kwargs": {"bundle_root": "/bundle", "file_path": "/bundle/index.md"}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: https://example.com/x\n\n---\nBody\n"], "kwargs": {"bundle_root": "/bundle", "file_path": "/bundle/index.md"}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nstale_after: 2024-01-01T00:00:00Z\n\n---\nBody\n"], "kwargs": {"now": "2024-02-01T00:00:00+00:00"}}
+{"fn": "validate_okf_concept", "args": ["---\ntype: note\nresource: notes/a.md\n\n---\nBody\n"], "kwargs": {"is_reserved": true, "bundle_root": "/bundle", "file_path": "/bundle/index.md"}}
+{"fn": "validate_okf_concept", "args": []}
+{"fn": "validate_okf_concept", "args": ["a", "b"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n  - notes/b.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n  - notes/b.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\r\ntype: note\nsources:\n  - notes/a.md\n  - notes/b.md\n\r\n---\r\nBody\r\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\r\ntype: note\nsources:\n  - notes/a.md\n  - notes/b.md\n\r\n---\r\nBody\r\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n  - notes/a.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n  - notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - id: custom\n    resource: notes/a.md\n  - notes/a.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - id: custom\n    resource: notes/a.md\n  - notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n  - notes/a.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n  - notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    author: human:alice\n  - notes/a.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - id: a\n    resource: notes/a.md\n    author: human:alice\n  - notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"\"\n  - \"  \"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"\"\n  - \"  \"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources: []\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources: []\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"https://example.com/a/b.md?x=1#f\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"https://example.com/a/b.md?x=1#f\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"[[Notes/A|Remark]]\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"[[Notes/A|Remark]]\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"file:///path/README.md\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"file:///path/README.md\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"2024 report.pdf\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"2024 report.pdf\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"null.md\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"null.md\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"true.md\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"true.md\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"yes\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"yes\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"123\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"123\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"café.md\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"café.md\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"---.md\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"---.md\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"a b.md\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"a b.md\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"multi---dash.md\"\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - \"multi---dash.md\"\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\nother: 1\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\nother: 1\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nother: 1\nsources:\n  - notes/a.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nother: 1\nsources:\n  - notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n\n# Heading\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n\n# Heading\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources: [notes/a.md]\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources: [notes/a.md]\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n\n---\nBody with no newline"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n\n---\nBody with no newline"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["﻿---\ntype: note\nsources:\n  - notes/a.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["﻿---\ntype: note\nsources:\n  - notes/a.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["no frontmatter\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["no frontmatter\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\na: &x 1\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\na: &x 1\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\nbad: [\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\nbad: [\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\nsources:\n  - notes/b.md\n\n---\nBody\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\nsources:\n  - notes/b.md\n\n---\nBody\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n  - notes/b.md\n\n---\nBody\n---\nmore\n"]}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n  - notes/b.md\n\n---\nBody\n---\nmore\n"], "kwargs": {"use_pyyaml": false}}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": []}
+{"fn": "migrate_legacy_sources_in_frontmatter", "args": ["a", true, "extra"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "human:bob", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "  carol  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "human:  dave  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: process:ci\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: process:ci\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "human:bob", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: process:ci\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "  carol  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: process:ci\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "human:  dave  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "human:bob", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "  carol  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "human:  dave  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n    note: keep\n  - by: process:ci\n    at: 2024-01-02T00:00:00Z\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n    note: keep\n  - by: process:ci\n    at: 2024-01-02T00:00:00Z\n\n---\nBody\n", "human:bob", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n    note: keep\n  - by: process:ci\n    at: 2024-01-02T00:00:00Z\n\n---\nBody\n", "  carol  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: human:alice\n    at: 2024-01-01T00:00:00Z\n    note: keep\n  - by: process:ci\n    at: 2024-01-02T00:00:00Z\n\n---\nBody\n", "human:  dave  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  by: human:alice\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  by: human:alice\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "human:bob", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  by: human:alice\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "  carol  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  by: human:alice\n  at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "human:  dave  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified: 5\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified: 5\n\n---\nBody\n", "human:bob", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified: 5\n\n---\nBody\n", "  carol  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified: 5\n\n---\nBody\n", "human:  dave  ", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified: []\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nverified:\n  - by: \"human: alice\"\n    at: 2024-01-01T00:00:00Z\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\r\ntype: note\n\r\n---\r\nBody\r\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n---\nmore\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["﻿---\ntype: note\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nsources:\n  - notes/a.md\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\nother: 1\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["no frontmatter\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\na: [1, 2\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", "2024-01-02"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", "2024-01-02T03:04:05+05:30"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", " 2024-01-02T03:04:05Z "]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", "2024-01-02T03:04:05"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", "2024-01-02T03:04:05.123456Z"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", "bad"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", ""]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z\n"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "alice", "2024-01-02T03:04:05Z\u0000"]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "   ", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "human:", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "human:   ", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "human:bad id", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "human:bad/id", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "org:bob", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", " human:alice", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "bad\nactor", null]}
+{"fn": "stamp_human_verification", "args": ["---\ntype: note\n\n---\nBody\n", "bad\tactor", null]}
+{"fn": "stamp_human_verification", "args": []}
+{"fn": "stamp_human_verification", "args": ["a"]}
+{"fn": "stamp_human_verification", "args": ["a", "b", "c", true, "extra"]}
+{"fn": "stamp_human_verification", "args": [5, "alice", "2024-01-02T03:04:05Z"]}
