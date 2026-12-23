@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "[..]/rust/tools/kc_run.py", line 50, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "[..]/rust/tools/kc_run.py", line 46, in main
+    return function_object()
+  File "[..]/scripts/analyze_trace.py", line 613, in main
+    report = analyze_transcript(
+        transcript_path=transcript,
+    ...<2 lines>...
+        proposal_dir=args.proposal_dir,
+    )
+  File "[..]/scripts/analyze_trace.py", line 455, in analyze_transcript
+    with open(path, "r", encoding="utf-8", errors="replace") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IsADirectoryError: [Errno 21] Is a directory: '.'

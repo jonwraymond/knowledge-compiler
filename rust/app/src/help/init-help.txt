@@ -1,0 +1,10 @@
+usage: vault-init [-h] [--target TARGET] [--force] [--json]
+
+Initialize an OKF v0.3 Knowledge Compiler Obsidian Vault.
+
+options:
+  -h, --help           show this help message and exit
+  --target, -t TARGET  Target directory to initialize as a Knowledge Compiler
+                       vault (default: current directory).
+  --force, -f          Overwrite existing template files if present.
+  --json               Output results in JSON format.

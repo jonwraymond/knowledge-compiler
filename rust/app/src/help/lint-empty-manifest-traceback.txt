@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "[..]/rust/tools/kc_run.py", line 50, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "[..]/rust/tools/kc_run.py", line 46, in main
+    return function_object()
+  File "[..]/scripts/vault_lint.py", line 3644, in main
+    res = generate_dedup_manifest(v_root, Path(args.dedup_manifest))
+  File "[..]/scripts/vault_lint.py", line 1406, in generate_dedup_manifest
+    _atomic_write_text(dest, json.dumps(manifest, indent=2) + "\n")
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[..]/scripts/vault_lint.py", line 293, in _atomic_write_text
+    os.replace(tmp_path, target_path)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+[..]

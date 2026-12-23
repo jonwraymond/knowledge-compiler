@@ -1,0 +1,19 @@
+usage: vault-extract [-h] [--vault VAULT] [--force] [--rebuild-cache]
+                     [--max-rows MAX_ROWS]
+                     [target]
+
+Universal Source Extraction Tool with SHA-256 Caching for Antigravity
+Knowledge Compilers.
+
+positional arguments:
+  target               Target file path, directory, URL, or 'raw' to scan
+                       vault raw/ directory
+
+options:
+  -h, --help           show this help message and exit
+  --vault VAULT        Path to Knowledge Compiler vault root (defaults to
+                       auto-detection)
+  --force              Force re-extraction even if SHA-256 cache matches
+  --rebuild-cache      Rebuild .ingest_cache.json from current raw directory
+  --max-rows MAX_ROWS  Maximum number of data rows to extract from
+                       spreadsheets (CSV/XLSX)

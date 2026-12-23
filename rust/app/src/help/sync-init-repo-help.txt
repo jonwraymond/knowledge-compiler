@@ -1,0 +1,8 @@
+usage: vault-sync-patterns init-repo [-h] [--no-git] dir
+
+positional arguments:
+  dir         Directory where the repository should be initialized.
+
+options:
+  -h, --help  show this help message and exit
+  --no-git    Do not initialize a git repository.

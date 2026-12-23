@@ -204,6 +204,26 @@ pub fn parse_py_int(text: &str) -> Option<i64> {
     None
 }
 
+/// Python `int(text)` for decimal integers, clamping values outside i64 to the nearest bound.
+/// Returns `None` only when the text is not an integer literal (e.g. a float or exponent).
+pub fn parse_py_int_saturating(text: &str) -> Option<i64> {
+    let cleaned = text.trim().replace('_', "");
+    if cleaned.is_empty() {
+        return None;
+    }
+    if let Ok(v) = cleaned.parse::<i64>() {
+        return Some(v);
+    }
+    let (negative, digits) = match cleaned.strip_prefix('-') {
+        Some(rest) => (true, rest),
+        None => (false, cleaned.strip_prefix('+').unwrap_or(&cleaned)),
+    };
+    if digits.is_empty() || !digits.chars().all(|c| c.is_ascii_digit()) {
+        return None;
+    }
+    Some(if negative { i64::MIN } else { i64::MAX })
+}
+
 /// Python `Path.is_dir()` and `(path / "wiki").is_dir()`.
 pub fn vault_is_valid(root: &std::path::Path) -> bool {
     root.is_dir() && root.join("wiki").is_dir()

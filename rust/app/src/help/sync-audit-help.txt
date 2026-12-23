@@ -1,0 +1,6 @@
+usage: vault-sync-patterns audit [-h] [--vault VAULT] [--json]
+
+options:
+  -h, --help     show this help message and exit
+  --vault VAULT  Path to Knowledge Compiler vault root.
+  --json         Output audit report in JSON format.

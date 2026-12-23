@@ -49,14 +49,17 @@ def call(fn, *args, **kwargs):
 
 
 def norm(value, home: str):
+    repo = os.environ.get("VG_REPO", "")
     if isinstance(value, dict):
         return {k: norm(v, home) for k, v in value.items()}
     if isinstance(value, list):
         return [norm(v, home) for v in value]
     if isinstance(value, Path):
-        return str(value).replace(home, "$HOME")
+        text = str(value).replace(home, "$HOME")
+        return text.replace(repo, "$REPO") if repo else text
     if isinstance(value, str):
-        return value.replace(home, "$HOME")
+        text = value.replace(home, "$HOME")
+        return text.replace(repo, "$REPO") if repo else text
     return value
 
 
@@ -382,6 +385,12 @@ def main() -> int:
         # (`OWNER_TOKEN_PATH = get_plugin_data_dir() / ...`); the Rust library
         # has no import hook and creates it on the first call instead.
         "tok_data_dir_at_import": (True, False),
+        # The Rust walk sorts directory entries so graph node/edge order is
+        # deterministic across filesystems; Python keeps os.walk's readdir order.
+        "build_starter_sha": (
+            "f19a61c0f87b6f15b2b5c11646dea52c1b6db3bfff6b1d653f85aa85641d7852",
+            "426b8b60a331e4dafb391a47f2eb8bca4f703ce545832dd4b9b304756324cebe",
+        ),
     }
     keys = sorted(set(results["python"]) | set(results["rust"]))
     failed = [

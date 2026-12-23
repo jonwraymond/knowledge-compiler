@@ -1,0 +1,8 @@
+usage: vault-sync-patterns sanitize [-h] [--output OUTPUT] file
+
+positional arguments:
+  file                 Path to the file to sanitize.
+
+options:
+  -h, --help           show this help message and exit
+  --output, -o OUTPUT  Output destination (defaults to stdout).

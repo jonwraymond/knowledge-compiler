@@ -37,7 +37,7 @@ fn run_impl() -> Option<ExitCode> {
                 if word == "--vault" {
                     vault_arg = Some(value);
                 } else {
-                    max_rows = Some(common::parse_py_int(&value)?);
+                    max_rows = Some(common::parse_py_int_saturating(&value)?);
                 }
             }
             "--force" => force = true,
@@ -46,7 +46,7 @@ fn run_impl() -> Option<ExitCode> {
                 vault_arg = Some(word["--vault=".len()..].to_string());
             }
             _ if word.starts_with("--max-rows=") => {
-                max_rows = Some(common::parse_py_int(&word["--max-rows=".len()..])?);
+                max_rows = Some(common::parse_py_int_saturating(&word["--max-rows=".len()..])?);
             }
             _ if word.starts_with('-') && word != "-" => return None,
             _ => positionals.push(word),

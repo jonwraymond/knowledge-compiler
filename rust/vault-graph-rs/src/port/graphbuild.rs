@@ -638,6 +638,8 @@ fn walk_vault(vault_root: &Path) -> Vec<MdEntry> {
             }
         }
         files.sort();
+        // Sort directories too so traversal order is deterministic across filesystems.
+        dirs.sort();
         for f in files {
             if !f.ends_with(".md") {
                 continue;

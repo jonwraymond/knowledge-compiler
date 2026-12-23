@@ -1,0 +1,25 @@
+usage: vault-sync-patterns share [-h] [--all-clean] [--repo-dir REPO_DIR]
+                                 [--vault VAULT] [--dry-run] [--open-pr]
+                                 [--branch BRANCH] [--base BASE]
+                                 [--pr-title PR_TITLE]
+                                 [file]
+
+positional arguments:
+  file                  Path to note in wiki/concepts/ or wiki/patterns/ to
+                        share.
+
+options:
+  -h, --help            show this help message and exit
+  --all-clean           Share all clean/vetted patterns discovered in the
+                        vault.
+  --repo-dir, --target-repo, --patterns-repo REPO_DIR
+                        Local directory of the shared patterns clone.
+  --vault VAULT         Path to local vault root.
+  --dry-run             Perform privacy checks and preview diff without
+                        writing.
+  --open-pr             Stage the shared pattern on an isolated git worktree
+                        branch, push, and open a PR via gh.
+  --branch BRANCH       Feature branch name for --open-pr (defaults to
+                        docs/share-<slug>).
+  --base BASE           Base branch for --open-pr (default: main).
+  --pr-title PR_TITLE   Custom commit & Pull Request title for --open-pr.

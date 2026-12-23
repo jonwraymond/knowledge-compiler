@@ -1,0 +1,27 @@
+usage: vault-correct [-h] [--stale STALE] [--target TARGET]
+                     [--replacement REPLACEMENT] [--vault-path VAULT_PATH]
+                     [--apply] [--dry-run] [--auto] [--json]
+                     [fact]
+
+Sweep a corrected fact through the OKF v0.2 Knowledge Compiler vault
+(Plan/Diff preview by default; pass --apply to write).
+
+positional arguments:
+  fact                  The corrected fact, stated as it is now true.
+
+options:
+  -h, --help            show this help message and exit
+  --stale, -s STALE     Exact stale claim or phrase to find and replace
+                        (required).
+  --target, -t TARGET   Authoritative note title or path to update.
+  --replacement, -r REPLACEMENT
+                        Optional explicit replacement text for authoritative
+                        body matches.
+  --vault-path, -p VAULT_PATH
+                        Root path of the knowledge vault.
+  --apply               Apply planned changes atomically with SHA-256 CAS
+                        checks.
+  --dry-run, -n         Preview planned changes without modifying files
+                        (default).
+  --auto                Autonomous mode for agent pipelines.
+  --json                Output machine-readable JSON.

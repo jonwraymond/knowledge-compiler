@@ -85,7 +85,7 @@ fn run_impl() -> Option<ExitCode> {
     let query = query.unwrap_or_default();
     let limit = match &limit_raw {
         Some(raw) => {
-            let parsed = common::parse_py_int(raw)?;
+            let parsed = common::parse_py_int_saturating(raw)?;
             parsed.max(1)
         }
         None => 10,

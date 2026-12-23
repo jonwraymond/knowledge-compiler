@@ -14,6 +14,7 @@ fn run_impl() -> Option<ExitCode> {
     let mut candidate: Option<String> = None;
     let mut suite: Option<String> = None;
     let mut max_bytes: i64 = 32768;
+    let mut max_bytes_raw: Option<String> = None;
     let mut vault: Option<String> = None;
     let mut apply_impact = false;
     let mut as_json = false;
@@ -31,7 +32,10 @@ fn run_impl() -> Option<ExitCode> {
                     "--baseline-skill" => baseline = Some(value),
                     "--candidate-skill" => candidate = Some(value),
                     "--eval-suite" => suite = Some(value),
-                    "--max-bytes" => max_bytes = common::parse_py_int(&value)?,
+                    "--max-bytes" => {
+                        max_bytes_raw = Some(value.clone());
+                        max_bytes = common::parse_py_int_saturating(&value)?;
+                    }
                     _ => vault = Some(value),
                 }
             }
@@ -47,7 +51,9 @@ fn run_impl() -> Option<ExitCode> {
                 suite = Some(word["--eval-suite=".len()..].to_string());
             }
             _ if word.starts_with("--max-bytes=") => {
-                max_bytes = common::parse_py_int(&word["--max-bytes=".len()..])?;
+                let value = word["--max-bytes=".len()..].to_string();
+                max_bytes_raw = Some(value.clone());
+                max_bytes = common::parse_py_int_saturating(&value)?;
             }
             _ if word.starts_with("--vault=") => {
                 vault = Some(word["--vault=".len()..].to_string());
@@ -101,7 +107,17 @@ fn run_impl() -> Option<ExitCode> {
         }
     };
     if as_json {
-        println!("{}", common::py_json_dumps(&report, true, Some(2)));
+        let mut rendered = common::py_json_dumps(&report, true, Some(2));
+        if let Some(raw) = &max_bytes_raw
+            && raw.trim().parse::<i64>().is_err()
+            && let Some(original) = max_bytes_raw.as_deref().map(str::trim)
+        {
+            rendered = rendered.replace(
+                &format!("\"max_bytes\": {max_bytes}"),
+                &format!("\"max_bytes\": {original}"),
+            );
+        }
+        println!("{rendered}");
     } else {
         let decision = report.get("decision").and_then(Value::as_str).unwrap_or("");
         let bp = report.get("baseline_passed").and_then(Value::as_i64).unwrap_or(0);

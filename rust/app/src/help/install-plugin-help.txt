@@ -1,0 +1,19 @@
+usage: kc-install-plugin [-h] [--target-dir TARGET_DIR] [--sync-repo-bundle]
+                         [--enable-hooks [{all,sync,wikiskill}] |
+                         --disable-hooks [{all,sync,wikiskill}]]
+
+Install Knowledge Compiler global plugin for Antigravity CLI.
+
+options:
+  -h, --help            show this help message and exit
+  --target-dir TARGET_DIR
+                        Optional override directory for plugin installation.
+  --sync-repo-bundle    Also populate root-level Marketplace bundle files
+                        (plugin.json, hooks.json, assets/, sidecars/,
+                        skills/).
+  --enable-hooks [{all,sync,wikiskill}]
+                        Enable lifecycle hooks after installing (all, sync, or
+                        wikiskill).
+  --disable-hooks [{all,sync,wikiskill}]
+                        Disable lifecycle hooks after installing (all, sync,
+                        or wikiskill).
