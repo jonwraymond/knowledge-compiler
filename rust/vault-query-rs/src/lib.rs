@@ -270,6 +270,7 @@ fn check_duplicate(
 }
 
 #[pymodule]
+#[cfg(feature = "extension")]
 #[pyo3(name = "_native")]
 fn native_module(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(tokenize_for_bm25, m)?)?;

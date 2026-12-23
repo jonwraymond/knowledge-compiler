@@ -48,7 +48,7 @@ const BLOCKED_PATH_PATTERNS: [&str; 7] = [
     r"/wiki/synthesis/.*perf.*",
 ];
 
-const BLOCKED_KEYWORD_PATTERNS: [&str; 7] = [
+pub const BLOCKED_KEYWORD_PATTERNS: [&str; 7] = [
     r"\bPerformance & Business Impact\b",
     r"\bperformance rating\b",
     r"\bpromo packet\b",
@@ -101,7 +101,7 @@ const PUBLIC_TECH_ENTITIES: [&str; 33] = [
     "Migration Center Utils",
 ];
 
-const DEFAULT_CUSTOMER_ANONYMIZATIONS: [(&str, &str); 4] = [
+pub const DEFAULT_CUSTOMER_ANONYMIZATIONS: [(&str, &str); 4] = [
     ("AcmeCorp", "Enterprise Commercial Account"),
     ("Northwind", "Global Retail & Supply Chain Enterprise"),
     ("Contoso", "Multinational Financial Services Institution"),
@@ -2215,7 +2215,7 @@ const UNBUCKETED_CURRENCY_PATTERN: &str = r"\$(?:\d{1,3}(?:,\d{3})+|\d{4,})\.\d{
 const EMAIL_PATTERN: &str = r"\b[a-zA-Z0-9._%+-]+@([a-zA-Z0-9.-]+\.[a-zA-Z]{2,})\b";
 const HUMAN_HANDLE_PATTERN: &str = r"\bhuman:(?!cloud-ce\b)[a-zA-Z0-9._-]+";
 
-fn build_customer_regex(cust: &str) -> Result<Regex, String> {
+pub fn build_customer_regex(cust: &str) -> Result<Regex, String> {
     let parts: Vec<&str> = cust.split_whitespace().collect();
     if parts.is_empty() {
         return rx("$^");

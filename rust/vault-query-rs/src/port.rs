@@ -782,7 +782,7 @@ fn coerce_string_list(val: Option<&Value>) -> Vec<String> {
     }
 }
 
-fn build_plain_excerpt(text: &str, max_chars: usize) -> Result<String, String> {
+pub fn build_plain_excerpt(text: &str, max_chars: usize) -> Result<String, String> {
     let mut sample = char_slice(text, 0, 8192);
     if sample.contains("<!--") {
         sample = okf_rs::port::markdown::strip_html_comments_linear(&sample);
