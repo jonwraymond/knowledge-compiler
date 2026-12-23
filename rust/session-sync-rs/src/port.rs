@@ -18,7 +18,6 @@ use std::path::{Path, PathBuf};
 use kc_vault_shared::gitops::{
     get_active_branch, has_in_progress_git_operation, has_origin_remote, rebase_onto_origin,
 };
-use kc_vault_shared::initvault::init_vault;
 use kc_vault_shared::merge::{merge_index_markdown, merge_log_markdown};
 use kc_vault_shared::proc::{ProcResult, has_output, run_cmd as proc_run_cmd, stripped_lines};
 use kc_vault_shared::pypath::{
@@ -145,7 +144,8 @@ fn sync_vault_on_session_start(vault_path: &Value) -> Result<(Value, Vec<String>
     if !vault_exists {
         if env_nonempty("KC_AUTO_INIT_VAULT") == "1" {
             let vault = path_method(vault_path, "exists")?;
-            let init_res = init_vault(&vault, false, false);
+            let init_res =
+                init_vault_rs::port::init_vault(path_marker(&vault), false, false, true, false)?;
             let success = init_res.get("success").map(py_truthy).unwrap_or(false);
             if success {
                 return Ok((

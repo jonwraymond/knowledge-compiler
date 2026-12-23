@@ -16,6 +16,9 @@ serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "
 # Added by the port (refresh leaves Cargo.toml alone): the shared plain library
 # the vault hook ports use (same symbols cannot live in two PyO3 crates).
 kc-vault-shared = { path = "../kc-vault-shared" }
+# The canonical `init_vault` port (plain rlib dependency; called through
+# `port::init_vault`, no Python module symbol is linked).
+init-vault-rs = { path = "../init-vault-rs", default-features = false }
 
 [profile.release]
 lto = true

@@ -1,0 +1,14 @@
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/kv-new"]}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/kv-new"]}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/kv-existing"]}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/kv-existing", true]}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/kv-dir-blocked", true]}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/blocked"]}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/link-vault"]}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/kv-git"], "kwargs": {"init_git": true}}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/kv-git"], "kwargs": {"init_git": true}}
+{"fn": "init_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/iv-record-home/kv-default", false, false, true, false]}
+{"fn": "init_vault", "args": [5]}
+{"fn": "init_vault", "args": [null]}
+{"fn": "init_vault", "args": [{"a": 1}]}
+{"fn": "init_vault", "args": [["kv"]]}

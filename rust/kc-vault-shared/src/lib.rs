@@ -18,12 +18,13 @@
 //! exports the same `PyInit__native` symbol. The helpers both ports need
 //! (`pypath`, `pystr`, `pytext`, `proc`, `merge`, `gitops`, `sync`) live here
 //! instead, with no PyO3 dependency, and the generated crates import them.
+//!
+//! `init_vault.py` now has its own crate, `rust/init-vault-rs` (the canonical
+//! `init_vault` port and its starter templates). It calls into `pypath` here.
 
 #![forbid(unsafe_code)]
 
 pub mod gitops;
-pub mod init_templates;
-pub mod initvault;
 pub mod merge;
 pub mod proc;
 pub mod pypath;

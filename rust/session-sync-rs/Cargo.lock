@@ -91,6 +91,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "init-vault-rs"
+version = "0.1.0"
+dependencies = [
+ "kc-vault-shared",
+ "pyo3",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "itoa"
 version = "1.0.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -259,6 +269,7 @@ dependencies = [
 name = "session-sync-rs"
 version = "0.1.0"
 dependencies = [
+ "init-vault-rs",
  "kc-vault-shared",
  "pyo3",
  "serde",
