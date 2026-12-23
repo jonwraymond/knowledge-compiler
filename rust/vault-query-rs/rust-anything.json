@@ -1,0 +1,324 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/vault_query.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "vault-query-rs",
+  "exports": [
+    {
+      "name": "tokenize_for_bm25",
+      "file": "scripts/vault_query.py",
+      "line": 290,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "expand_customer_anonymization_variants",
+      "file": "scripts/vault_query.py",
+      "line": 343,
+      "params": [
+        {
+          "name": "anonymizations",
+          "ts_type": "Record<string, string>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Record<string, string>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalize_query_for_dlp",
+      "file": "scripts/vault_query.py",
+      "line": 383,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_bm25_idf",
+      "file": "scripts/vault_query.py",
+      "line": 398,
+      "params": [
+        {
+          "name": "n_docs",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "df",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "format_untrusted_raw_snippet",
+      "file": "scripts/vault_query.py",
+      "line": 420,
+      "params": [
+        {
+          "name": "rel_path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "snippet_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_note_fields",
+      "file": "scripts/vault_query.py",
+      "line": 468,
+      "params": [
+        {
+          "name": "content_or_path",
+          "ts_type": "string | Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "stem",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"\""
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "iter_vault_markdown_files",
+      "file": "scripts/vault_query.py",
+      "line": 611,
+      "params": [
+        {
+          "name": "root_dir",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "subdirs",
+          "ts_type": "tuple | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "include_raw",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        }
+      ],
+      "returns": "tuple[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "score_notes_bm25",
+      "file": "scripts/vault_query.py",
+      "line": 712,
+      "params": [
+        {
+          "name": "root_dir",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "subdirs",
+          "ts_type": "tuple | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "include_raw",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        },
+        {
+          "name": "limit",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "10",
+          "keyword_only": true
+        },
+        {
+          "name": "k1",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "BM25_K1",
+          "keyword_only": true
+        },
+        {
+          "name": "b",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "BM25_B",
+          "keyword_only": true
+        }
+      ],
+      "returns": "Record<string, unknown>[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "search_vault",
+      "file": "scripts/vault_query.py",
+      "line": 890,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path | string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "limit",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "10",
+          "keyword_only": true
+        },
+        {
+          "name": "include_raw",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        },
+        {
+          "name": "subdirs",
+          "ts_type": "tuple | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "check_duplicate",
+      "file": "scripts/vault_query.py",
+      "line": 944,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path | string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "candidate_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "limit",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "5",
+          "keyword_only": true
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "scripts/vault_query.py",
+      "line": 1116,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}
