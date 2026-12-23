@@ -32,5 +32,7 @@ Wave 0 leaf modules listed in `PORTING.md`.
 | 2026-12-20 | `sidecars/vault_graph/` | `rust-anything bridge . 'sidecars/vault_graph/' -o rust/vault-graph-sidecar-rs --name vault-graph-sidecar-rs` | 2 | no crate, no record, no diff, no gate | `server.py` has no `def`/`class`. rust-anything: `unit sidecars/vault_graph/ exports no functions; bridge a unit with an exported function API`. No files written. |
 
 **Next leaf the analysis names**
-- Wave-0 table row after this unit: `rust/tools/` (blocked: dynamic code). The next wave-0 unit with exported functions is `scripts/hooks/` (`auto_sync_vault.py` 25 defs, `session_sync.py` 13 defs; `log_tool_failure.py` already gated).
-- Start-here #1: `skills/wikiskill/scripts/` (`analyze_trace.py`, 12 defs, readiness 41).
+- Wave-0 `scripts/hooks/` is complete: `log_tool_failure.py`, `auto_sync_vault.py`, `session_sync.py` are gated (`__init__.py` exports no functions).
+- Start-here #1 `skills/wikiskill/scripts/` is complete: `analyze_trace.py` is gated.
+- Blocked: `rust/kc-vault-shared` gate fails only `size` (2285 Rust vs 436 Python lines, 5.2x). It is the shared plain library holding the hook helpers for two PyO3 crates plus the `init_vault.py` templates, but its size is measured against `scripts/init_vault.py`. It needs a split (init/template crate vs helpers crate) or a rust-anything generated-file allowance before it can show 12/12.
+- Open units: `skills/ingest/scripts/extract_source.py` (wave 0, 1614 lines, 0 readiness, 4 PyPI dependencies not in the crate table — check by hand) and `scripts/` (wave 1, 26854 lines across 16 files, readiness 0 including class inheritance and 11 PyPI dependencies).
