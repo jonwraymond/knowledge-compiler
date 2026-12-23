@@ -1,0 +1,17 @@
+[package]
+name = "kc-vault-shared"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "Shared plain library for the knowledge-compiler vault Rust ports (auto-sync-vault-rs, session-sync-rs)"
+
+[lib]
+name = "kc_vault_shared"
+path = "src/lib.rs"
+
+[dependencies]
+serde = "1"
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "unbounded_depth"] }
+sha2 = "0.10"
+ryu = "1"

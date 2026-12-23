@@ -1,0 +1,121 @@
+{"fn": "get_default_ce_patterns_path", "args": [], "ok": {"$repr": "PosixPath"}}
+{"fn": "get_default_compiler_repo_path", "args": [], "ok": {"$repr": "PosixPath"}}
+{"fn": "sync_session_start", "args": [], "ok": {"status": "ok", "vault": {"status": "not_git_repo", "path": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/ObsidianVault"}, "shared_patterns": {"status": "missing"}, "compiler_repo": {"status": "missing"}, "plugin_reinstalled": false, "notices": []}}
+{"fn": "sync_session_start", "args": [null, null, null, 0.0, false], "ok": {"status": "ok", "vault": {"status": "not_git_repo", "path": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/ObsidianVault"}, "shared_patterns": {"status": "missing"}, "compiler_repo": {"status": "missing"}, "plugin_reinstalled": false, "notices": []}}
+{"fn": "sync_session_start", "args": [{}, {}, {}, 0.0, false], "ok": {"status": "ok", "vault": {"status": "not_git_repo", "path": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/ObsidianVault"}, "shared_patterns": {"status": "missing"}, "compiler_repo": {"status": "missing"}, "plugin_reinstalled": false, "notices": []}}
+{"fn": "sync_session_start", "args": ["", "", "", 0.0, false], "ok": {"status": "ok", "vault": {"status": "not_git_repo", "path": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/ObsidianVault"}, "shared_patterns": {"status": "missing"}, "compiler_repo": {"status": "missing"}, "plugin_reinstalled": false, "notices": []}}
+{"fn": "sync_session_start", "args": [[], [], [], 0.0, false], "ok": {"status": "ok", "vault": {"status": "not_git_repo", "path": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/ObsidianVault"}, "shared_patterns": {"status": "missing"}, "compiler_repo": {"status": "missing"}, "plugin_reinstalled": false, "notices": []}}
+{"fn": "sync_session_start", "args": [0, 0, 0, 0.0, false], "ok": {"status": "ok", "vault": {"status": "not_git_repo", "path": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/ObsidianVault"}, "shared_patterns": {"status": "missing"}, "compiler_repo": {"status": "missing"}, "plugin_reinstalled": false, "notices": []}}
+{"fn": "sync_session_start", "args": ["x", null, null, 0.0, false], "error": "AttributeError: 'str' object has no attribute 'expanduser'"}
+{"fn": "sync_session_start", "args": [5, null, null, 0.0, false], "error": "AttributeError: 'int' object has no attribute 'expanduser'"}
+{"fn": "sync_session_start", "args": [null, "x", null, 0.0, false], "error": "AttributeError: 'str' object has no attribute 'expanduser'"}
+{"fn": "sync_session_start", "args": [null, null, "x", 0.0, false], "error": "AttributeError: 'str' object has no attribute 'expanduser'"}
+{"fn": "sync_session_start", "args": [null, null, null, -1.0, false], "ok": {"status": "ok", "vault": {"status": "not_git_repo", "path": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/ObsidianVault"}, "shared_patterns": {"status": "missing"}, "compiler_repo": {"status": "missing"}, "plugin_reinstalled": false, "notices": []}}
+{"fn": "sync_session_start", "args": [null, null, null, 0.0, true], "ok": {"status": "ok", "vault": {"status": "not_git_repo", "path": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/ObsidianVault"}, "shared_patterns": {"status": "missing"}, "compiler_repo": {"status": "missing"}, "plugin_reinstalled": false, "notices": []}}
+{"fn": "sync_session_start", "args": [{"a": "b"}, null, null, 0.0, false], "error": "AttributeError: 'dict' object has no attribute 'expanduser'"}
+{"fn": "format_session_start_output", "args": [{}], "ok": {}}
+{"fn": "format_session_start_output", "args": [{"notices": []}], "ok": {}}
+{"fn": "format_session_start_output", "args": [{"notices": null}], "ok": {}}
+{"fn": "format_session_start_output", "args": [{"notices": ""}], "ok": {}}
+{"fn": "format_session_start_output", "args": [{"notices": 0}], "ok": {}}
+{"fn": "format_session_start_output", "args": [{"notices": false}], "ok": {}}
+{"fn": "format_session_start_output", "args": [{"notices": {}}], "ok": {}}
+{"fn": "format_session_start_output", "args": [{"notices": ["one"]}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "one"}}]}}
+{"fn": "format_session_start_output", "args": [{"notices": ["one", "two"]}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "one\ntwo"}}]}}
+{"fn": "format_session_start_output", "args": [{"notices": ["line1\nline2", "line3"]}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "line1\nline2\nline3"}}]}}
+{"fn": "format_session_start_output", "args": [{"notices": ["é", "日本"]}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "é\n日本"}}]}}
+{"fn": "format_session_start_output", "args": [{"notices": "abc"}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "a\nb\nc"}}]}}
+{"fn": "format_session_start_output", "args": [{"notices": "a\nb"}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "a\n\n\nb"}}]}}
+{"fn": "format_session_start_output", "args": [{"notices": {"a": 1, "b": 2}}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "a\nb"}}]}}
+{"fn": "format_session_start_output", "args": [{"notices": {"7": "x"}}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "7"}}]}}
+{"fn": "format_session_start_output", "args": [{"notices": [1]}], "error": "TypeError: sequence item 0: expected str instance, int found"}
+{"fn": "format_session_start_output", "args": [{"notices": [1, "a"]}], "error": "TypeError: sequence item 0: expected str instance, int found"}
+{"fn": "format_session_start_output", "args": [{"notices": ["a", 2]}], "error": "TypeError: sequence item 1: expected str instance, int found"}
+{"fn": "format_session_start_output", "args": [{"notices": [null]}], "error": "TypeError: sequence item 0: expected str instance, NoneType found"}
+{"fn": "format_session_start_output", "args": [{"notices": [true]}], "error": "TypeError: sequence item 0: expected str instance, bool found"}
+{"fn": "format_session_start_output", "args": [{"notices": [{"a": 1}]}], "error": "TypeError: sequence item 0: expected str instance, dict found"}
+{"fn": "format_session_start_output", "args": [{"notices": [["x"]]}], "error": "TypeError: sequence item 0: expected str instance, list found"}
+{"fn": "format_session_start_output", "args": [{"notices": 5}], "error": "TypeError: can only join an iterable"}
+{"fn": "format_session_start_output", "args": [{"notices": 5.5}], "error": "TypeError: can only join an iterable"}
+{"fn": "format_session_start_output", "args": [{"notices": true}], "error": "TypeError: can only join an iterable"}
+{"fn": "format_session_start_output", "args": [{"notices": ["ok"], "other": 1}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "ok"}}]}}
+{"fn": "format_session_start_output", "args": [null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "format_session_start_output", "args": [[]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "format_session_start_output", "args": [["notices"]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "format_session_start_output", "args": ["notices"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "format_session_start_output", "args": ["x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "format_session_start_output", "args": [5], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "format_session_start_output", "args": [true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "format_session_start_output", "args": [{"notices": ["dup"], "vault": {"status": "up_to_date"}}], "ok": {"injectSteps": [{"systemMessage": {"systemMessage": "dup"}}]}}
+{"fn": "check_startup_sync_gate", "args": [null, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": -1}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "1"}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "0"}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": " 2 "}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "1_0"}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "0x10"}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "abc"}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": ""}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": null}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": []}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": [1]}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": {}}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1.0}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1.5}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": -0.5}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": true}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": false}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1e+300}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": "c1"}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": ""}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": null}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": 5}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": " a "}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": ["a"]}, "/target/a", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": "c1"}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": ""}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": 5}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": null}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": {"a": "b"}}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": true}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"other": "x"}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [[], "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [[1], "/target/a", 0.0, null, null], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "check_startup_sync_gate", "args": [["invocationNum"], "/target/a", 0.0, null, null], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "check_startup_sync_gate", "args": [["x"], "/target/a", 0.0, null, null], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "check_startup_sync_gate", "args": ["", "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": ["invocationNum", "/target/a", 0.0, null, null], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "check_startup_sync_gate", "args": ["x", "/target/a", 0.0, null, null], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "check_startup_sync_gate", "args": [0, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [5, "/target/a", 0.0, null, null], "error": "TypeError: argument of type 'int' is not iterable"}
+{"fn": "check_startup_sync_gate", "args": [1.5, "/target/a", 0.0, null, null], "error": "TypeError: argument of type 'float' is not iterable"}
+{"fn": "check_startup_sync_gate", "args": [true, "/target/a", 0.0, null, null], "error": "TypeError: argument of type 'bool' is not iterable"}
+{"fn": "check_startup_sync_gate", "args": [false, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "x", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "a b", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/a", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "é/日本", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, 5, 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, null, 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, {"a": "b"}, 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, ["x"], 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/dedup0", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/dedup0", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/dedup3600", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/dedup3600", 3600.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/cooldown", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0}, "/target/cooldown", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": "conv-b"}, "/target/cooldown", 0.0, null, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/cooldown2", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0}, "/target/cooldown2", 0.0, 3600.0, null], "ok": {"$tuple": [false, "cooldown"]}}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, "/tmp/stamps"], "error": "TypeError: unsupported operand type(s) for /: 'str' and 'str'"}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, "relative/stamps"], "error": "TypeError: unsupported operand type(s) for /: 'str' and 'str'"}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, 5], "error": "TypeError: unsupported operand type(s) for /: 'int' and 'str'"}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, {}], "error": "TypeError: unsupported operand type(s) for /: 'dict' and 'str'"}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, ["x"]], "error": "TypeError: unsupported operand type(s) for /: 'list' and 'str'"}
+{"fn": "check_startup_sync_gate", "args": [[], "x", 0.0, null, null], "ok": {"$tuple": [true, "ready"]}}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1}, "x", 0.0, null, null], "ok": {"$tuple": [false, "intra_turn_loopback"]}}

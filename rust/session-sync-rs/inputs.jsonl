@@ -1,0 +1,121 @@
+{"fn": "get_default_ce_patterns_path", "args": []}
+{"fn": "get_default_compiler_repo_path", "args": []}
+{"fn": "sync_session_start", "args": []}
+{"fn": "sync_session_start", "args": [null, null, null, 0.0, false]}
+{"fn": "sync_session_start", "args": [{}, {}, {}, 0.0, false]}
+{"fn": "sync_session_start", "args": ["", "", "", 0.0, false]}
+{"fn": "sync_session_start", "args": [[], [], [], 0.0, false]}
+{"fn": "sync_session_start", "args": [0, 0, 0, 0.0, false]}
+{"fn": "sync_session_start", "args": ["x", null, null, 0.0, false]}
+{"fn": "sync_session_start", "args": [5, null, null, 0.0, false]}
+{"fn": "sync_session_start", "args": [null, "x", null, 0.0, false]}
+{"fn": "sync_session_start", "args": [null, null, "x", 0.0, false]}
+{"fn": "sync_session_start", "args": [null, null, null, -1.0, false]}
+{"fn": "sync_session_start", "args": [null, null, null, 0.0, true]}
+{"fn": "sync_session_start", "args": [{"a": "b"}, null, null, 0.0, false]}
+{"fn": "format_session_start_output", "args": [{}]}
+{"fn": "format_session_start_output", "args": [{"notices": []}]}
+{"fn": "format_session_start_output", "args": [{"notices": null}]}
+{"fn": "format_session_start_output", "args": [{"notices": ""}]}
+{"fn": "format_session_start_output", "args": [{"notices": 0}]}
+{"fn": "format_session_start_output", "args": [{"notices": false}]}
+{"fn": "format_session_start_output", "args": [{"notices": {}}]}
+{"fn": "format_session_start_output", "args": [{"notices": ["one"]}]}
+{"fn": "format_session_start_output", "args": [{"notices": ["one", "two"]}]}
+{"fn": "format_session_start_output", "args": [{"notices": ["line1\nline2", "line3"]}]}
+{"fn": "format_session_start_output", "args": [{"notices": ["\u00e9", "\u65e5\u672c"]}]}
+{"fn": "format_session_start_output", "args": [{"notices": "abc"}]}
+{"fn": "format_session_start_output", "args": [{"notices": "a\nb"}]}
+{"fn": "format_session_start_output", "args": [{"notices": {"a": 1, "b": 2}}]}
+{"fn": "format_session_start_output", "args": [{"notices": {"7": "x"}}]}
+{"fn": "format_session_start_output", "args": [{"notices": [1]}]}
+{"fn": "format_session_start_output", "args": [{"notices": [1, "a"]}]}
+{"fn": "format_session_start_output", "args": [{"notices": ["a", 2]}]}
+{"fn": "format_session_start_output", "args": [{"notices": [null]}]}
+{"fn": "format_session_start_output", "args": [{"notices": [true]}]}
+{"fn": "format_session_start_output", "args": [{"notices": [{"a": 1}]}]}
+{"fn": "format_session_start_output", "args": [{"notices": [["x"]]}]}
+{"fn": "format_session_start_output", "args": [{"notices": 5}]}
+{"fn": "format_session_start_output", "args": [{"notices": 5.5}]}
+{"fn": "format_session_start_output", "args": [{"notices": true}]}
+{"fn": "format_session_start_output", "args": [{"notices": ["ok"], "other": 1}]}
+{"fn": "format_session_start_output", "args": [null]}
+{"fn": "format_session_start_output", "args": [[]]}
+{"fn": "format_session_start_output", "args": [["notices"]]}
+{"fn": "format_session_start_output", "args": ["notices"]}
+{"fn": "format_session_start_output", "args": ["x"]}
+{"fn": "format_session_start_output", "args": [5]}
+{"fn": "format_session_start_output", "args": [true]}
+{"fn": "format_session_start_output", "args": [{"notices": ["dup"], "vault": {"status": "up_to_date"}}]}
+{"fn": "check_startup_sync_gate", "args": [null, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": -1}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "1"}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "0"}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": " 2 "}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "1_0"}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "0x10"}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": "abc"}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": ""}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": null}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": []}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": [1]}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": {}}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1.0}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1.5}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": -0.5}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": true}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": false}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1e+300}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": "c1"}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": ""}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": null}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": 5}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": " a "}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": ["a"]}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": "c1"}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": ""}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": 5}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": null}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": {"a": "b"}}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"conversationId": true}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"other": "x"}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [[], "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [[1], "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [["invocationNum"], "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [["x"], "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": ["", "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": ["invocationNum", "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": ["x", "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [0, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [5, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [1.5, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [true, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [false, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "x", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "a b", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/a", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "\u00e9/\u65e5\u672c", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, 5, 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, null, 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, {"a": "b"}, 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, ["x"], 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/dedup0", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/dedup0", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/dedup3600", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/dedup3600", 3600.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/cooldown", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0}, "/target/cooldown", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0, "conversationId": "conv-b"}, "/target/cooldown", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/cooldown2", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 0}, "/target/cooldown2", 0.0, 3600.0, null]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, "/tmp/stamps"]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, "relative/stamps"]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, 5]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, {}]}
+{"fn": "check_startup_sync_gate", "args": [{}, "/target/stamp", 0.0, null, ["x"]]}
+{"fn": "check_startup_sync_gate", "args": [[], "x", 0.0, null, null]}
+{"fn": "check_startup_sync_gate", "args": [{"invocationNum": 1}, "x", 0.0, null, null]}

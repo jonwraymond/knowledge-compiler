@@ -1,0 +1,151 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/hooks/session_sync.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "session-sync-rs",
+  "exports": [
+    {
+      "name": "get_default_ce_patterns_path",
+      "file": "scripts/hooks/session_sync.py",
+      "line": 69,
+      "params": [],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_default_compiler_repo_path",
+      "file": "scripts/hooks/session_sync.py",
+      "line": 76,
+      "params": [],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sync_session_start",
+      "file": "scripts/hooks/session_sync.py",
+      "line": 361,
+      "params": [
+        {
+          "name": "vault_path",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "ce_patterns_path",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "compiler_repo_path",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "debounce_seconds",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.0"
+        },
+        {
+          "name": "auto_reinstall_plugin",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "format_session_start_output",
+      "file": "scripts/hooks/session_sync.py",
+      "line": 403,
+      "params": [
+        {
+          "name": "result",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "check_startup_sync_gate",
+      "file": "scripts/hooks/session_sync.py",
+      "line": 431,
+      "params": [
+        {
+          "name": "payload",
+          "ts_type": "dict | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "target_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "session_dedup_seconds",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "5.0"
+        },
+        {
+          "name": "preinvocation_cooldown_seconds",
+          "ts_type": "number | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "stamp_dir",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "scripts/hooks/session_sync.py",
+      "line": 505,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}
