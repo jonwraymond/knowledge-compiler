@@ -393,6 +393,21 @@ dependencies = [
 ]
 
 [[package]]
+name = "federation-provider-rs"
+version = "0.1.0"
+dependencies = [
+ "fancy-regex 0.20.2",
+ "kc-vault-shared",
+ "okf-rs",
+ "pyo3",
+ "serde",
+ "serde_json",
+ "sync-patterns-rs",
+ "vault-lint-rs",
+ "vault-query-rs",
+]
+
+[[package]]
 name = "find-msvc-tools"
 version = "0.1.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1830,6 +1845,8 @@ name = "vault-graph-rs"
 version = "0.1.0"
 dependencies = [
  "fancy-regex 0.19.2",
+ "federation-provider-rs",
+ "okf-rs",
  "once_cell",
  "pyo3",
  "regex",
@@ -1837,6 +1854,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+ "sync-patterns-rs",
 ]
 
 [[package]]

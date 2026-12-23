@@ -1,0 +1,17 @@
+[package]
+name = "vault-graph-sidecar"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Rust port of the `sidecars/vault_graph/server.py` UI sidecar entrypoint"
+
+[[bin]]
+name = "vault-graph-sidecar"
+path = "src/main.rs"
+
+[dependencies]
+vault-graph-rs = { path = "../vault-graph-rs", default-features = false }
+init-vault-rs = { path = "../init-vault-rs", default-features = false }
+vault-query-rs = { path = "../vault-query-rs", default-features = false }
+serde_json = { version = "1", features = ["preserve_order"] }
+federation-provider-rs = { path = "../federation-provider-rs", default-features = false }

@@ -109,7 +109,7 @@ pub(crate) fn random_bytes(n: usize) -> Result<Vec<u8>, String> {
 }
 
 /// `secrets.token_urlsafe(nbytes)`: URL-safe base64 without padding.
-fn token_urlsafe(nbytes: usize) -> Result<String, String> {
+pub(crate) fn token_urlsafe(nbytes: usize) -> Result<String, String> {
     const ALPHABET: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
     let bytes = random_bytes(nbytes)?;
     let mut out = String::with_capacity((nbytes * 4).div_ceil(3));

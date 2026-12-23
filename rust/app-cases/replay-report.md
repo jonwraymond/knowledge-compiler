@@ -4,7 +4,7 @@ Build: `rust/app/target/debug/knowledge-compiler`
 
 Passed: 524/526
 
-Fallback rate: 48.1% (253/526 cases answered by the original)
+Fallback rate: 45.4% (239/526 cases answered by the original)
 
 ## Failing cases
 

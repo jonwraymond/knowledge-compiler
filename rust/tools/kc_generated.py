@@ -101,6 +101,23 @@ def patch_shim(text: str) -> str:
     return text
 
 
+def patch_lib(crate: Path, text: str) -> str:
+    cargo = (crate / "Cargo.toml").read_text()
+    if "extension = []" not in cargo:
+        return text
+    marker = '#[pymodule]\n#[pyo3(name = "_native")]\nfn native_module'
+    gated = '#[pymodule]\n#[pyo3(name = "_native")]\n#[cfg(feature = "extension")]\nfn native_module'
+    already_gated = (
+        '#[pymodule]\n#[pyo3(name = "_native")]\n#[cfg(feature = "extension")]\nfn native_module'
+        in text
+        or '#[pymodule]\n#[cfg(feature = "extension")]\n#[pyo3(name = "_native")]\nfn native_module'
+        in text
+    )
+    if not already_gated and marker in text:
+        text = text.replace(marker, gated, 1)
+    return text
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="verify without writing")
@@ -111,10 +128,15 @@ def main() -> None:
     if len(shims) != 1:
         raise SystemExit(f"expected one Python package under {args.crate / 'python'}, found {len(shims)}")
     shim = shims[0]
+    lib = args.crate / "src/lib.rs"
     updates = {
         pyconv: patch_pyconv(pyconv.read_text()),
         shim: patch_shim(shim.read_text()),
     }
+    if lib.exists():
+        updated_lib = patch_lib(args.crate, lib.read_text())
+        if updated_lib != lib.read_text():
+            updates[lib] = updated_lib
     for path in (shim,):
         text = updates[path]
         if HEADER not in text:

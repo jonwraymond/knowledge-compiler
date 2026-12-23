@@ -199,7 +199,6 @@ pub fn export_graph_html(
     graphbuild::export_graph_html(vault_root, output_path, sidecar_mode)
 }
 
-
 /// `vault_lint.find_vault_root`: walks up from `start` to a directory holding
 /// `GEMINI.md` or `wiki/`. Exposed for the CLI/sidecar glue.
 pub fn find_vault_root(start: &std::path::Path) -> std::path::PathBuf {
@@ -219,4 +218,35 @@ pub fn expanduser(raw: &str) -> std::path::PathBuf {
 /// `PurePosixPath(path)` string normalization for glue that materializes CLI paths.
 pub fn pure_path_string(path: &str) -> String {
     pypath::pure_path_string(path)
+}
+
+/// `json.dumps(value, ensure_ascii=False)` with CPython's layout.
+pub fn json_dumps(value: &serde_json::Value) -> String {
+    let mut out = String::new();
+    pyjson::py_json_dumps(value, &mut out);
+    out
+}
+
+/// `_serialize_graph_html_payload` for the server's lazy Markdown payload.
+pub fn serialize_graph_html_payload(graph_data: &serde_json::Value) -> String {
+    pyjson::serialize_graph_html_payload(graph_data)
+}
+
+/// `_render_graph_html_from_payload` for the server's cached payload path.
+pub fn render_graph_html_from_payload(
+    payload_json: &str,
+    sidecar_mode: bool,
+    csp_nonce: Option<&str>,
+) -> String {
+    pyjson::render_graph_html_from_payload(payload_json, sidecar_mode, csp_nonce)
+}
+
+/// `SCRIPT_DIR.parent` (the repository root the module resolves at import).
+pub fn script_dir_parent() -> std::path::PathBuf {
+    fsops::script_dir_parent()
+}
+
+/// `secrets.token_urlsafe(nbytes)` for CSP nonces and sidecar UI tokens.
+pub fn token_urlsafe(nbytes: usize) -> Result<String, String> {
+    fsops::token_urlsafe(nbytes)
 }
