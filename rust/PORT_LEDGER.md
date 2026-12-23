@@ -6,6 +6,7 @@ Live, append-only record of every gated unit. One row per unit. Update only afte
 |------------|------|-------|--------|------|----------------------|----------|-----------------------|-------|
 | 2026-12-09 | log_tool_failure | log-tool-failure-rs | `9f8fbfa` | 12/12, 328/328 (type-name), 9/9 (value) | 328 / 9 | 0.0% | `cargo fmt --check`, `cargo check --locked`, `cargo clippy -D warnings`, `cargo test`, `rust-anything gate . --json`, `kc_verify_paths.py` | Path parity proven via direct `kc_verify_paths.py` checks; driver patches non-durable by design |
 | 2026-12-22 | scripts/vault_graph.py | vault-graph-rs | `9219df1` | 12/12, 3459/3459 (behavior) | 3459 / 0 | 0.0% | `source rust/vault-graph-rs/record-env.sh && rust-anything gate rust/vault-graph-rs --json` | Sidecar server imports this module; env script preserves RUSTUP_HOME/CARGO_HOME while overriding HOME |
+| 2026-12-23 | scripts/hooks/auto_sync_vault.py | auto-sync-vault-rs | `5968058` | 12/12, 1065/1065 (behavior), 442/442 (value) | 1065 / 442 | 0.0% | `. rust/auto-sync-vault-rs/record-env.sh && rust-anything gate rust/auto-sync-vault-rs --json`, `python3 rust/auto-sync-vault-rs/kc_verify_auto_sync.py` | Path/git parity proven value-by-value via `kc_verify_auto_sync.py` (throwaway repos, both sides in fresh subprocesses); generated `pyconv.rs`/shim/`lib.rs` carry `$path` markers and subprocess exception classes after refresh |
 | — | — | — | — | — | — | — | — | — | (next row appended after next gated unit) |
 
 **Whole-app replay**  
