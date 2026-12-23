@@ -1,0 +1,587 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "skills/ingest/scripts/extract_source.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "extract-source-rs",
+  "exports": [
+    {
+      "name": "validate_safe_ooxml_zip",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 124,
+      "params": [
+        {
+          "name": "file_path",
+          "ts_type": "Path | string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "validate_public_https_url",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 293,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_sha256",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 555,
+      "params": [
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_string_sha256",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 564,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "find_vault_root",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 569,
+      "params": [
+        {
+          "name": "start_path",
+          "ts_type": "unknown",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_cache_path",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 599,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "load_cache",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 604,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "save_cache",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 616,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cache",
+          "ts_type": "dict",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sanitize_filename",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 628,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "record_cache_entry",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 635,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sha256_hash",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "output_md",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "asset_count",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "0"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_source_cached",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 666,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sha256_hash",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "target_md",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_pptx",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 706,
+      "params": [
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_pdf",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 876,
+      "params": [
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_docx",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 960,
+      "params": [
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_xlsx",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 1040,
+      "params": [
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        },
+        {
+          "name": "max_rows",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_csv",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 1199,
+      "params": [
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        },
+        {
+          "name": "max_rows",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_html_text_and_title",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 1323,
+      "params": [
+        {
+          "name": "html_doc",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_url",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 1331,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "scan_raw_directory",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 1410,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        },
+        {
+          "name": "max_rows",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "rebuild_cache",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 1442,
+      "params": [
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "process_target",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 1499,
+      "params": [
+        {
+          "name": "target",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "force",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        },
+        {
+          "name": "max_rows",
+          "ts_type": "int | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "unknown[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 1720,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    },
+    {
+      "name": "SafeHTTPRedirectHandler",
+      "file": "skills/ingest/scripts/extract_source.py",
+      "line": 344,
+      "reason": "class: inherits from urllib.request.HTTPRedirectHandler, public class attribute `max_redirections`"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Name,Qty,Note
+Alpha,3,"ok, with comma"
+"multi
+line",4,plain
+pipe|row,5,"a|b"
+
+café,6,"quoted ""text"""

@@ -1,0 +1,172 @@
+{"fn": "sanitize_filename", "args": [""]}
+{"fn": "sanitize_filename", "args": ["plain name"]}
+{"fn": "sanitize_filename", "args": ["a/b\\c:d*e?f\"g<h>i|j"]}
+{"fn": "sanitize_filename", "args": ["  many   spaces\tand\nnewlines  "]}
+{"fn": "sanitize_filename", "args": ["Copy of Deck (final).pptx"]}
+{"fn": "sanitize_filename", "args": ["caf\u00e9 \u2014 \u65e5\u672c\u8a9e"]}
+{"fn": "sanitize_filename", "args": ["..."]}
+{"fn": "sanitize_filename", "args": ["a\u00a0b"]}
+{"fn": "sanitize_filename", "args": [5]}
+{"fn": "sanitize_filename", "args": [null]}
+{"fn": "sanitize_filename", "args": [["a", "b"]]}
+{"fn": "compute_string_sha256", "args": [""]}
+{"fn": "compute_string_sha256", "args": ["abc"]}
+{"fn": "compute_string_sha256", "args": ["caf\u00e9\n"]}
+{"fn": "compute_string_sha256", "args": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]}
+{"fn": "compute_string_sha256", "args": [5]}
+{"fn": "compute_string_sha256", "args": [null]}
+{"fn": "compute_sha256", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md"]}
+{"fn": "compute_sha256", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/deck.pptx"]}
+{"fn": "compute_sha256", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/missing.bin"]}
+{"fn": "compute_sha256", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox"]}
+{"fn": "compute_sha256", "args": [null]}
+{"fn": "compute_sha256", "args": [5]}
+{"fn": "compute_sha256", "args": [{"a": 1}]}
+{"fn": "find_vault_root", "args": []}
+{"fn": "find_vault_root", "args": [null]}
+{"fn": "find_vault_root", "args": [""]}
+{"fn": "find_vault_root", "args": [0]}
+{"fn": "find_vault_root", "args": [[]]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find"]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find/wiki"]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find/GEMINI.md"]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find/missing"]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find/plain"]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain"]}
+{"fn": "find_vault_root", "args": ["~/vault-find"]}
+{"fn": "find_vault_root", "args": ["~/vault-find/wiki"]}
+{"fn": "find_vault_root", "args": [5]}
+{"fn": "find_vault_root", "args": [{"a": 1}]}
+{"fn": "find_vault_root", "args": [["x"]]}
+{"fn": "get_cache_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find"]}
+{"fn": "get_cache_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find/"]}
+{"fn": "load_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find"]}
+{"fn": "load_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "load_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain"]}
+{"fn": "save_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find", {"a": 1}]}
+{"fn": "save_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain", {"a": 1}]}
+{"fn": "save_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find", {}]}
+{"fn": "get_cache_path", "args": [5]}
+{"fn": "load_cache", "args": [null]}
+{"fn": "save_cache", "args": [null, {}]}
+{"fn": "validate_public_https_url", "args": ["http://8.8.8.8/"]}
+{"fn": "validate_public_https_url", "args": ["https://"]}
+{"fn": "validate_public_https_url", "args": ["https:///path"]}
+{"fn": "validate_public_https_url", "args": ["https://user@8.8.8.8/"]}
+{"fn": "validate_public_https_url", "args": ["https://user:pass@8.8.8.8/"]}
+{"fn": "validate_public_https_url", "args": ["https://8.8.8.8@example.com/"]}
+{"fn": "validate_public_https_url", "args": ["https://8.8.8.8/"]}
+{"fn": "validate_public_https_url", "args": ["https://8.8.8.8:8443/x?q=1"]}
+{"fn": "validate_public_https_url", "args": ["https://8.8.8.8"]}
+{"fn": "validate_public_https_url", "args": ["HTTPS://8.8.8.8/"]}
+{"fn": "validate_public_https_url", "args": ["https://127.0.0.1/"]}
+{"fn": "validate_public_https_url", "args": ["https://localhost/"]}
+{"fn": "validate_public_https_url", "args": ["https://10.1.2.3/"]}
+{"fn": "validate_public_https_url", "args": ["https://172.16.0.1/"]}
+{"fn": "validate_public_https_url", "args": ["https://192.168.1.1/"]}
+{"fn": "validate_public_https_url", "args": ["https://0.0.0.0/"]}
+{"fn": "validate_public_https_url", "args": ["https://100.64.0.1/"]}
+{"fn": "validate_public_https_url", "args": ["https://198.18.0.1/"]}
+{"fn": "validate_public_https_url", "args": ["https://192.0.2.1/"]}
+{"fn": "validate_public_https_url", "args": ["https://224.0.0.1/"]}
+{"fn": "validate_public_https_url", "args": ["https://240.0.0.1/"]}
+{"fn": "validate_public_https_url", "args": ["https://[::1]/"]}
+{"fn": "validate_public_https_url", "args": ["https://[::]/"]}
+{"fn": "validate_public_https_url", "args": ["https://[::ffff:127.0.0.1]/"]}
+{"fn": "validate_public_https_url", "args": ["https://[::ffff:8.8.8.8]/"]}
+{"fn": "validate_public_https_url", "args": ["https://[fe80::1]/"]}
+{"fn": "validate_public_https_url", "args": ["https://[fc00::1]/"]}
+{"fn": "validate_public_https_url", "args": ["https://[2001:db8::1]/"]}
+{"fn": "validate_public_https_url", "args": ["https://[2001:4860:4860::8888]/"]}
+{"fn": "validate_public_https_url", "args": ["https://nonexistent.invalid/"]}
+{"fn": "validate_public_https_url", "args": ["https://8.8.8.8:99999/"]}
+{"fn": "validate_public_https_url", "args": ["https://8.8.8.8:abc/"]}
+{"fn": "validate_public_https_url", "args": ["https://[::1"]}
+{"fn": "validate_public_https_url", "args": ["https://exa mple.com/"]}
+{"fn": "validate_public_https_url", "args": [5]}
+{"fn": "validate_public_https_url", "args": [null]}
+{"fn": "extract_html_text_and_title", "args": ["<html><head><title> My  Page </title></head><body><h1>Hello</h1><p>World &amp; friends</p></body></html>"]}
+{"fn": "extract_html_text_and_title", "args": ["<title>A</title><title>B</title><p>x</p>"]}
+{"fn": "extract_html_text_and_title", "args": ["<script>alert('no')</script><style>.x{}</style><noscript>skip</noscript><p>keep<script>hidden</script>end</p>"]}
+{"fn": "extract_html_text_and_title", "args": ["<p>Hello <b>world</b></p>"]}
+{"fn": "extract_html_text_and_title", "args": ["<p>line1<br>line2</p>"]}
+{"fn": "extract_html_text_and_title", "args": ["<div>a<!-- comment -->b</div>"]}
+{"fn": "extract_html_text_and_title", "args": ["<p>&lt;tag&gt; &quot;q&quot; &#65; &#x42; &nbsp;end</p>"]}
+{"fn": "extract_html_text_and_title", "args": ["<html><head><title>T</title></head><body><p>caf\u00e9 \u2014 \u65e5\u672c</p></body></html>"]}
+{"fn": "extract_html_text_and_title", "args": [""]}
+{"fn": "extract_html_text_and_title", "args": ["plain text"]}
+{"fn": "extract_html_text_and_title", "args": ["<TITLE>Upper</TITLE><P>x</P>"]}
+{"fn": "extract_html_text_and_title", "args": ["<p>unclosed <b>bold"]}
+{"fn": "extract_html_text_and_title", "args": ["<title>  </title><p> </p>"]}
+{"fn": "extract_html_text_and_title", "args": ["<p>a<b>b</b>c</p>"]}
+{"fn": "extract_html_text_and_title", "args": ["<p>a < b > c</p>"]}
+{"fn": "extract_html_text_and_title", "args": ["<!DOCTYPE html><html><title>D</title><body>body</body></html>"]}
+{"fn": "extract_html_text_and_title", "args": ["<!-- only comment -->"]}
+{"fn": "extract_html_text_and_title", "args": ["<p>&amp;&lt;&gt;&#39;&#x27;&#x1F600;</p>"]}
+{"fn": "extract_html_text_and_title", "args": [5]}
+{"fn": "extract_html_text_and_title", "args": [null]}
+{"fn": "extract_pptx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/deck.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_pptx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/bad.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_pptx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/missing.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_pptx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/deck.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", true]}
+{"fn": "extract_pdf", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/sample.pdf", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_pdf", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/missing.pdf", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_pdf", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/sample.pdf", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", true]}
+{"fn": "extract_docx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/doc.docx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_docx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/bad.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_docx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/missing.docx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_xlsx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/sheet.xlsx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_xlsx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/missing.xlsx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_xlsx", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/sheet.xlsx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", false, 2]}
+{"fn": "extract_csv", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/data.csv", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_csv", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/missing.csv", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_csv", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/empty.csv", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_csv", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/data.csv", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", false, 2]}
+{"fn": "record_cache_entry", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md", "0000000000000000000000000000000000000000000000000000000000000000", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/raw/note.md"]}
+{"fn": "record_cache_entry", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md", "0000000000000000000000000000000000000000000000000000000000000000", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/raw/note.md", 3]}
+{"fn": "record_cache_entry", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md", "0000000000000000000000000000000000000000000000000000000000000000", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/raw/note.md"], "kwargs": {"asset_count": 2}}
+{"fn": "is_source_cached", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md", "0000000000000000000000000000000000000000000000000000000000000000", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/raw/note.md", true]}
+{"fn": "is_source_cached", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md", "0000000000000000000000000000000000000000000000000000000000000000", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/raw/note.md"]}
+{"fn": "is_source_cached", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md", "0000000000000000000000000000000000000000000000000000000000000000", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/raw/note.md", false]}
+{"fn": "scan_raw_directory", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "scan_raw_directory", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", true]}
+{"fn": "scan_raw_directory", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", true, 5]}
+{"fn": "scan_raw_directory", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain"]}
+{"fn": "rebuild_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "rebuild_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain"]}
+{"fn": "rebuild_cache", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-empty"]}
+{"fn": "extract_url", "args": ["http://8.8.8.8/", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_url", "args": ["https://127.0.0.1/", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_url", "args": ["https://nonexistent.invalid/", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "extract_url", "args": ["https://10.0.0.1/", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", true]}
+{"fn": "extract_url", "args": ["ftp://8.8.8.8/", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/nope.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["nope.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/raw/note.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["index.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["seed.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/bad.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/data.csv", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/deck.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/doc.docx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/empty.csv", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/plain.txt", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/sample.pdf", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/sheet.xlsx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/deck.pptx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", true]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/sheet.xlsx", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", false, 1]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/data.csv", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", false, 1]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic", true]}
+{"fn": "process_target", "args": ["raw", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-empty"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-empty/raw", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-empty"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find/plain", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain/blob.bin", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain"]}
+{"fn": "process_target", "args": ["http://8.8.8.8/", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-empty"]}
+{"fn": "process_target", "args": ["https://127.0.0.1/", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-empty"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/note.md"]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-basic/inbox/bad.pptx", null, false]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain/readme.md", null, false, 2]}
+{"fn": "process_target", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-plain/blob.bin", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/es-record-home/vault-find"]}
