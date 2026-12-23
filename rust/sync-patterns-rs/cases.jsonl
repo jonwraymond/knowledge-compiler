@@ -1,0 +1,206 @@
+{"fn": "get_plugin_data_dir", "args": [], "ok": {"$repr": "PosixPath"}}
+{"fn": "normalize_shadow_view", "args": ["hello world"], "ok": "hello world"}
+{"fn": "normalize_shadow_view", "args": ["a​b­c⁠d"], "ok": "abcd"}
+{"fn": "normalize_shadow_view", "args": ["<!-- hidden -->visible"], "ok": "visible"}
+{"fn": "normalize_shadow_view", "args": ["before <!--\nmulti\nline\n--> after"], "ok": "before  after"}
+{"fn": "normalize_shadow_view", "args": ["ＡＢＣ"], "ok": "ABC"}
+{"fn": "normalize_shadow_view", "args": ["zero﻿width"], "ok": "zerowidth"}
+{"fn": "normalize_shadow_view", "args": ["tag󠀁char"], "ok": "tagchar"}
+{"fn": "normalize_shadow_view", "args": ["plain͏text"], "ok": "plaintext"}
+{"fn": "normalize_shadow_view", "args": [""], "ok": ""}
+{"fn": "lookup_sha256_archetype", "args": ["AcmeCorp"], "ok": null}
+{"fn": "lookup_sha256_archetype", "args": ["AcmeCorp", {}], "ok": null}
+{"fn": "lookup_sha256_archetype", "args": ["AcmeCorp", {"exact:956cee442ff18d89f928d403": "Mapped Customer"}], "ok": "Mapped Customer"}
+{"fn": "lookup_sha256_archetype", "args": ["  Acme   Corp ", {"exact:a73cb4563ee2e72ce0ce805d": "Spaced"}], "ok": "Spaced"}
+{"fn": "lookup_sha256_archetype", "args": ["ACME", {"822b33ad87c148a0a20a5ba7": "Lower Acme"}], "ok": "Lower Acme"}
+{"fn": "lookup_sha256_archetype", "args": ["   "], "ok": null}
+{"fn": "lookup_sha256_archetype", "args": ["AB", {"exact:38164fbd17603d73f696b8b4": "Short"}], "ok": "Short"}
+{"fn": "lookup_sha256_archetype", "args": [5], "error": "AttributeError: 'int' object has no attribute 'strip'"}
+{"fn": "scan_sha256_entities_in_text", "args": ["AcmeCorp wins", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}], "ok": [{"$tuple": [0, 8, "AcmeCorp", "Mapped Customer"]}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["see Acme Corp today", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}], "ok": [{"$tuple": [4, 13, "Acme Corp", "Multi Word"]}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["AcmeCorp\nAcme Corp", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}], "ok": [{"$tuple": [0, 8, "AcmeCorp", "Mapped Customer"]}, {"$tuple": [9, 18, "Acme Corp", "Multi Word"]}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["Acme Corp", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}, 1], "ok": [{"$tuple": [0, 4, "Acme", "Short Acme"]}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["AcmeCorp", {}], "ok": []}
+{"fn": "scan_sha256_entities_in_text", "args": ["nothing here", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}], "ok": []}
+{"fn": "scan_sha256_entities_in_text", "args": ["Acme-Corp", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}], "ok": [{"$tuple": [0, 4, "Acme", "Short Acme"]}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["Acme Corpx", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}], "ok": [{"$tuple": [0, 4, "Acme", "Short Acme"]}]}
+{"fn": "load_custom_denylist", "args": [], "ok": {"Vandelay Industries": "Import/Export Enterprise", "Soylent Corp": "Enterprise Account", "42": "Enterprise Account"}}
+{"fn": "load_custom_denylist", "args": [""], "ok": {"Vandelay Industries": "Import/Export Enterprise", "Soylent Corp": "Enterprise Account", "42": "Enterprise Account"}}
+{"fn": "load_custom_denylist", "args": [{}], "ok": {"Vandelay Industries": "Import/Export Enterprise", "Soylent Corp": "Enterprise Account", "42": "Enterprise Account"}}
+{"fn": "load_custom_denylist", "args": ["/no/such/vault"], "error": "AttributeError: 'str' object has no attribute 'is_dir'"}
+{"fn": "load_custom_denylist", "args": [5], "error": "AttributeError: 'int' object has no attribute 'is_dir'"}
+{"fn": "find_vault_root", "args": ["/no/such/path"], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "find_vault_root", "args": [5], "error": "AttributeError: 'int' object has no attribute 'resolve'"}
+{"fn": "find_vault_root", "args": [[]], "ok": {"$repr": "PosixPath"}}
+{"fn": "build_entity_archetype_map", "args": [], "ok": {"$tuple": [{"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Global Retail & Supply Chain Enterprise", "Contoso": "Multinational Financial Services Institution", "Fabrikam": "Industrial Manufacturing Conglomerate"}, {"$set": ["AWS to GCP Migration TCO Extractor", "Accenture", "AlloyDB for PostgreSQL", "Andrej Karpathy", "Antigravity 2.0", "Cloud Run", "CodeMender", "Deloitte", "Discovery Engine", "GEMINI", "Gemini CLI Environment & Customizations", "Google Kubernetes Engine (GKE)", "Knowledge Compiler Plugin", "Knowledge Compiler", "LLM Wiki (Nashsu)", "LanceDB", "Mandiant", "Memex", "Migration Center Utils", "Model Armor & Semantic Governance", "Obsidian", "Onix", "Open Knowledge Format (OKF)", "Pythian", "React", "SADA", "Security Command Center", "Tauri", "WikiSkill", "Wiz", "index", "log", "purpose"]}]}}
+{"fn": "build_entity_archetype_map", "args": [""], "ok": {"$tuple": [{"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Global Retail & Supply Chain Enterprise", "Contoso": "Multinational Financial Services Institution", "Fabrikam": "Industrial Manufacturing Conglomerate"}, {"$set": ["AWS to GCP Migration TCO Extractor", "Accenture", "AlloyDB for PostgreSQL", "Andrej Karpathy", "Antigravity 2.0", "Cloud Run", "CodeMender", "Deloitte", "Discovery Engine", "GEMINI", "Gemini CLI Environment & Customizations", "Google Kubernetes Engine (GKE)", "Knowledge Compiler Plugin", "Knowledge Compiler", "LLM Wiki (Nashsu)", "LanceDB", "Mandiant", "Memex", "Migration Center Utils", "Model Armor & Semantic Governance", "Obsidian", "Onix", "Open Knowledge Format (OKF)", "Pythian", "React", "SADA", "Security Command Center", "Tauri", "WikiSkill", "Wiz", "index", "log", "purpose"]}]}}
+{"fn": "build_entity_archetype_map", "args": [{}], "ok": {"$tuple": [{"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Global Retail & Supply Chain Enterprise", "Contoso": "Multinational Financial Services Institution", "Fabrikam": "Industrial Manufacturing Conglomerate"}, {"$set": ["AWS to GCP Migration TCO Extractor", "Accenture", "AlloyDB for PostgreSQL", "Andrej Karpathy", "Antigravity 2.0", "Cloud Run", "CodeMender", "Deloitte", "Discovery Engine", "GEMINI", "Gemini CLI Environment & Customizations", "Google Kubernetes Engine (GKE)", "Knowledge Compiler Plugin", "Knowledge Compiler", "LLM Wiki (Nashsu)", "LanceDB", "Mandiant", "Memex", "Migration Center Utils", "Model Armor & Semantic Governance", "Obsidian", "Onix", "Open Knowledge Format (OKF)", "Pythian", "React", "SADA", "Security Command Center", "Tauri", "WikiSkill", "Wiz", "index", "log", "purpose"]}]}}
+{"fn": "build_entity_archetype_map", "args": [null, {"Foo": "Bar", "AcmeCorp": "Override"}], "ok": {"$tuple": [{"AcmeCorp": "Override", "Northwind": "Global Retail & Supply Chain Enterprise", "Contoso": "Multinational Financial Services Institution", "Fabrikam": "Industrial Manufacturing Conglomerate", "Foo": "Bar"}, {"$set": ["AWS to GCP Migration TCO Extractor", "Accenture", "AlloyDB for PostgreSQL", "Andrej Karpathy", "Antigravity 2.0", "Cloud Run", "CodeMender", "Deloitte", "Discovery Engine", "GEMINI", "Gemini CLI Environment & Customizations", "Google Kubernetes Engine (GKE)", "Knowledge Compiler Plugin", "Knowledge Compiler", "LLM Wiki (Nashsu)", "LanceDB", "Mandiant", "Memex", "Migration Center Utils", "Model Armor & Semantic Governance", "Obsidian", "Onix", "Open Knowledge Format (OKF)", "Pythian", "React", "SADA", "Security Command Center", "Tauri", "WikiSkill", "Wiz", "index", "log", "purpose"]}]}}
+{"fn": "build_entity_archetype_map", "args": ["/no/such/vault"], "error": "AttributeError: 'str' object has no attribute 'is_dir'"}
+{"fn": "build_entity_archetype_map", "args": [5], "error": "AttributeError: 'int' object has no attribute 'is_dir'"}
+{"fn": "discover_customer_entities", "args": ["/no/such/vault"], "error": "TypeError: unsupported operand type(s) for /: 'str' and 'str'"}
+{"fn": "discover_customer_entities", "args": [{}], "error": "TypeError: unsupported operand type(s) for /: 'dict' and 'str'"}
+{"fn": "discover_customer_entities", "args": [null], "error": "TypeError: unsupported operand type(s) for /: 'NoneType' and 'str'"}
+{"fn": "discover_customer_entities", "args": [5], "error": "TypeError: unsupported operand type(s) for /: 'int' and 'str'"}
+{"fn": "is_path_blocked", "args": ["raw/note.md"], "ok": {"$tuple": [true, "Path matched blocked pattern: /raw(/|$)"]}}
+{"fn": "is_path_blocked", "args": ["raw/assets/img.png"], "ok": {"$tuple": [true, "Path matched blocked pattern: /raw(/|$)"]}}
+{"fn": "is_path_blocked", "args": ["/wiki/entities/AcmeCorp.md"], "ok": {"$tuple": [true, "Path matched blocked pattern: /wiki/entities/.*"]}}
+{"fn": "is_path_blocked", "args": ["wiki/synthesis/weekly-resume-notes.md"], "ok": {"$tuple": [true, "Path matched blocked pattern: /wiki/synthesis/.*resume.*"]}}
+{"fn": "is_path_blocked", "args": ["wiki/synthesis/1-1-notes.md"], "ok": {"$tuple": [true, "Path matched blocked pattern: /wiki/synthesis/.*1-?1.*"]}}
+{"fn": "is_path_blocked", "args": ["wiki/synthesis/comp-plan.md"], "ok": {"$tuple": [true, "Path matched blocked pattern: /wiki/synthesis/.*comp.*"]}}
+{"fn": "is_path_blocked", "args": ["wiki/synthesis/performance.md"], "ok": {"$tuple": [true, "Path matched blocked pattern: /wiki/synthesis/.*perf.*"]}}
+{"fn": "is_path_blocked", "args": ["wiki/concepts/clean.md"], "ok": {"$tuple": [false, ""]}}
+{"fn": "is_path_blocked", "args": ["RAW/secret.md"], "ok": {"$tuple": [true, "Path matched blocked pattern: /raw(/|$)"]}}
+{"fn": "is_path_blocked", "args": ["wiki/rawish.md"], "ok": {"$tuple": [false, ""]}}
+{"fn": "is_path_blocked", "args": [""], "ok": {"$tuple": [false, ""]}}
+{"fn": "check_content_security", "args": ["nothing sensitive"], "ok": []}
+{"fn": "check_content_security", "args": ["performance rating is high"], "ok": ["Contains blocked sensitive keyword: 'performance rating' (pattern: \\bperformance rating\\b)"]}
+{"fn": "check_content_security", "args": ["This has a Base Salary and promo packet"], "ok": ["Contains blocked sensitive keyword: 'promo packet' (pattern: \\bpromo packet\\b)", "Contains blocked sensitive keyword: 'Base Salary' (pattern: \\bbase salary\\b)"]}
+{"fn": "check_content_security", "args": ["total  compensation details"], "ok": ["Contains blocked sensitive keyword: 'total  compensation' (pattern: \\b(?:total|base|executive|employee|annual|target)\\s+compensation\\b)"]}
+{"fn": "check_content_security", "args": ["Performance & Business Impact"], "ok": ["Contains blocked sensitive keyword: 'Performance & Business Impact' (pattern: \\bPerformance & Business Impact\\b)"]}
+{"fn": "check_content_security", "args": ["peer bonus and discretionary bonus"], "ok": ["Contains blocked sensitive keyword: 'peer bonus' (pattern: \\bpeer bonus\\b)", "Contains blocked sensitive keyword: 'discretionary bonus' (pattern: \\bdiscretionary bonus\\b)"]}
+{"fn": "check_content_security", "args": ["base salary ranges"], "ok": ["Contains blocked sensitive keyword: 'base salary' (pattern: \\bbase salary\\b)"]}
+{"fn": "is_private_frontmatter_item_block", "args": [["- raw/secret.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- wiki/entities/AcmeCorp.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- [[AcmeCorp]]"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- [[Cloud Run]]"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": false}
+{"fn": "is_private_frontmatter_item_block", "args": [["- wiki/sources/source.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- /home/alice/file.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- [x](wiki/sources/a.md)"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- '/wiki/entities/unknown.md'"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- keep this note"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": false}
+{"fn": "is_private_frontmatter_item_block", "args": [["- 100%20encoded"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": false}
+{"fn": "is_private_frontmatter_item_block", "args": [["- wiki/synthesis/comp.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- x"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": false}
+{"fn": "is_private_frontmatter_item_block", "args": [["- custom"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}, "ok": false}
+{"fn": "is_private_frontmatter_item_block", "args": [["- custom"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}, "vault_root": "/no/such/vault"}, "ok": false}
+{"fn": "is_private_frontmatter_item_block", "args": [["- custom"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}, "vault_root": ""}, "ok": false}
+{"fn": "is_private_frontmatter_item_block", "args": [["- raw/secret.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}, "vault_root": "/no/such/vault"}, "ok": true}
+{"fn": "is_private_frontmatter_item_block", "args": [["- custom"]], "kwargs": {"archetypes": {}, "lower_archetypes": {}, "vault_root": 5}, "ok": false}
+{"fn": "sanitize_markdown", "args": ["plain text"], "ok": {"$tuple": ["plain text\n", []]}}
+{"fn": "sanitize_markdown", "args": ["visible <!-- hidden --> text"], "ok": {"$tuple": ["visible  text\n", ["Stripped HTML comments"]]}}
+{"fn": "sanitize_markdown", "args": ["zero​width­text"], "ok": {"$tuple": ["zerowidthtext\n", ["Stripped invisible bidi/tag control characters"]]}}
+{"fn": "sanitize_markdown", "args": ["See [[AcmeCorp]] today"], "ok": {"$tuple": ["See Enterprise Commercial Account today\n", ["De-identified customer wikilink: [[AcmeCorp]] -> 'Enterprise Commercial Account'"]]}}
+{"fn": "sanitize_markdown", "args": ["See [[wiki/entities/AcmeCorp]] today"], "ok": {"$tuple": ["See Enterprise Commercial Account today\n", ["Converted private entity wikilink [[wiki/entities/AcmeCorp]] -> 'Enterprise Commercial Account'"]]}}
+{"fn": "sanitize_markdown", "args": ["See [[wiki/entities/Unknown Entity]] today"], "ok": {"$tuple": ["See Enterprise Commercial Account today\n", ["Converted unmapped private entity wikilink [[wiki/entities/Unknown Entity]] -> 'Enterprise Commercial Account'"]]}}
+{"fn": "sanitize_markdown", "args": ["See [[wiki/sources/Source One|my source]] today"], "ok": {"$tuple": ["See my source today\n", ["Unwrapped private vault wikilink [[wiki/sources/Source One]] -> 'my source'"]]}}
+{"fn": "sanitize_markdown", "args": ["See [[wiki/synthesis/plan]] now"], "ok": {"$tuple": ["See plan now\n", ["Unwrapped private vault wikilink [[wiki/synthesis/plan]] -> 'plan'"]]}}
+{"fn": "sanitize_markdown", "args": ["See [[raw/note]] now"], "ok": {"$tuple": ["See note now\n", ["Unwrapped private vault wikilink [[raw/note]] -> 'note'"]]}}
+{"fn": "sanitize_markdown", "args": ["See [[Cloud Run]] here"], "ok": {"$tuple": ["See [[Cloud Run]] here\n", []]}}
+{"fn": "sanitize_markdown", "args": ["See `[[AcmeCorp]]` in code"], "ok": {"$tuple": ["See `[[AcmeCorp]]` in code\n", []]}}
+{"fn": "sanitize_markdown", "args": ["```\n[[AcmeCorp]]\n```"], "ok": {"$tuple": ["```\n[[AcmeCorp]]\n```\n", []]}}
+{"fn": "sanitize_markdown", "args": ["path /home/alice/vault/note.md here"], "ok": {"$tuple": ["path /workspace/vault/note.md here\n", ["Sanitized local path: /home/alice/vault/note.md -> /workspace/vault/note.md"]]}}
+{"fn": "sanitize_markdown", "args": ["path /usr/local/google/home/bob/project/file.md here"], "ok": {"$tuple": ["path /workspace/project/file.md here\n", ["Sanitized workstation path: /usr/local/google/home/bob/project/file.md -> /workspace/project/file.md"]]}}
+{"fn": "sanitize_markdown", "args": ["path /Users/carol/proj/file.txt here"], "ok": {"$tuple": ["path /workspace/proj/file.txt here\n", ["Sanitized local path: /Users/carol/proj/file.txt -> /workspace/proj/file.txt"]]}}
+{"fn": "sanitize_markdown", "args": ["path /home/user here"], "ok": {"$tuple": ["path /workspace here\n", ["Sanitized local path: /home/user -> /workspace"]]}}
+{"fn": "sanitize_markdown", "args": ["escaped [[AcmeCorp\\|Alias]] link"], "ok": {"$tuple": ["escaped Enterprise Commercial Account link\n", ["De-identified customer wikilink: [[AcmeCorp|Alias]] -> 'Enterprise Commercial Account'"]]}}
+{"fn": "sanitize_markdown", "args": ["prefix [[Northwind|NW]] suffix"], "ok": {"$tuple": ["prefix Global Retail & Supply Chain Enterprise suffix\n", ["De-identified customer wikilink: [[Northwind|NW]] -> 'Global Retail & Supply Chain Enterprise'"]]}}
+{"fn": "sanitize_markdown", "args": ["---\ntitle: Demo\nsources:\n  - raw/note.md\n  - wiki/concepts/keep.md\nauthors:\n  - human:jdoe\n---\nBody"], "ok": {"$tuple": ["---\ntitle: Demo\nsources:\n  - wiki/concepts/keep.md\nauthors:\n  - human:cloud-ce\n---\nBody\n", ["Scrubbed private vault reference from frontmatter 'sources': - raw/note.md", "Sanitized identity in frontmatter list 'authors' to 'human:cloud-ce'"]]}}
+{"fn": "sanitize_markdown", "args": ["---\nauthors: [jdoe, Jane Doe]\n---\nBody"], "ok": {"$tuple": ["---\nauthors: [\"human:cloud-ce\", \"human:cloud-ce\"]\n---\nBody\n", ["Sanitized inline identity list in frontmatter to 'human:cloud-ce'"]]}}
+{"fn": "sanitize_markdown", "args": ["---\nauthors:\n  - jdoe\n  - name: Jane Doe\n---\nBody"], "ok": {"$tuple": ["---\nauthors:\n  - human:cloud-ce\n  - human:cloud-ce\n---\nBody\n", ["Sanitized identity in frontmatter list 'authors' to 'human:cloud-ce'", "Sanitized identity in frontmatter list 'authors' to 'human:cloud-ce'"]]}}
+{"fn": "sanitize_markdown", "args": ["---\nby: human:jdoe\n---\nBody"], "ok": {"$tuple": ["---\nby: human:cloud-ce\n---\nBody\n", ["Sanitized human identity in frontmatter to 'human:cloud-ce'"]]}}
+{"fn": "sanitize_markdown", "args": ["---\nauthor: John Smith\n---\nBody"], "ok": {"$tuple": ["---\nauthor: human:cloud-ce\n---\nBody\n", ["Sanitized identity in frontmatter to 'human:cloud-ce'"]]}}
+{"fn": "sanitize_markdown", "args": ["---\nby: agent:other-agent\n---\nBody"], "ok": {"$tuple": ["---\nby: agent:knowledge-compiler\n---\nBody\n", ["Sanitized agent identity in frontmatter to 'agent:knowledge-compiler'"]]}}
+{"fn": "sanitize_markdown", "args": ["---\nsources: [raw/a.md, wiki/concepts/b.md]\n---\nBody"], "ok": {"$tuple": ["---\nsources: [wiki/concepts/b.md]\n---\nBody\n", ["Scrubbed private vault reference from frontmatter 'sources': raw/a.md"]]}}
+{"fn": "sanitize_markdown", "args": ["---\nsources: [raw/a.md]\n---\nBody"], "ok": {"$tuple": ["---\nsources: []\n---\nBody\n", ["Scrubbed private vault reference from frontmatter 'sources': raw/a.md"]]}}
+{"fn": "sanitize_markdown", "args": ["---\nsources: []\n---\nBody"], "ok": {"$tuple": ["---\nsources: []\n---\nBody\n", []]}}
+{"fn": "sanitize_markdown", "args": ["---\naliases:\n  - AcmeCorp\n---\nBody"], "ok": {"$tuple": ["---\naliases:\n  - AcmeCorp\n---\nBody\n", []]}}
+{"fn": "sanitize_markdown", "args": ["---\nx-kc-extends:\n  - /home/alice/note.md\n  - wiki/patterns/ok.md\n---\nBody"], "ok": {"$tuple": ["---\nx-kc-extends:\n  - wiki/patterns/ok.md\n---\nBody\n", ["Scrubbed private vault reference from frontmatter 'x-kc-extends': - /home/alice/note.md"]]}}
+{"fn": "sanitize_markdown", "args": ["---\ntitle: x\n---"], "ok": {"$tuple": ["---\ntitle: x\n---\n", []]}}
+{"fn": "sanitize_markdown", "args": ["body", "x"], "error": "AttributeError: 'str' object has no attribute 'is_dir'"}
+{"fn": "sanitize_markdown", "args": ["[[AcmeCorp]]", null, {"Custom": "Custom Archetype"}], "ok": {"$tuple": ["Enterprise Commercial Account\n", ["De-identified customer wikilink: [[AcmeCorp]] -> 'Enterprise Commercial Account'"]]}}
+{"fn": "sanitize_markdown", "args": ["[[AcmeCorp]]", null, null, []], "ok": {"$tuple": ["Enterprise Commercial Account\n", ["De-identified customer wikilink: [[AcmeCorp]] -> 'Enterprise Commercial Account'"]]}}
+{"fn": "audit_vault", "args": ["/no/such/vault"], "error": "TypeError: unsupported operand type(s) for /: 'str' and 'str'"}
+{"fn": "audit_vault", "args": [{}], "error": "TypeError: unsupported operand type(s) for /: 'dict' and 'str'"}
+{"fn": "audit_vault", "args": [null], "error": "TypeError: unsupported operand type(s) for /: 'NoneType' and 'str'"}
+{"fn": "collect_egress_customer_names", "args": [], "ok": {"$set": ["AcmeCorp", "Contoso", "Fabrikam", "Northwind"]}}
+{"fn": "collect_egress_customer_names", "args": [""], "ok": {"$set": ["AcmeCorp", "Contoso", "Fabrikam", "Northwind"]}}
+{"fn": "collect_egress_customer_names", "args": [{}], "ok": {"$set": ["AcmeCorp", "Contoso", "Fabrikam", "Northwind"]}}
+{"fn": "collect_egress_customer_names", "args": ["/no/such/vault"], "error": "AttributeError: 'str' object has no attribute 'is_dir'"}
+{"fn": "collect_egress_customer_names", "args": [5], "error": "AttributeError: 'int' object has no attribute 'is_dir'"}
+{"fn": "verify_pattern_egress_security", "args": [""], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["nothing sensitive here"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["Contact alice@example.com for details"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["Contact bob@example.org and carol@sub.example.com"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["Contact alice@real.org now"], "ok": ["Forbidden email address detected [raw]: 'alice@real.org'"]}
+{"fn": "verify_pattern_egress_security", "args": ["AcmeCorp appears here"], "ok": ["Customer name detected [raw]: 'AcmeCorp'"]}
+{"fn": "verify_pattern_egress_security", "args": ["Northwind appears here"], "ok": ["Customer name detected [raw]: 'Northwind'"]}
+{"fn": "verify_pattern_egress_security", "args": ["token AIzaSyA1234567890abcdefghij"], "ok": ["Disallowed pattern detected [raw] (Google API Key)"]}
+{"fn": "verify_pattern_egress_security", "args": ["token ya29.abcdefg"], "ok": ["Disallowed pattern detected [raw] (Google OAuth Token)"]}
+{"fn": "verify_pattern_egress_security", "args": ["token ghp_abcdefghijklmnopqrstuvwxyz0123"], "ok": ["Disallowed pattern detected [raw] (GitHub Token)"]}
+{"fn": "verify_pattern_egress_security", "args": ["token github_pat_abcdefghijklmnopqrstuvwxyz"], "ok": ["Disallowed pattern detected [raw] (GitHub Token)"]}
+{"fn": "verify_pattern_egress_security", "args": ["AKIAABCDEFGHIJKLMNOP"], "ok": ["Disallowed pattern detected [raw] (AWS Access Key ID)"]}
+{"fn": "verify_pattern_egress_security", "args": ["-----BEGIN RSA PRIVATE KEY-----"], "ok": ["Disallowed pattern detected [raw] (Private Key Header)"]}
+{"fn": "verify_pattern_egress_security", "args": ["gs://my-bucket/path"], "ok": ["Internal reference detected [raw] (GCS Bucket URI): 'gs://my-bucket'"]}
+{"fn": "verify_pattern_egress_security", "args": ["bug b/1234567 filed"], "ok": ["Internal reference detected [raw] (Internal Bug Reference): 'b/1234567'"]}
+{"fn": "verify_pattern_egress_security", "args": ["cl/7654321 reviewed"], "ok": ["Internal reference detected [raw] (Internal Changelist Reference): 'cl/7654321'"]}
+{"fn": "verify_pattern_egress_security", "args": ["see go/my-link and go/no-go"], "ok": ["Internal reference detected [raw] (Internal Go Link): 'go/my-link'"]}
+{"fn": "verify_pattern_egress_security", "args": ["path /home/alice/project/file.txt here"], "ok": ["Unredacted workstation path detected [raw]: '/home/alice/project/file.txt'"]}
+{"fn": "verify_pattern_egress_security", "args": ["amount $1,234.56 billed"], "ok": ["Unbucketed exact decimal currency figure detected [raw]: '$1,234.56'"]}
+{"fn": "verify_pattern_egress_security", "args": ["amount $1234.56 billed"], "ok": ["Unbucketed exact decimal currency figure detected [raw]: '$1234.56'"]}
+{"fn": "verify_pattern_egress_security", "args": ["amount $12.50 not flagged"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["author human:jdoe"], "ok": ["Unscrubbed human author handle detected [raw]: 'human:jdoe'"]}
+{"fn": "verify_pattern_egress_security", "args": ["author human:cloud-ce ok"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["human:cloud-ce and human:ce-name"], "ok": ["Unscrubbed human author handle detected [raw]: 'human:ce-name'"]}
+{"fn": "verify_pattern_egress_security", "args": ["'''text'''"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["'''\" ; stripped"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["AcmeCorp", null, "wiki/entities/AcmeCorp.md"], "ok": ["Customer name detected in note path/stem: 'AcmeCorp'", "Customer name detected [raw]: 'AcmeCorp'"]}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "wiki/concepts/Clean.md"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "/home/alice/file.md"], "ok": ["Unredacted workstation path detected in note path/stem: '/home/alice/file.md'"]}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "wiki/entities/a b.md"], "ok": []}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "go/feature-blueprint"], "ok": ["Internal reference detected in note path/stem (Internal Go Link): 'go/feature-blueprint'"]}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "$9,999.00/report"], "ok": ["Unbucketed exact decimal currency figure detected in note path/stem: '$9,999.00'"]}
+{"fn": "verify_pattern_egress_security", "args": ["---\ntitle: AcmeCorp\ntags:\n  - AcmeCorp\n---\nbody"], "ok": ["Customer name detected in frontmatter 'title': 'AcmeCorp'", "Customer name detected in frontmatter list item: 'AcmeCorp'", "Customer name detected [raw]: 'AcmeCorp'"]}
+{"fn": "verify_pattern_egress_security", "args": ["---\naliases:\n  - AcmeCorp\n---\nbody"], "ok": ["Customer name detected in frontmatter list item: 'AcmeCorp'", "Customer name detected [raw]: 'AcmeCorp'"]}
+{"fn": "verify_pattern_egress_security", "args": ["body", "x"], "error": "AttributeError: 'str' object has no attribute 'is_dir'"}
+{"fn": "verify_pattern_egress_security", "args": ["body", "", ""], "ok": []}
+{"fn": "share_pattern", "args": ["wiki/concepts/x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target"], "error": "AttributeError: 'str' object has no attribute 'is_absolute'"}
+{"fn": "share_pattern", "args": ["wiki/concepts/x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null, true], "error": "AttributeError: 'str' object has no attribute 'is_absolute'"}
+{"fn": "share_pattern", "args": ["wiki/concepts/x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", "vault", true], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "share_pattern", "args": [5, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null, true], "error": "AttributeError: 'int' object has no attribute 'is_absolute'"}
+{"fn": "share_pattern", "args": ["wiki/concepts/x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null], "error": "AttributeError: 'str' object has no attribute 'is_absolute'"}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/vault"], "error": "ValueError: Target directory is not a Git repository: /home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/vault"}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/does-not-exist"], "error": "ValueError: Target repository directory not found: /home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/does-not-exist"}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/gitrepo", null, "-bad"], "error": "ValueError: Invalid Git branch name: '-bad'"}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/gitrepo", null, "bad name"], "error": "ValueError: Invalid Git branch name: 'bad name'"}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/gitrepo", null, "ok-branch", "-bad-base"], "error": "ValueError: Invalid base branch name: '-bad-base'"}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/gitrepo", null, "ok-branch", "main", null, true], "error": "AttributeError: 'str' object has no attribute 'is_absolute'"}
+{"fn": "open_pattern_pr", "args": ["x.md", 5], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "open_pattern_pr", "args": ["x.md"], "error": "TypeError: open_pattern_pr() missing 1 required positional argument: 'target_repo_path'"}
+{"fn": "resolve_patterns_repo_dir", "args": [], "ok": null}
+{"fn": "resolve_patterns_repo_dir", "args": [""], "ok": null}
+{"fn": "resolve_patterns_repo_dir", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/vault"], "ok": {"$repr": "PosixPath"}}
+{"fn": "resolve_patterns_repo_dir", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/does-not-exist"], "ok": null}
+{"fn": "resolve_patterns_repo_dir", "args": [null, "/no/such/vault"], "error": "AttributeError: 'str' object has no attribute 'parent'"}
+{"fn": "resolve_patterns_repo_dir", "args": [null, 5], "error": "AttributeError: 'int' object has no attribute 'parent'"}
+{"fn": "resolve_patterns_repo_dir", "args": [5], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "resolve_patterns_repo_dir", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/shared-repo"], "ok": {"$repr": "PosixPath"}}
+{"fn": "default_patterns_clone_target", "args": [], "ok": {"$repr": "PosixPath"}}
+{"fn": "default_patterns_clone_target", "args": [""], "ok": {"$repr": "PosixPath"}}
+{"fn": "default_patterns_clone_target", "args": ["/tmp/custom-patterns"], "ok": {"$repr": "PosixPath"}}
+{"fn": "default_patterns_clone_target", "args": [5], "error": "TypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'int'"}
+{"fn": "ensure_patterns_repo", "args": [], "ok": {"ok": false, "path": {"$repr": "PosixPath"}, "repo_url": "", "cloned": false, "error": "Shared patterns repository not found locally and no --repo-url was configured.", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "ensure_patterns_repo", "args": [null, null, null, false, false, true], "ok": {"ok": false, "dry_run_missing": true, "path": {"$repr": "PosixPath"}, "repo_url": "", "cloned": false, "error": "Shared patterns repository is not cloned at /home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/shared-okf-patterns yet.", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "ensure_patterns_repo", "args": [null, null, null, false, true, false], "ok": {"ok": false, "path": {"$repr": "PosixPath"}, "repo_url": "", "cloned": false, "error": "Shared patterns repository not found at /home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/shared-okf-patterns (auto-clone disabled).", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "ensure_patterns_repo", "args": [null, null, null, true, false, false], "ok": {"ok": false, "path": {"$repr": "PosixPath"}, "repo_url": "", "cloned": false, "error": "Shared patterns repository not found locally and no --repo-url was configured.", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "ensure_patterns_repo", "args": [null, "ftp://bad", null, true, false, false], "error": "ValueError: Unsupported shared patterns repository URL scheme: 'ftp://bad'. Use https://, ssh://, git@, file://, or an existing local git directory."}
+{"fn": "ensure_patterns_repo", "args": ["/no/such/repo", null, null, false, false, true], "ok": {"ok": false, "dry_run_missing": true, "path": {"$repr": "PosixPath"}, "repo_url": "", "cloned": false, "error": "Shared patterns repository is not cloned at /no/such/repo yet.", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "ensure_patterns_repo", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/shared-repo", null, null, false, false, true], "ok": {"ok": true, "path": {"$repr": "PosixPath"}, "cloned": false, "updated_remote": false, "warning": "", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "ensure_patterns_repo", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/shared-repo", null, null, false, true, true], "ok": {"ok": true, "path": {"$repr": "PosixPath"}, "cloned": false, "updated_remote": false, "warning": "", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "ensure_patterns_repo", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null, null, false, false, false], "ok": {"ok": true, "path": {"$repr": "PosixPath"}, "cloned": false, "updated_remote": false, "warning": "", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "ensure_patterns_repo", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null, "/no/such/vault", false, false, false], "ok": {"ok": true, "path": {"$repr": "PosixPath"}, "cloned": false, "updated_remote": false, "warning": "", "fallback_hint": "Pass --repo-dir <local-clone> or --repo-url <git-url> (or set OKF_PATTERNS_PATH / OKF_PATTERNS_REPO_URL)."}}
+{"fn": "pull_patterns", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-src", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-dest", true], "error": "AttributeError: 'str' object has no attribute 'exists'"}
+{"fn": "pull_patterns", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-src", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-dest", true, true], "error": "AttributeError: 'str' object has no attribute 'exists'"}
+{"fn": "pull_patterns", "args": ["/no/such/source"], "error": "AttributeError: 'str' object has no attribute 'exists'"}
+{"fn": "pull_patterns", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-src", 5, true], "error": "AttributeError: 'str' object has no attribute 'exists'"}
+{"fn": "pull_patterns", "args": [5], "error": "AttributeError: 'int' object has no attribute 'exists'"}
+{"fn": "update_target_index", "args": ["/no/such/target", "wiki/concepts/x.md", "X"], "error": "TypeError: unsupported operand type(s) for /: 'str' and 'str'"}
+{"fn": "update_target_index", "args": [{}, "wiki/concepts/x.md", "X"], "error": "TypeError: unsupported operand type(s) for /: 'dict' and 'str'"}
+{"fn": "update_target_index", "args": [null, "wiki/concepts/x.md", "X"], "error": "TypeError: unsupported operand type(s) for /: 'NoneType' and 'str'"}
+{"fn": "append_target_log", "args": ["/no/such/target", "X", "wiki/concepts/x.md"], "error": "TypeError: unsupported operand type(s) for /: 'str' and 'str'"}
+{"fn": "append_target_log", "args": [{}, "X", "wiki/concepts/x.md"], "error": "TypeError: unsupported operand type(s) for /: 'dict' and 'str'"}
+{"fn": "append_pull_log", "args": ["/no/such/target", ["wiki/concepts/x.md"]], "error": "TypeError: unsupported operand type(s) for /: 'str' and 'str'"}
+{"fn": "append_pull_log", "args": [{}, []], "error": "TypeError: unsupported operand type(s) for /: 'dict' and 'str'"}
+{"fn": "init_patterns_repo", "args": ["/no/such/new-repo-abs", false], "error": "AttributeError: 'str' object has no attribute 'resolve'"}
+{"fn": "init_patterns_repo", "args": [5], "error": "AttributeError: 'int' object has no attribute 'resolve'"}
+{"fn": "init_patterns_repo", "args": [{}], "error": "AttributeError: 'dict' object has no attribute 'resolve'"}

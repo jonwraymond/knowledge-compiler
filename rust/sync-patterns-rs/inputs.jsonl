@@ -1,0 +1,206 @@
+{"fn": "get_plugin_data_dir", "args": []}
+{"fn": "normalize_shadow_view", "args": ["hello world"]}
+{"fn": "normalize_shadow_view", "args": ["a\u200bb\u00adc\u2060d"]}
+{"fn": "normalize_shadow_view", "args": ["<!-- hidden -->visible"]}
+{"fn": "normalize_shadow_view", "args": ["before <!--\nmulti\nline\n--> after"]}
+{"fn": "normalize_shadow_view", "args": ["\uff21\uff22\uff23"]}
+{"fn": "normalize_shadow_view", "args": ["zero\ufeffwidth"]}
+{"fn": "normalize_shadow_view", "args": ["tag\udb40\udc01char"]}
+{"fn": "normalize_shadow_view", "args": ["plain\u034ftext"]}
+{"fn": "normalize_shadow_view", "args": [""]}
+{"fn": "lookup_sha256_archetype", "args": ["AcmeCorp"]}
+{"fn": "lookup_sha256_archetype", "args": ["AcmeCorp", {}]}
+{"fn": "lookup_sha256_archetype", "args": ["AcmeCorp", {"exact:956cee442ff18d89f928d403": "Mapped Customer"}]}
+{"fn": "lookup_sha256_archetype", "args": ["  Acme   Corp ", {"exact:a73cb4563ee2e72ce0ce805d": "Spaced"}]}
+{"fn": "lookup_sha256_archetype", "args": ["ACME", {"822b33ad87c148a0a20a5ba7": "Lower Acme"}]}
+{"fn": "lookup_sha256_archetype", "args": ["   "]}
+{"fn": "lookup_sha256_archetype", "args": ["AB", {"exact:38164fbd17603d73f696b8b4": "Short"}]}
+{"fn": "lookup_sha256_archetype", "args": [5]}
+{"fn": "scan_sha256_entities_in_text", "args": ["AcmeCorp wins", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["see Acme Corp today", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["AcmeCorp\nAcme Corp", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["Acme Corp", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}, 1]}
+{"fn": "scan_sha256_entities_in_text", "args": ["AcmeCorp", {}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["nothing here", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["Acme-Corp", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}]}
+{"fn": "scan_sha256_entities_in_text", "args": ["Acme Corpx", {"exact:956cee442ff18d89f928d403": "Mapped Customer", "exact:a73cb4563ee2e72ce0ce805d": "Multi Word", "exact:37036cd8f9746d335038eca9": "Short Acme"}]}
+{"fn": "load_custom_denylist", "args": []}
+{"fn": "load_custom_denylist", "args": [""]}
+{"fn": "load_custom_denylist", "args": [{}]}
+{"fn": "load_custom_denylist", "args": ["/no/such/vault"]}
+{"fn": "load_custom_denylist", "args": [5]}
+{"fn": "find_vault_root", "args": ["/no/such/path"]}
+{"fn": "find_vault_root", "args": [5]}
+{"fn": "find_vault_root", "args": [[]]}
+{"fn": "build_entity_archetype_map", "args": []}
+{"fn": "build_entity_archetype_map", "args": [""]}
+{"fn": "build_entity_archetype_map", "args": [{}]}
+{"fn": "build_entity_archetype_map", "args": [null, {"Foo": "Bar", "AcmeCorp": "Override"}]}
+{"fn": "build_entity_archetype_map", "args": ["/no/such/vault"]}
+{"fn": "build_entity_archetype_map", "args": [5]}
+{"fn": "discover_customer_entities", "args": ["/no/such/vault"]}
+{"fn": "discover_customer_entities", "args": [{}]}
+{"fn": "discover_customer_entities", "args": [null]}
+{"fn": "discover_customer_entities", "args": [5]}
+{"fn": "is_path_blocked", "args": ["raw/note.md"]}
+{"fn": "is_path_blocked", "args": ["raw/assets/img.png"]}
+{"fn": "is_path_blocked", "args": ["/wiki/entities/AcmeCorp.md"]}
+{"fn": "is_path_blocked", "args": ["wiki/synthesis/weekly-resume-notes.md"]}
+{"fn": "is_path_blocked", "args": ["wiki/synthesis/1-1-notes.md"]}
+{"fn": "is_path_blocked", "args": ["wiki/synthesis/comp-plan.md"]}
+{"fn": "is_path_blocked", "args": ["wiki/synthesis/performance.md"]}
+{"fn": "is_path_blocked", "args": ["wiki/concepts/clean.md"]}
+{"fn": "is_path_blocked", "args": ["RAW/secret.md"]}
+{"fn": "is_path_blocked", "args": ["wiki/rawish.md"]}
+{"fn": "is_path_blocked", "args": [""]}
+{"fn": "check_content_security", "args": ["nothing sensitive"]}
+{"fn": "check_content_security", "args": ["performance rating is high"]}
+{"fn": "check_content_security", "args": ["This has a Base Salary and promo packet"]}
+{"fn": "check_content_security", "args": ["total  compensation details"]}
+{"fn": "check_content_security", "args": ["Performance & Business Impact"]}
+{"fn": "check_content_security", "args": ["peer bonus and discretionary bonus"]}
+{"fn": "check_content_security", "args": ["base salary ranges"]}
+{"fn": "is_private_frontmatter_item_block", "args": [["- raw/secret.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- wiki/entities/AcmeCorp.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- [[AcmeCorp]]"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- [[Cloud Run]]"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- wiki/sources/source.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- /home/alice/file.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- [x](wiki/sources/a.md)"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- '/wiki/entities/unknown.md'"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- keep this note"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- 100%20encoded"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- wiki/synthesis/comp.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- x"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- custom"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- custom"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}, "vault_root": "/no/such/vault"}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- custom"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}, "vault_root": ""}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- raw/secret.md"]], "kwargs": {"archetypes": {"AcmeCorp": "Enterprise Commercial Account", "Northwind": "Retail Enterprise"}, "lower_archetypes": {"acmecorp": "Enterprise Commercial Account", "northwind": "Retail Enterprise"}, "vault_root": "/no/such/vault"}}
+{"fn": "is_private_frontmatter_item_block", "args": [["- custom"]], "kwargs": {"archetypes": {}, "lower_archetypes": {}, "vault_root": 5}}
+{"fn": "sanitize_markdown", "args": ["plain text"]}
+{"fn": "sanitize_markdown", "args": ["visible <!-- hidden --> text"]}
+{"fn": "sanitize_markdown", "args": ["zero\u200bwidth\u00adtext"]}
+{"fn": "sanitize_markdown", "args": ["See [[AcmeCorp]] today"]}
+{"fn": "sanitize_markdown", "args": ["See [[wiki/entities/AcmeCorp]] today"]}
+{"fn": "sanitize_markdown", "args": ["See [[wiki/entities/Unknown Entity]] today"]}
+{"fn": "sanitize_markdown", "args": ["See [[wiki/sources/Source One|my source]] today"]}
+{"fn": "sanitize_markdown", "args": ["See [[wiki/synthesis/plan]] now"]}
+{"fn": "sanitize_markdown", "args": ["See [[raw/note]] now"]}
+{"fn": "sanitize_markdown", "args": ["See [[Cloud Run]] here"]}
+{"fn": "sanitize_markdown", "args": ["See `[[AcmeCorp]]` in code"]}
+{"fn": "sanitize_markdown", "args": ["```\n[[AcmeCorp]]\n```"]}
+{"fn": "sanitize_markdown", "args": ["path /home/alice/vault/note.md here"]}
+{"fn": "sanitize_markdown", "args": ["path /usr/local/google/home/bob/project/file.md here"]}
+{"fn": "sanitize_markdown", "args": ["path /Users/carol/proj/file.txt here"]}
+{"fn": "sanitize_markdown", "args": ["path /home/user here"]}
+{"fn": "sanitize_markdown", "args": ["escaped [[AcmeCorp\\|Alias]] link"]}
+{"fn": "sanitize_markdown", "args": ["prefix [[Northwind|NW]] suffix"]}
+{"fn": "sanitize_markdown", "args": ["---\ntitle: Demo\nsources:\n  - raw/note.md\n  - wiki/concepts/keep.md\nauthors:\n  - human:jdoe\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nauthors: [jdoe, Jane Doe]\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nauthors:\n  - jdoe\n  - name: Jane Doe\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nby: human:jdoe\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nauthor: John Smith\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nby: agent:other-agent\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nsources: [raw/a.md, wiki/concepts/b.md]\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nsources: [raw/a.md]\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nsources: []\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\naliases:\n  - AcmeCorp\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\nx-kc-extends:\n  - /home/alice/note.md\n  - wiki/patterns/ok.md\n---\nBody"]}
+{"fn": "sanitize_markdown", "args": ["---\ntitle: x\n---"]}
+{"fn": "sanitize_markdown", "args": ["body", "x"]}
+{"fn": "sanitize_markdown", "args": ["[[AcmeCorp]]", null, {"Custom": "Custom Archetype"}]}
+{"fn": "sanitize_markdown", "args": ["[[AcmeCorp]]", null, null, []]}
+{"fn": "audit_vault", "args": ["/no/such/vault"]}
+{"fn": "audit_vault", "args": [{}]}
+{"fn": "audit_vault", "args": [null]}
+{"fn": "collect_egress_customer_names", "args": []}
+{"fn": "collect_egress_customer_names", "args": [""]}
+{"fn": "collect_egress_customer_names", "args": [{}]}
+{"fn": "collect_egress_customer_names", "args": ["/no/such/vault"]}
+{"fn": "collect_egress_customer_names", "args": [5]}
+{"fn": "verify_pattern_egress_security", "args": [""]}
+{"fn": "verify_pattern_egress_security", "args": ["nothing sensitive here"]}
+{"fn": "verify_pattern_egress_security", "args": ["Contact alice@example.com for details"]}
+{"fn": "verify_pattern_egress_security", "args": ["Contact bob@example.org and carol@sub.example.com"]}
+{"fn": "verify_pattern_egress_security", "args": ["Contact alice@real.org now"]}
+{"fn": "verify_pattern_egress_security", "args": ["AcmeCorp appears here"]}
+{"fn": "verify_pattern_egress_security", "args": ["Northwind appears here"]}
+{"fn": "verify_pattern_egress_security", "args": ["token AIzaSyA1234567890abcdefghij"]}
+{"fn": "verify_pattern_egress_security", "args": ["token ya29.abcdefg"]}
+{"fn": "verify_pattern_egress_security", "args": ["token ghp_abcdefghijklmnopqrstuvwxyz0123"]}
+{"fn": "verify_pattern_egress_security", "args": ["token github_pat_abcdefghijklmnopqrstuvwxyz"]}
+{"fn": "verify_pattern_egress_security", "args": ["AKIAABCDEFGHIJKLMNOP"]}
+{"fn": "verify_pattern_egress_security", "args": ["-----BEGIN RSA PRIVATE KEY-----"]}
+{"fn": "verify_pattern_egress_security", "args": ["gs://my-bucket/path"]}
+{"fn": "verify_pattern_egress_security", "args": ["bug b/1234567 filed"]}
+{"fn": "verify_pattern_egress_security", "args": ["cl/7654321 reviewed"]}
+{"fn": "verify_pattern_egress_security", "args": ["see go/my-link and go/no-go"]}
+{"fn": "verify_pattern_egress_security", "args": ["path /home/alice/project/file.txt here"]}
+{"fn": "verify_pattern_egress_security", "args": ["amount $1,234.56 billed"]}
+{"fn": "verify_pattern_egress_security", "args": ["amount $1234.56 billed"]}
+{"fn": "verify_pattern_egress_security", "args": ["amount $12.50 not flagged"]}
+{"fn": "verify_pattern_egress_security", "args": ["author human:jdoe"]}
+{"fn": "verify_pattern_egress_security", "args": ["author human:cloud-ce ok"]}
+{"fn": "verify_pattern_egress_security", "args": ["human:cloud-ce and human:ce-name"]}
+{"fn": "verify_pattern_egress_security", "args": ["'''text'''"]}
+{"fn": "verify_pattern_egress_security", "args": ["'''\" ; stripped"]}
+{"fn": "verify_pattern_egress_security", "args": ["AcmeCorp", null, "wiki/entities/AcmeCorp.md"]}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "wiki/concepts/Clean.md"]}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "/home/alice/file.md"]}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "wiki/entities/a b.md"]}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "go/feature-blueprint"]}
+{"fn": "verify_pattern_egress_security", "args": ["plain", null, "$9,999.00/report"]}
+{"fn": "verify_pattern_egress_security", "args": ["---\ntitle: AcmeCorp\ntags:\n  - AcmeCorp\n---\nbody"]}
+{"fn": "verify_pattern_egress_security", "args": ["---\naliases:\n  - AcmeCorp\n---\nbody"]}
+{"fn": "verify_pattern_egress_security", "args": ["body", "x"]}
+{"fn": "verify_pattern_egress_security", "args": ["body", "", ""]}
+{"fn": "share_pattern", "args": ["wiki/concepts/x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target"]}
+{"fn": "share_pattern", "args": ["wiki/concepts/x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null, true]}
+{"fn": "share_pattern", "args": ["wiki/concepts/x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", "vault", true]}
+{"fn": "share_pattern", "args": [5, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null, true]}
+{"fn": "share_pattern", "args": ["wiki/concepts/x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null]}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/vault"]}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/does-not-exist"]}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/gitrepo", null, "-bad"]}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/gitrepo", null, "bad name"]}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/gitrepo", null, "ok-branch", "-bad-base"]}
+{"fn": "open_pattern_pr", "args": ["x.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/gitrepo", null, "ok-branch", "main", null, true]}
+{"fn": "open_pattern_pr", "args": ["x.md", 5]}
+{"fn": "open_pattern_pr", "args": ["x.md"]}
+{"fn": "resolve_patterns_repo_dir", "args": []}
+{"fn": "resolve_patterns_repo_dir", "args": [""]}
+{"fn": "resolve_patterns_repo_dir", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/vault"]}
+{"fn": "resolve_patterns_repo_dir", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/does-not-exist"]}
+{"fn": "resolve_patterns_repo_dir", "args": [null, "/no/such/vault"]}
+{"fn": "resolve_patterns_repo_dir", "args": [null, 5]}
+{"fn": "resolve_patterns_repo_dir", "args": [5]}
+{"fn": "resolve_patterns_repo_dir", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/shared-repo"]}
+{"fn": "default_patterns_clone_target", "args": []}
+{"fn": "default_patterns_clone_target", "args": [""]}
+{"fn": "default_patterns_clone_target", "args": ["/tmp/custom-patterns"]}
+{"fn": "default_patterns_clone_target", "args": [5]}
+{"fn": "ensure_patterns_repo", "args": []}
+{"fn": "ensure_patterns_repo", "args": [null, null, null, false, false, true]}
+{"fn": "ensure_patterns_repo", "args": [null, null, null, false, true, false]}
+{"fn": "ensure_patterns_repo", "args": [null, null, null, true, false, false]}
+{"fn": "ensure_patterns_repo", "args": [null, "ftp://bad", null, true, false, false]}
+{"fn": "ensure_patterns_repo", "args": ["/no/such/repo", null, null, false, false, true]}
+{"fn": "ensure_patterns_repo", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/shared-repo", null, null, false, false, true]}
+{"fn": "ensure_patterns_repo", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/shared-repo", null, null, false, true, true]}
+{"fn": "ensure_patterns_repo", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null, null, false, false, false]}
+{"fn": "ensure_patterns_repo", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/share-target", null, "/no/such/vault", false, false, false]}
+{"fn": "pull_patterns", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-src", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-dest", true]}
+{"fn": "pull_patterns", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-src", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-dest", true, true]}
+{"fn": "pull_patterns", "args": ["/no/such/source"]}
+{"fn": "pull_patterns", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/ss-record-home/pull-src", 5, true]}
+{"fn": "pull_patterns", "args": [5]}
+{"fn": "update_target_index", "args": ["/no/such/target", "wiki/concepts/x.md", "X"]}
+{"fn": "update_target_index", "args": [{}, "wiki/concepts/x.md", "X"]}
+{"fn": "update_target_index", "args": [null, "wiki/concepts/x.md", "X"]}
+{"fn": "append_target_log", "args": ["/no/such/target", "X", "wiki/concepts/x.md"]}
+{"fn": "append_target_log", "args": [{}, "X", "wiki/concepts/x.md"]}
+{"fn": "append_pull_log", "args": ["/no/such/target", ["wiki/concepts/x.md"]]}
+{"fn": "append_pull_log", "args": [{}, []]}
+{"fn": "init_patterns_repo", "args": ["/no/such/new-repo-abs", false]}
+{"fn": "init_patterns_repo", "args": [5]}
+{"fn": "init_patterns_repo", "args": [{}]}
