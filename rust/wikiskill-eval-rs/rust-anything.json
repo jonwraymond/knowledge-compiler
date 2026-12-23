@@ -1,0 +1,91 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/wikiskill_eval.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "wikiskill-eval-rs",
+  "exports": [
+    {
+      "name": "detect_isolation_violations",
+      "file": "scripts/wikiskill_eval.py",
+      "line": 100,
+      "params": [
+        {
+          "name": "skill_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "evaluate_skill_update",
+      "file": "scripts/wikiskill_eval.py",
+      "line": 243,
+      "params": [
+        {
+          "name": "baseline_skill",
+          "ts_type": "string | Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "candidate_skill",
+          "ts_type": "string | Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "eval_suite_path",
+          "ts_type": "string | Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "max_bytes",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "32768",
+          "keyword_only": true
+        },
+        {
+          "name": "vault_path",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None",
+          "keyword_only": true
+        },
+        {
+          "name": "apply_impact",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False",
+          "keyword_only": true
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "scripts/wikiskill_eval.py",
+      "line": 345,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}
