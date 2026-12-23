@@ -1,0 +1,60 @@
+{"fn": "check_upstream_okf_version", "args": [0.0]}
+{"fn": "check_upstream_okf_version", "args": [1e-06]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-base"]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/missing-vault"]}
+{"fn": "find_vault_root", "args": [null]}
+{"fn": "find_vault_root", "args": [5]}
+{"fn": "parse_simple_yaml", "args": [""]}
+{"fn": "parse_simple_yaml", "args": ["no frontmatter"]}
+{"fn": "parse_simple_yaml", "args": ["---\n---\nbody"]}
+{"fn": "parse_simple_yaml", "args": ["---\ntitle: X\n---\nbody"]}
+{"fn": "parse_simple_yaml", "args": ["---\ntitle: X\ntype: concept\ntags:\n  - a\n  - b\n---\n# X\n"]}
+{"fn": "parse_simple_yaml", "args": ["---\r\ntitle: CRLF\r\nstatus: stable\r\n---\r\nbody\r\n"]}
+{"fn": "parse_simple_yaml", "args": ["﻿---\ntitle: BOM\n---\nbody"]}
+{"fn": "parse_simple_yaml", "args": ["---\nbroken: [unclosed\n---\nbody"]}
+{"fn": "parse_simple_yaml", "args": ["---\ntitle: 0.3\naliases: [A, B]\n---\n"]}
+{"fn": "parse_simple_yaml", "args": ["---\n---"]}
+{"fn": "parse_simple_yaml", "args": ["---\n"]}
+{"fn": "parse_simple_yaml", "args": ["---\n- a\n- b\n"]}
+{"fn": "parse_simple_yaml", "args": ["---\ntitle: Null\nempty:\n---\n"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "wiki/concepts/Clean Note.md", "human:reviewer", "2026-01-02T03:04:05Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "wiki/concepts/Clean Note.md", "alice", "2026-01-03T03:04:05Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "wiki/patterns/Release Pattern.md", "", "2026-01-04T00:00:00Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "wiki/patterns/Release Pattern.md", "bot:alice", "2026-01-04T00:00:00Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "wiki/patterns/Release Pattern.md", "human:bad id!", "2026-01-04T00:00:00Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/missing-vault", "wiki/a.md", "human:alice", "2026-01-04T00:00:00Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "raw/note.md", "human:alice", "2026-01-04T00:00:00Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "wiki/missing.md", "human:alice", "2026-01-04T00:00:00Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "wiki/index.md", "human:alice", "2026-01-04T00:00:00Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "index.md", "human:alice", "2026-01-04T00:00:00Z"]}
+{"fn": "approve_human_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-approve", "../outside.md", "human:alice", "2026-01-04T00:00:00Z"]}
+{"fn": "generate_dedup_manifest", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-base", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/out-dedup.json"]}
+{"fn": "generate_dedup_manifest", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/empty-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/out-empty.json"]}
+{"fn": "generate_dedup_manifest", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/missing-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/out-missing.json"]}
+{"fn": "apply_dedup_manifest", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-apply", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/manifest-not-approved.json"]}
+{"fn": "apply_dedup_manifest", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-apply", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/manifest-bad-sha.json"]}
+{"fn": "apply_dedup_manifest", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-apply", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/manifest-missing.json"]}
+{"fn": "apply_dedup_manifest", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-apply", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/manifest-approved.json"]}
+{"fn": "apply_dedup_manifest", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/missing-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/manifest-approved.json"]}
+{"fn": "convert_wikilinks_to_markdown_links", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-convert"]}
+{"fn": "convert_wikilinks_to_markdown_links", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/empty-vault"]}
+{"fn": "convert_wikilinks_to_markdown_links", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/missing-vault"]}
+{"fn": "migrate_vault_to_v03", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-migrate"]}
+{"fn": "migrate_vault_to_v03", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-convert"]}
+{"fn": "migrate_vault_to_v03", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/empty-vault"]}
+{"fn": "migrate_vault_to_v03", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/missing-vault"]}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-base"]}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-base"], "kwargs": {"strict": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-base"], "kwargs": {"strict_drift": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-base"], "kwargs": {"include_mentions": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-base"], "kwargs": {"as_json": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-base"], "kwargs": {"check_okf_upstream": false}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/empty-vault"]}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/missing-vault"]}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/no-wiki"]}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/no-wiki"], "kwargs": {"as_json": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-fix-sources"], "kwargs": {"auto_fix": true, "migrate_sources": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-fix-v03"], "kwargs": {"auto_fix": true, "migrate_v03": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-fix-portable"], "kwargs": {"auto_fix": true, "portable_links": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-fix-v03"], "kwargs": {"auto_fix": true, "migrate_v03": true, "portable_links": true}}
+{"fn": "run_vault_lint", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vl-record-home/vault-apply"], "kwargs": {"include_mentions": true, "strict": false}}
