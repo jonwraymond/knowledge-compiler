@@ -17,6 +17,7 @@ serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "
 # plus fancy-regex for the Python patterns with lookbehind and backreferences.
 kc-vault-shared = { path = "../kc-vault-shared" }
 fancy-regex = "0.19"
+log-tool-failure-rs = { path = "../log-tool-failure-rs", default-features = false }
 
 [profile.release]
 lto = true

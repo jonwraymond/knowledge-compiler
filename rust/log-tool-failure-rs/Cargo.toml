@@ -9,6 +9,13 @@ description = "Rust port of `scripts/hooks/log_tool_failure.py`"
 [lib]
 crate-type = ["cdylib", "rlib"]
 
+[features]
+# The `#[pymodule]` entry point. A crate that links this one as a plain rlib
+# turns it off with `default-features = false`, so both cdylibs do not export
+# `PyInit__native`.
+default = ["extension"]
+extension = []
+
 [dependencies]
 pyo3 = { version = "0.30", features = ["extension-module", "abi3-py39"] }
 fancy-regex = "0.19"

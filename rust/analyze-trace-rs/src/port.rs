@@ -20,6 +20,7 @@ use std::io::Write;
 use std::os::unix::fs::{OpenOptionsExt, PermissionsExt};
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
+use std::sync::atomic::{AtomicBool, Ordering};
 
 use fancy_regex::Regex;
 use kc_vault_shared::pypath::{
@@ -28,7 +29,6 @@ use kc_vault_shared::pypath::{
 };
 use kc_vault_shared::pystr::{py_float_repr, py_json_ascii_string, py_str, py_truthy};
 use kc_vault_shared::pytext::{py_rstrip, py_strip};
-use pyo3::prelude::*;
 use serde_json::{Value, json};
 
 const PROTECTED_FILENAMES: [&str; 4] = ["skill.md", "agents.md", "gemini.md", "claude.md"];
@@ -173,22 +173,23 @@ static ARG_RE: LazyLock<Regex> =
 static SPACES_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").expect("regex"));
 static SLUG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[^a-z0-9]+").expect("regex"));
 
-/// The hook redactor, when `hooks.log_tool_failure` is importable from the
-/// caller's `sys.path` (the source tries that import, then `scripts.hooks...`).
+static HOOK_REDACTOR: AtomicBool = AtomicBool::new(false);
+
+/// The front door runs where `hooks.log_tool_failure` is importable from the
+/// repository root, so the source takes the hook redactor branch there.
+pub fn enable_hook_redaction() {
+    HOOK_REDACTOR.store(true, Ordering::Relaxed);
+}
+
+/// The hook redactor, when `hooks.log_tool_failure` is on `sys.path`.
 fn hook_redact_secrets(text: &str) -> Option<String> {
-    Python::attach(|py| {
-        for name in ["hooks.log_tool_failure", "scripts.hooks.log_tool_failure"] {
-            if let Ok(module) = py.import(name)
-                && let Ok(func) = module.getattr("redact_secrets")
-            {
-                return match func.call1((text,)) {
-                    Ok(out) => out.extract::<String>().ok(),
-                    Err(_) => Some(text.to_string()),
-                };
-            }
-        }
-        None
-    })
+    if !HOOK_REDACTOR.load(Ordering::Relaxed) {
+        return None;
+    }
+    Some(
+        log_tool_failure_rs::port::redact_secrets(text.to_string())
+            .unwrap_or_else(|_| text.to_string()),
+    )
 }
 
 /// `_redact_proposal_text(text)`.

@@ -157,7 +157,7 @@ pub fn generate_dedup_manifest(vault_root: Value, out_path: Value) -> Value {
                     }
                 }
                 let (masked_body, _masker, _unclosed) = mask_markdown_code(&body);
-                let heading_re = rx("^[ \\t]{0,3}#{1,2}[ \\t]+(.+)$").ok();
+                let heading_re = rx("(?m)^[ \\t]{0,3}#{1,2}[ \\t]+(.+)$").ok();
                 let mut headings: Vec<String> = Vec::new();
                 if let Some(re) = &heading_re {
                     for caps in re.captures_iter(&masked_body).flatten() {
@@ -318,8 +318,8 @@ pub fn generate_dedup_manifest(vault_root: Value, out_path: Value) -> Value {
         let kb = b.get("keep_target").and_then(Value::as_str).unwrap_or("");
         let ma = a.get("merge_source").and_then(Value::as_str).unwrap_or("");
         let mb = b.get("merge_source").and_then(Value::as_str).unwrap_or("");
-        (-sb, kb, mb)
-            .partial_cmp(&(-sa, ka, ma))
+        (-sa, ka, ma)
+            .partial_cmp(&(-sb, kb, mb))
             .unwrap_or(std::cmp::Ordering::Equal)
     });
     let mut proposals: Vec<Value> = Vec::new();

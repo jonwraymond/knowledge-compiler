@@ -928,9 +928,9 @@ fn classify_notes_inner(
                 is_auth = true;
             }
         } else if (rel.starts_with("wiki/entities/") || rel.starts_with("wiki/concepts/"))
-            && path_stem(&f_path)
+            && fact
                 .to_lowercase()
-                .contains(&fact.to_lowercase())
+                .contains(&path_stem(&f_path).to_lowercase())
         {
             is_auth = true;
         }

@@ -56,6 +56,33 @@ fn value_type_name(value: &Value) -> String {
     util::py_type_name(value)
 }
 
+fn exc_display(text: &str) -> String {
+    if let Some((kind, rest)) = text.split_once(": ")
+        && (kind.ends_with("Error") || kind == "JSONDecodeError")
+        && kind.chars().all(|c| c.is_ascii_alphanumeric())
+    {
+        return rest.to_string();
+    }
+    text.to_string()
+}
+
+fn fmt_commas(value: i64) -> String {
+    let digits = value.to_string();
+    let (sign, body) = if let Some(rest) = digits.strip_prefix('-') {
+        ("-", rest)
+    } else {
+        ("", digits.as_str())
+    };
+    let mut out = String::new();
+    for (i, ch) in body.chars().enumerate() {
+        if i > 0 && (body.len() - i) % 3 == 0 {
+            out.push(',');
+        }
+        out.push(ch);
+    }
+    format!("{sign}{out}")
+}
+
 fn require_marker(value: &Value, method: &str) -> Result<PathBuf, String> {
     path_method(value, method)
 }
@@ -1047,7 +1074,10 @@ fn extract_csv_inner(
     let text = match util::read_text_ignore(&file_path_obj) {
         Ok(text) => text,
         Err(error) => {
-            eprintln!("[!] Error extracting CSV {file_name}: {error}");
+            eprintln!(
+                "[!] Error extracting CSV {file_name}: {}",
+                exc_display(&error)
+            );
             return Ok(false);
         }
     };
@@ -1102,7 +1132,10 @@ fn extract_csv_inner(
         ));
     }
     if let Err(error) = util::write_text(&out_md, &lines.join("\n")) {
-        eprintln!("[!] Error extracting CSV {file_name}: {error}");
+        eprintln!(
+            "[!] Error extracting CSV {file_name}: {}",
+            exc_display(&error)
+        );
         return Ok(false);
     }
     record_cache_entry_path(&vault_path, &file_path_obj, &sha256_hash, &out_md, 0)?;
@@ -1625,7 +1658,7 @@ fn rebuild_cache_inner(vault_root: &Value) -> Result<(), String> {
             println!(
                 "  [+] Markdown source: {} ({} bytes) -> SHA-256: {}...",
                 name,
-                size_bytes,
+                fmt_commas(size_bytes as i64),
                 sha.chars().take(12).collect::<String>()
             );
         }
