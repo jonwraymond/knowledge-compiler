@@ -1,0 +1,44 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/compile_graph_html.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "compile-graph-html-rs",
+  "exports": [
+    {
+      "name": "compile_and_verify",
+      "file": "scripts/compile_graph_html.py",
+      "line": 40,
+      "params": [
+        {
+          "name": "vault_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "output_html",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "scripts/compile_graph_html.py",
+      "line": 57,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"fn": "compile_and_verify", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/out/graph.html"]}
+{"fn": "compile_and_verify", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/vault", null]}
+{"fn": "compile_and_verify", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/out/graph.html"]}
+{"fn": "compile_and_verify", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/vault/graph.html"]}
+{"fn": "compile_and_verify", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/missing-vault", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/out/graph.html"]}
+{"fn": "compile_and_verify", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/no-wiki", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/cgh-record-home/out/graph.html"]}
+{"fn": "compile_and_verify", "args": [null, null]}
