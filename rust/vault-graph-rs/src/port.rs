@@ -198,3 +198,25 @@ pub fn export_graph_html(
 ) -> Result<serde_json::Value, String> {
     graphbuild::export_graph_html(vault_root, output_path, sidecar_mode)
 }
+
+
+/// `vault_lint.find_vault_root`: walks up from `start` to a directory holding
+/// `GEMINI.md` or `wiki/`. Exposed for the CLI/sidecar glue.
+pub fn find_vault_root(start: &std::path::Path) -> std::path::PathBuf {
+    fsops::find_vault_root(start)
+}
+
+/// `Path.exists()` for glue that resolves the default vault.
+pub fn path_exists(path: &std::path::Path) -> bool {
+    pypath::exists(path)
+}
+
+/// `Path(raw).expanduser()` for glue that resolves the default vault.
+pub fn expanduser(raw: &str) -> std::path::PathBuf {
+    pypath::py_expanduser(std::path::Path::new(raw))
+}
+
+/// `PurePosixPath(path)` string normalization for glue that materializes CLI paths.
+pub fn pure_path_string(path: &str) -> String {
+    pypath::pure_path_string(path)
+}
