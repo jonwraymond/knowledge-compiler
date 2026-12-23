@@ -1,0 +1,764 @@
+{"fn": "get_plugin_data_dir", "args": []}
+{"fn": "get_default_vault_path", "args": []}
+{"fn": "find_lint_script", "args": []}
+{"fn": "detect_harness", "args": []}
+{"fn": "detect_harness", "args": [{}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": "/.gemini/antigravity/chat/x"}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": "/.gemini/llmext_bridge/chat/x"}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": "/.gemini/ANTIGRAVITY/x"}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": "/home/x/.gemini/antigravity/session.json"}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": ""}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": 5}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": null}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": ["a", 1]}]}
+{"fn": "detect_harness", "args": [{"transcriptPath": {"a": "b"}}]}
+{"fn": "detect_harness", "args": [{"other": "x"}]}
+{"fn": "detect_harness", "args": [[]]}
+{"fn": "detect_harness", "args": [""]}
+{"fn": "detect_harness", "args": [0]}
+{"fn": "detect_harness", "args": [true]}
+{"fn": "detect_harness", "args": ["not a payload"]}
+{"fn": "detect_harness", "args": [["a"]]}
+{"fn": "detect_harness", "args": [[{"transcriptPath": "/.gemini/antigravity/x"}]]}
+{"fn": "run_cmd", "args": [["true"], "/"]}
+{"fn": "run_cmd", "args": [["true"], "/", 15]}
+{"fn": "run_cmd", "args": [["/bin/true"], "/"]}
+{"fn": "run_cmd", "args": [["printf", "hello"], "/"]}
+{"fn": "run_cmd", "args": [["printf", "hello"], "/", 15, null]}
+{"fn": "run_cmd", "args": [["printf", "hello"], "/", 15, {}]}
+{"fn": "run_cmd", "args": [["printf", "hello"], "/", 15, {"EXTRA_X": "y"}]}
+{"fn": "run_cmd", "args": [["sh", "-c", "echo out; echo err >&2; exit 3"], "/"]}
+{"fn": "run_cmd", "args": [["sh", "-c", "exit 5"], "/"]}
+{"fn": "run_cmd", "args": [["sh", "-c", "printf '\\377'"], "/"]}
+{"fn": "run_cmd", "args": [["sh", "-c", "[ \"$GIT_TERMINAL_PROMPT\" = 0 ]"], "/"]}
+{"fn": "run_cmd", "args": [["git", "--version"], "/"]}
+{"fn": "run_cmd", "args": [["git", "--version"], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "run_cmd", "args": [["true"], "/no/such/dir"]}
+{"fn": "run_cmd", "args": [["true"], "/etc/hostname"]}
+{"fn": "run_cmd", "args": [["true"], ""]}
+{"fn": "run_cmd", "args": [["no-such-program-xyz"], "/"]}
+{"fn": "run_cmd", "args": [["/no/such/program"], "/"]}
+{"fn": "run_cmd", "args": [["sleep", "3"], "/", 1]}
+{"fn": "run_cmd", "args": [["true"], "/", 0]}
+{"fn": "run_cmd", "args": [["true"], "/", -1]}
+{"fn": "run_cmd", "args": [[], "/"]}
+{"fn": "run_cmd", "args": [[], "x"]}
+{"fn": "run_cmd", "args": [["true"], "x"]}
+{"fn": "run_cmd", "args": [["true"], {}]}
+{"fn": "run_cmd", "args": [["true"], {"a": "b"}]}
+{"fn": "run_cmd", "args": [["true"], ["x"]]}
+{"fn": "run_cmd", "args": [["true"], null]}
+{"fn": "run_cmd", "args": [["true"], "/", 15, {"A": 5}]}
+{"fn": "run_cmd", "args": [["true"], "/", 15, [["A", "B"]]]}
+{"fn": "has_origin_remote", "args": ["/"]}
+{"fn": "get_active_branch", "args": ["/"]}
+{"fn": "is_rebase_in_progress", "args": ["/"]}
+{"fn": "has_in_progress_git_operation", "args": ["/"]}
+{"fn": "has_origin_remote", "args": ["/etc"]}
+{"fn": "get_active_branch", "args": ["/etc"]}
+{"fn": "is_rebase_in_progress", "args": ["/etc"]}
+{"fn": "has_in_progress_git_operation", "args": ["/etc"]}
+{"fn": "has_origin_remote", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "get_active_branch", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "is_rebase_in_progress", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "has_in_progress_git_operation", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "has_origin_remote", "args": ["/no/such/dir"]}
+{"fn": "get_active_branch", "args": ["/no/such/dir"]}
+{"fn": "is_rebase_in_progress", "args": ["/no/such/dir"]}
+{"fn": "has_in_progress_git_operation", "args": ["/no/such/dir"]}
+{"fn": "has_origin_remote", "args": [""]}
+{"fn": "get_active_branch", "args": [""]}
+{"fn": "is_rebase_in_progress", "args": [""]}
+{"fn": "has_in_progress_git_operation", "args": [""]}
+{"fn": "has_origin_remote", "args": ["/etc/hostname"]}
+{"fn": "get_active_branch", "args": ["/etc/hostname"]}
+{"fn": "is_rebase_in_progress", "args": ["/etc/hostname"]}
+{"fn": "has_in_progress_git_operation", "args": ["/etc/hostname"]}
+{"fn": "has_origin_remote", "args": [{}]}
+{"fn": "get_active_branch", "args": [{}]}
+{"fn": "is_rebase_in_progress", "args": [{}]}
+{"fn": "has_in_progress_git_operation", "args": [{}]}
+{"fn": "resolve_unmerged_index_files", "args": [{}]}
+{"fn": "rebase_onto_origin", "args": [{}, "main"]}
+{"fn": "has_origin_remote", "args": [{"a": "b"}]}
+{"fn": "get_active_branch", "args": [{"a": "b"}]}
+{"fn": "is_rebase_in_progress", "args": [{"a": "b"}]}
+{"fn": "has_in_progress_git_operation", "args": [{"a": "b"}]}
+{"fn": "resolve_unmerged_index_files", "args": [{"a": "b"}]}
+{"fn": "rebase_onto_origin", "args": [{"a": "b"}, "main"]}
+{"fn": "has_origin_remote", "args": [[]]}
+{"fn": "get_active_branch", "args": [[]]}
+{"fn": "is_rebase_in_progress", "args": [[]]}
+{"fn": "has_in_progress_git_operation", "args": [[]]}
+{"fn": "resolve_unmerged_index_files", "args": [[]]}
+{"fn": "rebase_onto_origin", "args": [[], "main"]}
+{"fn": "has_origin_remote", "args": [["x"]]}
+{"fn": "get_active_branch", "args": [["x"]]}
+{"fn": "is_rebase_in_progress", "args": [["x"]]}
+{"fn": "has_in_progress_git_operation", "args": [["x"]]}
+{"fn": "resolve_unmerged_index_files", "args": [["x"]]}
+{"fn": "rebase_onto_origin", "args": [["x"], "main"]}
+{"fn": "has_origin_remote", "args": [null]}
+{"fn": "get_active_branch", "args": [null]}
+{"fn": "is_rebase_in_progress", "args": [null]}
+{"fn": "has_in_progress_git_operation", "args": [null]}
+{"fn": "resolve_unmerged_index_files", "args": [null]}
+{"fn": "rebase_onto_origin", "args": [null, "main"]}
+{"fn": "has_origin_remote", "args": [5]}
+{"fn": "get_active_branch", "args": [5]}
+{"fn": "is_rebase_in_progress", "args": [5]}
+{"fn": "has_in_progress_git_operation", "args": [5]}
+{"fn": "resolve_unmerged_index_files", "args": [5]}
+{"fn": "rebase_onto_origin", "args": [5, "main"]}
+{"fn": "has_origin_remote", "args": [true]}
+{"fn": "get_active_branch", "args": [true]}
+{"fn": "is_rebase_in_progress", "args": [true]}
+{"fn": "has_in_progress_git_operation", "args": [true]}
+{"fn": "resolve_unmerged_index_files", "args": [true]}
+{"fn": "rebase_onto_origin", "args": [true, "main"]}
+{"fn": "resolve_unmerged_index_files", "args": ["/"]}
+{"fn": "rebase_onto_origin", "args": ["/", "main"]}
+{"fn": "rebase_onto_origin", "args": ["/", "feature/x"]}
+{"fn": "rebase_onto_origin", "args": ["/", ""]}
+{"fn": "resolve_unmerged_index_files", "args": ["/etc"]}
+{"fn": "rebase_onto_origin", "args": ["/etc", "main"]}
+{"fn": "rebase_onto_origin", "args": ["/etc", "feature/x"]}
+{"fn": "rebase_onto_origin", "args": ["/etc", ""]}
+{"fn": "resolve_unmerged_index_files", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "rebase_onto_origin", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch", "main"]}
+{"fn": "rebase_onto_origin", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch", "feature/x"]}
+{"fn": "rebase_onto_origin", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch", ""]}
+{"fn": "resolve_unmerged_index_files", "args": [""]}
+{"fn": "rebase_onto_origin", "args": ["", "main"]}
+{"fn": "rebase_onto_origin", "args": ["", "feature/x"]}
+{"fn": "rebase_onto_origin", "args": ["", ""]}
+{"fn": "resolve_unmerged_index_files", "args": [null]}
+{"fn": "rebase_onto_origin", "args": [null, "main"]}
+{"fn": "rebase_onto_origin", "args": [null, "feature/x"]}
+{"fn": "rebase_onto_origin", "args": [null, ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", ""]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n- no frontmatter\n- second\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", ""]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["## [2026-01-02] bracketed\n- b1\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", ""]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", ""]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["", ""]}
+{"fn": "merge_log_markdown", "args": ["", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", ""]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["   \n\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", ""]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["## 0000-00-00\n- zero\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", ""]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-13-40\n- invalid date\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", ""]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02\n\n- after blank\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", ""]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02 \n- trailing space heading\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- remote bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- local bullet\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\r\nupdated: 2026-01-05\r\ntitle: x\r\n---\r\n\r\n## [2026-01-05] entry\r\n- crlf bullet\r\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated: 2026-01-01\ntitle: remote\n---\n\n# Log\n\n## [2026-01-03] remote day\n- r1\n- r2\n\n## 2026-01-02\n- plain one\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated: 2026-01-04\ntitle: local\n---\n\n# Local log\n\n## [2026-01-03] local day\n- l1\n\n## 2026-01-02\n- plain local\n\n## 2026-01-01\n- older\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "## 2026-01-02\n- no frontmatter\n- second\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "## [2026-01-02] bracketed\n- b1\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "\ufeff---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- bom\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\ntitle: no updated\n---\n\n## 2026-01-02\n- a\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated: '2026-01-02'\n---\nbody\n## 2026-01-02\n- quoted\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated: \"2026-01-02\"  \n---\n\n## 2026-01-02\n- dq\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated:2026-01-02\n---\n\n## 2026-01-02\n- tight\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated:   2026-01-02\t\n---\n\n## 2026-01-02\n- tabs\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "---\nupdated: 2026-01-02\n---\n\n## 2026-01-02\n- same\n\n## 2026-01-02\n- dup-\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", ""]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "   \n\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "## 0000-00-00\n- zero\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "## 2026-13-40\n- invalid date\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "## 2026-01-02\n\n- after blank\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "## 2026-01-02 \n- trailing space heading\n"]}
+{"fn": "merge_log_markdown", "args": ["## 2026-01-02T10:00\n- time suffix\n", "## 2026-01-02T10:00\n- time suffix\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", ""]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", ""]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", ""]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n- raw bullet\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", ""]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]\n\n## Empty\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", ""]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "   "]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## Concepts\n- [[alpha]]", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["", ""]}
+{"fn": "merge_index_markdown", "args": ["", "   "]}
+{"fn": "merge_index_markdown", "args": ["", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["   ", ""]}
+{"fn": "merge_index_markdown", "args": ["   ", "   "]}
+{"fn": "merge_index_markdown", "args": ["   ", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["   ", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", ""]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", ""]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", ""]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x.md]]\n- [[dir/y.md]]\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", ""]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- [[x#heading]]\n- [[x|alias]]\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "# Index\n\n## Concepts\n- [[alpha]]\n- [[beta|B]]\n\n---\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "# Index\n\n## Concepts\n- [[beta]]\n- [[gamma]]\n\n## Sources\n- [[s1]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "## Concepts\n- [[alpha]]\n- raw bullet\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "## Concepts\n- [[alpha]]\n\n## Empty\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "## Concepts\n- [[alpha]]"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", ""]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "   "]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "---\nupdated: 2026-01-02\n---\n\n## Concepts\n- [[a]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "---\nupdated: 2026-01-03\n---\n\n## Concepts\n- [[a]]\n- [[b]]\n\n## Notes\n- note one\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "## A\n- [[x.md]]\n- [[dir/y.md]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "## A\n- [[x#heading]]\n- [[x|alias]]\n"]}
+{"fn": "merge_index_markdown", "args": ["## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n", "## A\n- plain mention\n- [[w]]\n\n## B\n- [[w]]\n"]}
+{"fn": "merge_living_note_three_way", "args": ["base line\n", "base line\nremote add\n", "base line\nlocal add\n", "/"]}
+{"fn": "merge_living_note_three_way", "args": ["base line\n", "base line\nremote add\n", "base line\nlocal add\n", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "merge_living_note_three_way", "args": ["base line\n", "base line\nremote add\n", "base line\nlocal add\n", "/no/such/dir"]}
+{"fn": "merge_living_note_three_way", "args": ["a\nb\nc\n", "a\nB\nc\n", "a\nb\nC\n", "/"]}
+{"fn": "merge_living_note_three_way", "args": ["a\nb\nc\n", "a\nB\nc\n", "a\nb\nC\n", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "merge_living_note_three_way", "args": ["a\nb\nc\n", "a\nB\nc\n", "a\nb\nC\n", "/no/such/dir"]}
+{"fn": "merge_living_note_three_way", "args": ["same\n", "same\n", "same\n", "/"]}
+{"fn": "merge_living_note_three_way", "args": ["same\n", "same\n", "same\n", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "merge_living_note_three_way", "args": ["same\n", "same\n", "same\n", "/no/such/dir"]}
+{"fn": "merge_living_note_three_way", "args": ["a\n", "a1\n", "a2\n", "/"]}
+{"fn": "merge_living_note_three_way", "args": ["a\n", "a1\n", "a2\n", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "merge_living_note_three_way", "args": ["a\n", "a1\n", "a2\n", "/no/such/dir"]}
+{"fn": "merge_living_note_three_way", "args": ["---\nupdated: 2026-01-01\n---\nbody\n", "---\nupdated: 2026-01-02\n---\nbody\n", "---\nupdated: 2026-01-03\n---\nbody\n", "/"]}
+{"fn": "merge_living_note_three_way", "args": ["---\nupdated: 2026-01-01\n---\nbody\n", "---\nupdated: 2026-01-02\n---\nbody\n", "---\nupdated: 2026-01-03\n---\nbody\n", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "merge_living_note_three_way", "args": ["---\nupdated: 2026-01-01\n---\nbody\n", "---\nupdated: 2026-01-02\n---\nbody\n", "---\nupdated: 2026-01-03\n---\nbody\n", "/no/such/dir"]}
+{"fn": "merge_living_note_three_way", "args": ["", "line\n", "other\n", "/"]}
+{"fn": "merge_living_note_three_way", "args": ["", "line\n", "other\n", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "merge_living_note_three_way", "args": ["", "line\n", "other\n", "/no/such/dir"]}
+{"fn": "merge_living_note_three_way", "args": ["a\r\nb\r\n", "a\r\nb1\r\n", "a\r\nb2\r\n", "/"]}
+{"fn": "merge_living_note_three_way", "args": ["a\r\nb\r\n", "a\r\nb1\r\n", "a\r\nb2\r\n", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "merge_living_note_three_way", "args": ["a\r\nb\r\n", "a\r\nb1\r\n", "a\r\nb2\r\n", "/no/such/dir"]}
+{"fn": "sync_vault", "args": ["/", "abcdefgh-1234", "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": ["/"]}
+{"fn": "sync_vault", "args": ["/etc", "abcdefgh-1234", "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": ["/etc"]}
+{"fn": "sync_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch", "abcdefgh-1234", "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch"]}
+{"fn": "sync_vault", "args": ["/no/such/vault", "abcdefgh-1234", "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": ["/no/such/vault"]}
+{"fn": "sync_vault", "args": ["", "abcdefgh-1234", "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": [""]}
+{"fn": "sync_vault", "args": ["/etc/hostname", "abcdefgh-1234", "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": ["/etc/hostname"]}
+{"fn": "sync_vault", "args": [".", "abcdefgh-1234", "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": ["."]}
+{"fn": "sync_vault", "args": [{}, "abcdefgh-1234", "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": [{}]}
+{"fn": "sync_vault", "args": ["/", "", "Codex", 1.5]}
+{"fn": "sync_vault", "args": ["/", "conv", "Antigravity", -1.0]}
+{"fn": "sync_vault", "args": ["/", 5, "Antigravity", 0.0]}
+{"fn": "sync_vault", "args": ["/", "conv", 5, 0.0]}

@@ -1,0 +1,353 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/hooks/auto_sync_vault.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "auto-sync-vault-rs",
+  "exports": [
+    {
+      "name": "get_plugin_data_dir",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 64,
+      "params": [],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_default_vault_path",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 146,
+      "params": [],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detect_harness",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 161,
+      "params": [
+        {
+          "name": "payload",
+          "ts_type": "dict | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "find_lint_script",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 190,
+      "params": [],
+      "returns": "Path | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "run_cmd",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 205,
+      "params": [
+        {
+          "name": "args",
+          "ts_type": "string[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "cwd",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "timeout",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "15"
+        },
+        {
+          "name": "extra_env",
+          "ts_type": "Record<string, string> | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "subprocess.CompletedProcess",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "has_origin_remote",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 228,
+      "params": [
+        {
+          "name": "repo_dir",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_active_branch",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 234,
+      "params": [
+        {
+          "name": "repo_dir",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_rebase_in_progress",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 253,
+      "params": [
+        {
+          "name": "repo_dir",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "has_in_progress_git_operation",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 260,
+      "params": [
+        {
+          "name": "repo_dir",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "merge_log_markdown",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 317,
+      "params": [
+        {
+          "name": "remote_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "local_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "merge_index_markdown",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 402,
+      "params": [
+        {
+          "name": "remote_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "local_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "merge_living_note_three_way",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 479,
+      "params": [
+        {
+          "name": "base_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "remote_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "local_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "repo_dir",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_unmerged_index_files",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 516,
+      "params": [
+        {
+          "name": "vault_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "rebase_onto_origin",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 565,
+      "params": [
+        {
+          "name": "vault_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "branch",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"main\""
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sync_vault",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 672,
+      "params": [
+        {
+          "name": "vault_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "conversation_id",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"\""
+        },
+        {
+          "name": "harness",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"Antigravity\""
+        },
+        {
+          "name": "debounce_seconds",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.0"
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "acquire_vault_lock",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 77,
+      "reason": "decorated with `@contextmanager`"
+    },
+    {
+      "name": "main",
+      "file": "scripts/hooks/auto_sync_vault.py",
+      "line": 832,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}
