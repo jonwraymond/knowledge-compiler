@@ -405,6 +405,7 @@ fn stamp_human_verification(
 
 #[pymodule]
 #[pyo3(name = "_native")]
+#[cfg(feature = "extension")]
 fn native_module(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(split_frontmatter, m)?)?;
     m.add_function(wrap_pyfunction!(parse_frontmatter, m)?)?;

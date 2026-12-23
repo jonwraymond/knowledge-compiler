@@ -21,13 +21,13 @@
 
 #![forbid(unsafe_code)]
 
-mod docs;
-mod dt;
-mod fallback;
-mod jsonhash;
-mod markdown;
-mod util;
-mod yaml;
+pub mod docs;
+pub mod dt;
+pub mod fallback;
+pub mod jsonhash;
+pub mod markdown;
+pub mod util;
+pub mod yaml;
 
 use serde_json::{Value, json};
 
