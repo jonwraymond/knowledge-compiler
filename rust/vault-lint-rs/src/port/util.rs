@@ -176,6 +176,14 @@ pub fn get(v: &Map<String, Value>, key: &str) -> Value {
     v.get(key).cloned().unwrap_or(Value::Null)
 }
 
+pub fn str_or_empty(v: &Value) -> String {
+    if truthy(v) {
+        value_str(v)
+    } else {
+        String::new()
+    }
+}
+
 pub fn truthy(v: &Value) -> bool {
     match v {
         Value::Null => false,

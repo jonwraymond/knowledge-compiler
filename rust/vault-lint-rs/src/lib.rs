@@ -253,6 +253,7 @@ fn run_vault_lint(
 }
 
 #[pymodule]
+#[cfg(feature = "extension")]
 #[pyo3(name = "_native")]
 fn native_module(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(check_upstream_okf_version, m)?)?;

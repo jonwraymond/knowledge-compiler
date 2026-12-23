@@ -487,7 +487,10 @@ pub fn resolve_target(
         let Some(map) = as_dict(fm) else {
             continue;
         };
-        let fm_title = strip(&value_str(&get(map, "title"))).to_lowercase();
+        let fm_title = match map.get("title") {
+            Some(v) => strip(&value_str(v)).to_lowercase(),
+            None => String::new(),
+        };
         let fm_title = strip(&fm_title);
         if !fm_title.is_empty() && (fm_title == target_clean || fm_title == target_basename) {
             return Some(node.rel.clone());
@@ -1654,7 +1657,7 @@ pub fn run_vault_lint_full(
                     .map(|arr| {
                         arr.iter().any(|s| {
                             as_dict(s)
-                                .map(|m| !strip(&value_str(&get(m, "id"))).is_empty())
+                                .map(|m| !strip(&str_or_empty(&get(m, "id"))).is_empty())
                                 .unwrap_or(false)
                         })
                     })

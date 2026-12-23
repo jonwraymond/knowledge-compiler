@@ -353,11 +353,11 @@ fn title_or_desc_from_doc(txt: &str, fallback_stem: &str) -> (String, String) {
     if let Ok(doc) = okf_rs::port::parse_okf_document(txt.to_string(), false, true) {
         let fm = doc.get("frontmatter").cloned().unwrap_or(json!({}));
         if let Some(fmap) = as_dict(&fm) {
-            let raw_t = strip(&value_str(&get(fmap, "title")));
+            let raw_t = strip(&str_or_empty(&get(fmap, "title")));
             if !raw_t.is_empty() {
                 title = raw_t;
             }
-            desc = strip(&value_str(&get(fmap, "description")));
+            desc = strip(&str_or_empty(&get(fmap, "description")));
         }
     }
     (title, desc)
@@ -870,7 +870,7 @@ pub fn migrate_vault_to_v03_path(vault_root: &Path, portable_links: bool) -> Val
             let mut updated_yaml = yaml_text.clone();
             let okf_ver = fmap.get("okf_version").cloned().unwrap_or(Value::Null);
             let okf_ver_is_str = matches!(okf_ver, Value::String(_));
-            if strip(&value_str(&okf_ver)) != "0.3" || !okf_ver_is_str {
+            if strip(&str_or_empty(&okf_ver)) != "0.3" || !okf_ver_is_str {
                 updated_yaml = replace_top_level_key_block(
                     &updated_yaml,
                     "okf_version",
@@ -878,7 +878,7 @@ pub fn migrate_vault_to_v03_path(vault_root: &Path, portable_links: bool) -> Val
                     &fm_nl,
                 );
             }
-            if strip(&value_str(&get(&fmap, "title"))).is_empty() {
+            if strip(&str_or_empty(&get(&fmap, "title"))).is_empty() {
                 updated_yaml = replace_top_level_key_block(
                     &updated_yaml,
                     "title",
@@ -889,7 +889,7 @@ pub fn migrate_vault_to_v03_path(vault_root: &Path, portable_links: bool) -> Val
                     &fm_nl,
                 );
             }
-            if strip(&value_str(&get(&fmap, "description"))).is_empty() {
+            if strip(&str_or_empty(&get(&fmap, "description"))).is_empty() {
                 updated_yaml = replace_top_level_key_block(
                     &updated_yaml,
                     "description",
