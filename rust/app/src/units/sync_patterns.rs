@@ -37,9 +37,21 @@ fn cmd_audit(vault: Option<String>, as_json: bool) -> Option<ExitCode> {
         println!("{}", common::py_json_dumps(&res, true, Some(2)));
         return Some(ExitCode::SUCCESS);
     }
-    let clean = res.get("clean").and_then(Value::as_array).cloned().unwrap_or_default();
-    let scrub = res.get("scrub_needed").and_then(Value::as_array).cloned().unwrap_or_default();
-    let blocked = res.get("blocked").and_then(Value::as_array).cloned().unwrap_or_default();
+    let clean = res
+        .get("clean")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
+    let scrub = res
+        .get("scrub_needed")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
+    let blocked = res
+        .get("blocked")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
     println!("============================================================");
     println!("🔍 OKF Pattern Exchange Privacy & Sanitization Audit");
     println!("============================================================");
@@ -63,7 +75,11 @@ fn cmd_audit(vault: Option<String>, as_json: bool) -> Option<ExitCode> {
         let reasons: Vec<String> = item
             .get("reasons")
             .and_then(Value::as_array)
-            .map(|a| a.iter().filter_map(|v| v.as_str().map(str::to_string)).collect())
+            .map(|a| {
+                a.iter()
+                    .filter_map(|v| v.as_str().map(str::to_string))
+                    .collect()
+            })
             .unwrap_or_default();
         println!(
             "   • {}: {}",
@@ -86,7 +102,9 @@ fn cmd_audit(vault: Option<String>, as_json: bool) -> Option<ExitCode> {
 }
 
 fn relative_display(path: &Path, root: &Path) -> Option<String> {
-    path.strip_prefix(root).ok().map(|p| p.to_string_lossy().replace('\\', "/"))
+    path.strip_prefix(root)
+        .ok()
+        .map(|p| p.to_string_lossy().replace('\\', "/"))
 }
 
 fn cmd_sanitize(file: String, output: Option<String>, vault: Option<String>) -> Option<ExitCode> {
@@ -102,8 +120,16 @@ fn cmd_sanitize(file: String, output: Option<String>, vault: Option<String>) -> 
     )
     .ok()?;
     let tuple = result.get("$tuple").and_then(Value::as_array)?;
-    let sanitized = tuple.first().and_then(Value::as_str).unwrap_or("").to_string();
-    let notes = tuple.get(1).and_then(Value::as_array).cloned().unwrap_or_default();
+    let sanitized = tuple
+        .first()
+        .and_then(Value::as_str)
+        .unwrap_or("")
+        .to_string();
+    let notes = tuple
+        .get(1)
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
     let Some(output) = output else {
         println!("{sanitized}");
         return Some(ExitCode::SUCCESS);
@@ -238,7 +264,10 @@ fn cmd_init_repo(dir: String, no_git: bool) -> Option<ExitCode> {
         }
         Err(err) => {
             let (kind, message) = split_err(&err);
-            if matches!(kind, "ValueError" | "FileNotFoundError" | "SecurityException") {
+            if matches!(
+                kind,
+                "ValueError" | "FileNotFoundError" | "SecurityException"
+            ) {
                 if kind == "SecurityException" {
                     eprintln!("🚨 Security Violation: {message}");
                 } else {
@@ -319,7 +348,13 @@ fn run_impl() -> Option<ExitCode> {
             cmd_share(positionals.pop(), vault, repo_dir, dry_run)
         }
         "init-repo" => {
-            if positionals.len() != 1 || vault.is_some() || as_json || dry_run || output.is_some() || repo_dir.is_some() {
+            if positionals.len() != 1
+                || vault.is_some()
+                || as_json
+                || dry_run
+                || output.is_some()
+                || repo_dir.is_some()
+            {
                 return None;
             }
             cmd_init_repo(positionals.pop().unwrap(), no_git)

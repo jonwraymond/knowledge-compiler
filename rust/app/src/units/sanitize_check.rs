@@ -106,11 +106,22 @@ fn run_impl() -> Option<ExitCode> {
         println!("{}", "=".repeat(72));
         println!(
             "📂 Scanned Markdown Files : {}",
-            report.get("scanned_files").and_then(Value::as_u64).unwrap_or(0)
+            report
+                .get("scanned_files")
+                .and_then(Value::as_u64)
+                .unwrap_or(0)
         );
-        let fixed_files = report.get("fixed_files").and_then(Value::as_array).cloned().unwrap_or_default();
+        let fixed_files = report
+            .get("fixed_files")
+            .and_then(Value::as_array)
+            .cloned()
+            .unwrap_or_default();
         if !fixed_files.is_empty() {
-            let rewritten = report.get("rewritten_links").and_then(Value::as_array).map(|a| a.len()).unwrap_or(0);
+            let rewritten = report
+                .get("rewritten_links")
+                .and_then(Value::as_array)
+                .map(|a| a.len())
+                .unwrap_or(0);
             println!(
                 "🔧 Rewrote Entity Links   : {rewritten} link(s) across {} file(s)",
                 fixed_files.len()
@@ -118,9 +129,16 @@ fn run_impl() -> Option<ExitCode> {
         }
         println!(
             "🚨 Total Violations       : {}",
-            report.get("violation_count").and_then(Value::as_u64).unwrap_or(0)
+            report
+                .get("violation_count")
+                .and_then(Value::as_u64)
+                .unwrap_or(0)
         );
-        let violations = report.get("violations").and_then(Value::as_array).cloned().unwrap_or_default();
+        let violations = report
+            .get("violations")
+            .and_then(Value::as_array)
+            .cloned()
+            .unwrap_or_default();
         if !violations.is_empty() {
             println!("{}", "-".repeat(72));
             for v in &violations {
@@ -132,13 +150,19 @@ fn run_impl() -> Option<ExitCode> {
             }
             println!("{}", "=".repeat(72));
         } else {
-            println!("✅ PASSED: Zero DLP leaks, zero customer identifiers, and 100% link integrity!");
+            println!(
+                "✅ PASSED: Zero DLP leaks, zero customer identifiers, and 100% link integrity!"
+            );
             println!("{}", "=".repeat(72));
         }
     }
     let _ = json!(null);
     let ok = report.get("ok").and_then(Value::as_bool).unwrap_or(false);
-    Some(if ok { ExitCode::SUCCESS } else { ExitCode::from(1) })
+    Some(if ok {
+        ExitCode::SUCCESS
+    } else {
+        ExitCode::from(1)
+    })
 }
 
 pub fn run(_command: &str, _matches: &ArgMatches) -> ExitCode {

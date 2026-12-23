@@ -26,17 +26,25 @@ pub fn command() -> Command {
             Command::new("kc-install-plugin")
                 .disable_help_flag(true)
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
-                .arg(Arg::new("target-dir").long("target-dir").action(ArgAction::Count))
-                .arg(rest())
+                .arg(
+                    Arg::new("target-dir")
+                        .long("target-dir")
+                        .action(ArgAction::Count),
+                )
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-analyze-trace")
                 .disable_help_flag(true)
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
                 .arg(Arg::new("json").long("json").action(ArgAction::Count))
-                .arg(Arg::new("proposal-dir").long("proposal-dir").action(ArgAction::Count))
+                .arg(
+                    Arg::new("proposal-dir")
+                        .long("proposal-dir")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("propose").long("propose").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-correct")
@@ -44,19 +52,31 @@ pub fn command() -> Command {
                 .arg(Arg::new("apply").long("apply").action(ArgAction::Count))
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
                 .arg(Arg::new("json").long("json").action(ArgAction::Count))
-                .arg(Arg::new("replacement").long("replacement").action(ArgAction::Count))
+                .arg(
+                    Arg::new("replacement")
+                        .long("replacement")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("stale").long("stale").action(ArgAction::Count))
                 .arg(Arg::new("target").long("target").action(ArgAction::Count))
-                .arg(Arg::new("vault-path").long("vault-path").action(ArgAction::Count))
-                .arg(rest())
+                .arg(
+                    Arg::new("vault-path")
+                        .long("vault-path")
+                        .action(ArgAction::Count),
+                )
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-extract")
                 .disable_help_flag(true)
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
-                .arg(Arg::new("rebuild-cache").long("rebuild-cache").action(ArgAction::Count))
+                .arg(
+                    Arg::new("rebuild-cache")
+                        .long("rebuild-cache")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("vault").long("vault").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-graph")
@@ -64,17 +84,21 @@ pub fn command() -> Command {
                 .arg(Arg::new("export").long("export").action(ArgAction::Count))
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
                 .arg(Arg::new("json").long("json").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-hooks")
                 .disable_help_flag(true)
-                .arg(Arg::new("config-dir").long("config-dir").action(ArgAction::Count))
+                .arg(
+                    Arg::new("config-dir")
+                        .long("config-dir")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
                 .arg(Arg::new("json").long("json").action(ArgAction::Count))
                 .arg(Arg::new("scope").long("scope").action(ArgAction::Count))
                 .arg(Arg::new("vault").long("vault").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-init")
@@ -85,37 +109,61 @@ pub fn command() -> Command {
                 .arg(Arg::new("short-f").short('f').action(ArgAction::Count))
                 .arg(Arg::new("short-t").short('t').action(ArgAction::Count))
                 .arg(Arg::new("target").long("target").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-lint")
                 .disable_help_flag(true)
-                .arg(Arg::new("dedup-manifest").long("dedup-manifest").action(ArgAction::Count))
+                .arg(
+                    Arg::new("dedup-manifest")
+                        .long("dedup-manifest")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("fix").long("fix").action(ArgAction::Count))
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
                 .arg(Arg::new("json").long("json").action(ArgAction::Count))
-                .arg(Arg::new("mentions").long("mentions").action(ArgAction::Count))
-                .arg(Arg::new("migrate-v03").long("migrate-v03").action(ArgAction::Count))
-                .arg(Arg::new("portable-links").long("portable-links").action(ArgAction::Count))
+                .arg(
+                    Arg::new("mentions")
+                        .long("mentions")
+                        .action(ArgAction::Count),
+                )
+                .arg(
+                    Arg::new("migrate-v03")
+                        .long("migrate-v03")
+                        .action(ArgAction::Count),
+                )
+                .arg(
+                    Arg::new("portable-links")
+                        .long("portable-links")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("strict").long("strict").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-query")
                 .disable_help_flag(true)
-                .arg(Arg::new("check-duplicate").long("check-duplicate").action(ArgAction::Count))
+                .arg(
+                    Arg::new("check-duplicate")
+                        .long("check-duplicate")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
-                .arg(Arg::new("include-raw").long("include-raw").action(ArgAction::Count))
+                .arg(
+                    Arg::new("include-raw")
+                        .long("include-raw")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("json").long("json").action(ArgAction::Count))
                 .arg(Arg::new("limit").long("limit").action(ArgAction::Count))
                 .arg(Arg::new("vault").long("vault").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-sanitize-check")
                 .disable_help_flag(true)
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-sync-patterns")
@@ -124,17 +172,33 @@ pub fn command() -> Command {
                 .arg(Arg::new("json").long("json").action(ArgAction::Count))
                 .arg(Arg::new("no-git").long("no-git").action(ArgAction::Count))
                 .arg(Arg::new("vault").long("vault").action(ArgAction::Count))
-                .arg(rest())
+                .arg(rest()),
         )
         .subcommand(
             Command::new("vault-wikiskill-eval")
                 .disable_help_flag(true)
-                .arg(Arg::new("baseline-skill").long("baseline-skill").action(ArgAction::Count))
-                .arg(Arg::new("candidate-skill").long("candidate-skill").action(ArgAction::Count))
-                .arg(Arg::new("eval-suite").long("eval-suite").action(ArgAction::Count))
+                .arg(
+                    Arg::new("baseline-skill")
+                        .long("baseline-skill")
+                        .action(ArgAction::Count),
+                )
+                .arg(
+                    Arg::new("candidate-skill")
+                        .long("candidate-skill")
+                        .action(ArgAction::Count),
+                )
+                .arg(
+                    Arg::new("eval-suite")
+                        .long("eval-suite")
+                        .action(ArgAction::Count),
+                )
                 .arg(Arg::new("help").long("help").action(ArgAction::Count))
                 .arg(Arg::new("json").long("json").action(ArgAction::Count))
-                .arg(Arg::new("max-bytes").long("max-bytes").action(ArgAction::Count))
-                .arg(rest())
+                .arg(
+                    Arg::new("max-bytes")
+                        .long("max-bytes")
+                        .action(ArgAction::Count),
+                )
+                .arg(rest()),
         )
 }

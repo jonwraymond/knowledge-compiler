@@ -33,9 +33,18 @@ fn py_or<'a>(value: &'a Value, key: &str, fallback: &'a str) -> &'a str {
 }
 
 fn print_report(results: &Value, auto_fix: bool, strict: bool) {
-    let ep = results.get("epistemic_edge_counts").cloned().unwrap_or(json!({}));
-    let tt = results.get("trust_tier_counts").cloned().unwrap_or(json!({}));
-    let total_ep: i64 = ep.as_object().map(|m| m.values().filter_map(Value::as_i64).sum()).unwrap_or(0);
+    let ep = results
+        .get("epistemic_edge_counts")
+        .cloned()
+        .unwrap_or(json!({}));
+    let tt = results
+        .get("trust_tier_counts")
+        .cloned()
+        .unwrap_or(json!({}));
+    let total_ep: i64 = ep
+        .as_object()
+        .map(|m| m.values().filter_map(Value::as_i64).sum())
+        .unwrap_or(0);
     let sep60 = "=".repeat(60);
     let dash60 = "-".repeat(60);
     println!("{sep60}");
@@ -51,8 +60,14 @@ fn print_report(results: &Value, auto_fix: bool, strict: bool) {
         cdir,
         bver
     );
-    println!("📄 Total Markdown Files: {}", int_of(results, "total_markdown_files"));
-    println!("📚 Total Wiki Concepts: {}", int_of(results, "total_wiki_notes"));
+    println!(
+        "📄 Total Markdown Files: {}",
+        int_of(results, "total_markdown_files")
+    );
+    println!(
+        "📚 Total Wiki Concepts: {}",
+        int_of(results, "total_wiki_notes")
+    );
     println!(
         "🛡️ Trust Tiers (OKF §5.3): human-reviewed={}, machine-confirmed={}, unverified={}",
         int_of(&tt, "human-reviewed"),
@@ -103,9 +118,14 @@ fn print_report(results: &Value, auto_fix: bool, strict: bool) {
         }
     }
 
-    let strict_passed = results.get("strict_passed").and_then(Value::as_bool).unwrap_or(false);
+    let strict_passed = results
+        .get("strict_passed")
+        .and_then(Value::as_bool)
+        .unwrap_or(false);
     if strict_passed {
-        println!("✨ 100% HEALTHY! All links resolve, OKF conformance passes, and index is synchronized.");
+        println!(
+            "✨ 100% HEALTHY! All links resolve, OKF conformance passes, and index is synchronized."
+        );
     } else {
         let ce = arr_of(results, "conformance_errors");
         if !ce.is_empty() {
@@ -132,11 +152,8 @@ fn print_report(results: &Value, auto_fix: bool, strict: bool) {
             println!("📌 Wanted Pages (Ranked by Inbound Refs, {}):", wp.len());
             for w in wp {
                 let sources = arr_of(w, "sources");
-                let preview_items: Vec<&str> = sources
-                    .iter()
-                    .take(5)
-                    .filter_map(Value::as_str)
-                    .collect();
+                let preview_items: Vec<&str> =
+                    sources.iter().take(5).filter_map(Value::as_str).collect();
                 let mut preview = preview_items.join(", ");
                 if sources.len() > 5 {
                     preview.push_str(&format!(", +{} more", sources.len() - 5));
@@ -150,7 +167,10 @@ fn print_report(results: &Value, auto_fix: bool, strict: bool) {
         }
         let tv = arr_of(results, "table_invariant_violations");
         if !tv.is_empty() {
-            println!("⚠️ Table Wikilink Pipe Invariant Violations ({}):", tv.len());
+            println!(
+                "⚠️ Table Wikilink Pipe Invariant Violations ({}):",
+                tv.len()
+            );
             for v in tv {
                 println!(
                     "   • [{}] {}  (Should be: {})",
@@ -236,7 +256,11 @@ fn print_report(results: &Value, auto_fix: bool, strict: bool) {
     }
     let ss = arr_of(results, "stale_syntheses");
     if !ss.is_empty() {
-        let label = if results.get("strict_drift").and_then(Value::as_bool).unwrap_or(false) {
+        let label = if results
+            .get("strict_drift")
+            .and_then(Value::as_bool)
+            .unwrap_or(false)
+        {
             "❌"
         } else {
             "⚠️"
@@ -276,7 +300,11 @@ fn print_report(results: &Value, auto_fix: bool, strict: bool) {
             println!("   • ... and {} more", um.len() - 50);
         }
     }
-    if results.get("okf_upstream").map(|v| !v.is_null()).unwrap_or(false) {
+    if results
+        .get("okf_upstream")
+        .map(|v| !v.is_null())
+        .unwrap_or(false)
+    {
         println!("{dash60}");
     }
     println!("{sep60}");
@@ -357,7 +385,9 @@ fn run_impl() -> Option<ExitCode> {
         Value::String(v.clone())
     } else {
         let cwd = std::env::current_dir().ok()?;
-        match vault_lint_rs::port::find_vault_root(Value::String(cwd.to_string_lossy().into_owned())) {
+        match vault_lint_rs::port::find_vault_root(Value::String(
+            cwd.to_string_lossy().into_owned(),
+        )) {
             Ok(v) => v,
             Err(_) => return None,
         }
@@ -385,10 +415,16 @@ fn run_impl() -> Option<ExitCode> {
         } else {
             eprintln!(
                 "❌ Error: {}",
-                res.get("error").and_then(Value::as_str).unwrap_or("Dedup scan failed")
+                res.get("error")
+                    .and_then(Value::as_str)
+                    .unwrap_or("Dedup scan failed")
             );
         }
-        return Some(if success { ExitCode::SUCCESS } else { ExitCode::from(2) });
+        return Some(if success {
+            ExitCode::SUCCESS
+        } else {
+            ExitCode::from(2)
+        });
     }
     let res = match vault_lint_rs::port::run_vault_lint(
         v_root,
@@ -420,14 +456,27 @@ fn run_impl() -> Option<ExitCode> {
     } else {
         print_report(&res, auto_fix, strict);
     }
-    let healthy = res.get("is_healthy").and_then(Value::as_bool).unwrap_or(false);
+    let healthy = res
+        .get("is_healthy")
+        .and_then(Value::as_bool)
+        .unwrap_or(false);
     if !healthy {
         return Some(ExitCode::from(1));
     }
-    if strict && !res.get("strict_passed").and_then(Value::as_bool).unwrap_or(false) {
+    if strict
+        && !res
+            .get("strict_passed")
+            .and_then(Value::as_bool)
+            .unwrap_or(false)
+    {
         return Some(ExitCode::from(1));
     }
-    if strict_drift && !res.get("strict_drift_passed").and_then(Value::as_bool).unwrap_or(false) {
+    if strict_drift
+        && !res
+            .get("strict_drift_passed")
+            .and_then(Value::as_bool)
+            .unwrap_or(false)
+    {
         return Some(ExitCode::from(1));
     }
     Some(ExitCode::SUCCESS)

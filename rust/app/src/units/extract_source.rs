@@ -46,7 +46,9 @@ fn run_impl() -> Option<ExitCode> {
                 vault_arg = Some(word["--vault=".len()..].to_string());
             }
             _ if word.starts_with("--max-rows=") => {
-                max_rows = Some(common::parse_py_int_saturating(&word["--max-rows=".len()..])?);
+                max_rows = Some(common::parse_py_int_saturating(
+                    &word["--max-rows=".len()..],
+                )?);
             }
             _ if word.starts_with('-') && word != "-" => return None,
             _ => positionals.push(word),
@@ -106,9 +108,12 @@ fn run_impl() -> Option<ExitCode> {
                 ".pptx" => extract_source_rs::port::extract_pptx(target_marker, vault_root, force),
                 ".pdf" => extract_source_rs::port::extract_pdf(target_marker, vault_root, force),
                 ".docx" => extract_source_rs::port::extract_docx(target_marker, vault_root, force),
-                ".xlsx" | ".xls" => {
-                    extract_source_rs::port::extract_xlsx(target_marker, vault_root, force, max_rows)
-                }
+                ".xlsx" | ".xls" => extract_source_rs::port::extract_xlsx(
+                    target_marker,
+                    vault_root,
+                    force,
+                    max_rows,
+                ),
                 ".csv" => {
                     extract_source_rs::port::extract_csv(target_marker, vault_root, force, max_rows)
                 }
@@ -131,7 +136,11 @@ fn run_impl() -> Option<ExitCode> {
             }
         }
     }
-    Some(if success { ExitCode::SUCCESS } else { ExitCode::from(1) })
+    Some(if success {
+        ExitCode::SUCCESS
+    } else {
+        ExitCode::from(1)
+    })
 }
 
 pub fn run(_command: &str, _matches: &ArgMatches) -> ExitCode {

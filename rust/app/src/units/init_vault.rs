@@ -59,20 +59,35 @@ pub fn run(_command: &str, _matches: &ArgMatches) -> ExitCode {
         Ok(result) => result,
         Err(_) => return common::fallback(),
     };
-    let success = result.get("success").and_then(Value::as_bool).unwrap_or(false);
+    let success = result
+        .get("success")
+        .and_then(Value::as_bool)
+        .unwrap_or(false);
     if as_json {
         println!("{}", common::py_json_dumps(&result, true, Some(2)));
     } else if success {
-        let path = result.get("target_path").and_then(Value::as_str).unwrap_or("");
+        let path = result
+            .get("target_path")
+            .and_then(Value::as_str)
+            .unwrap_or("");
         println!("{}", SUCCESS_BANNER.replace("{target}", path));
     } else {
         let errors: Vec<String> = result
             .get("errors")
             .and_then(Value::as_array)
-            .map(|items| items.iter().filter_map(|v| v.as_str().map(str::to_string)).collect())
+            .map(|items| {
+                items
+                    .iter()
+                    .filter_map(|v| v.as_str().map(str::to_string))
+                    .collect()
+            })
             .unwrap_or_default();
         eprintln!("❌ Error initializing vault: {}", errors.join(", "));
     }
     let _ = json!(null);
-    if success { ExitCode::SUCCESS } else { ExitCode::from(1) }
+    if success {
+        ExitCode::SUCCESS
+    } else {
+        ExitCode::from(1)
+    }
 }

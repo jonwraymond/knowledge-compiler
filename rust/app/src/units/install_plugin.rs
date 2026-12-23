@@ -58,7 +58,10 @@ fn run_impl() -> Option<ExitCode> {
     if sync_repo_bundle || (enable_hooks.is_some() && disable_hooks.is_some()) {
         return None;
     }
-    for value in [enable_hooks.as_deref(), disable_hooks.as_deref()].into_iter().flatten() {
+    for value in [enable_hooks.as_deref(), disable_hooks.as_deref()]
+        .into_iter()
+        .flatten()
+    {
         if !matches!(value, "all" | "sync" | "wikiskill") {
             return None;
         }
@@ -118,7 +121,10 @@ fn run_impl() -> Option<ExitCode> {
     println!(" Detected Harnesses : {}", harnesses.join(", "));
     println!(
         " Plugin Directory   : {}",
-        result.get("plugin_dir").and_then(Value::as_str).unwrap_or("")
+        result
+            .get("plugin_dir")
+            .and_then(Value::as_str)
+            .unwrap_or("")
     );
     println!(" Installed Skills   : {}", join_strings("copied_skills"));
     println!(" Installed Scripts  : {}", join_strings("copied_scripts"));

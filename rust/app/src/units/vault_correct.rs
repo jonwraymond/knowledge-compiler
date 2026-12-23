@@ -32,7 +32,8 @@ fn run_impl() -> Option<ExitCode> {
     while i < args.len() {
         let word = common::os_str(&args[i]);
         match word.as_str() {
-            "--stale" | "-s" | "--target" | "-t" | "--replacement" | "-r" | "--vault-path" | "-p" => {
+            "--stale" | "-s" | "--target" | "-t" | "--replacement" | "-r" | "--vault-path"
+            | "-p" => {
                 i += 1;
                 if i >= args.len() {
                     return None;
@@ -50,7 +51,9 @@ fn run_impl() -> Option<ExitCode> {
             "--auto" => auto = true,
             "--json" => as_json = true,
             _ if word.starts_with("--stale=") => stale = Some(word["--stale=".len()..].to_string()),
-            _ if word.starts_with("--target=") => target = Some(word["--target=".len()..].to_string()),
+            _ if word.starts_with("--target=") => {
+                target = Some(word["--target=".len()..].to_string())
+            }
             _ if word.starts_with("--replacement=") => {
                 replacement = Some(word["--replacement=".len()..].to_string());
             }
@@ -102,7 +105,12 @@ fn run_impl() -> Option<ExitCode> {
         return Some(ExitCode::from(2));
     }
     let is_apply = apply && !dry_run;
-    if is_apply && stale.as_deref().map(|s| s.trim().is_empty()).unwrap_or(true) {
+    if is_apply
+        && stale
+            .as_deref()
+            .map(|s| s.trim().is_empty())
+            .unwrap_or(true)
+    {
         let msg = "Explicit stale_claim (--stale) is required when passing --apply.";
         let payload = json!({
             "vault_path": root_str,
@@ -135,9 +143,16 @@ fn run_impl() -> Option<ExitCode> {
     let errors: Vec<String> = results
         .get("errors")
         .and_then(Value::as_array)
-        .map(|a| a.iter().filter_map(|v| v.as_str().map(str::to_string)).collect())
+        .map(|a| {
+            a.iter()
+                .filter_map(|v| v.as_str().map(str::to_string))
+                .collect()
+        })
         .unwrap_or_default();
-    let cas_conflict = results.get("cas_conflict").and_then(Value::as_bool).unwrap_or(false);
+    let cas_conflict = results
+        .get("cas_conflict")
+        .and_then(Value::as_bool)
+        .unwrap_or(false);
     let exit_code: u8 = if cas_conflict {
         2
     } else if !errors.is_empty() {
@@ -157,9 +172,21 @@ fn run_impl() -> Option<ExitCode> {
     println!("\n🔍 OKF v0.2 Vault Correction Sweep ({mode_label})");
     println!("📁 Vault: {root_str}");
     println!("📌 Corrected Fact: \"{fact}\"\n");
-    let auth = results.get("authoritative_updated").and_then(Value::as_array).cloned().unwrap_or_default();
-    let rest = results.get("restatements_refactored").and_then(Value::as_array).cloned().unwrap_or_default();
-    let hist = results.get("historical_preserved").and_then(Value::as_array).cloned().unwrap_or_default();
+    let auth = results
+        .get("authoritative_updated")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
+    let rest = results
+        .get("restatements_refactored")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
+    let hist = results
+        .get("historical_preserved")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
     if !auth.is_empty() {
         println!("  AUTHORITATIVE (Source of Truth):");
         for au in &auth {
@@ -188,7 +215,11 @@ fn run_impl() -> Option<ExitCode> {
             println!("    ... and {} more historical notes.", hist.len() - 5);
         }
     }
-    let diffs = results.get("diffs").and_then(Value::as_array).cloned().unwrap_or_default();
+    let diffs = results
+        .get("diffs")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
     if !diffs.is_empty() && !is_apply {
         println!("\n  PLANNED DIFFS:");
         for d in &diffs {
@@ -202,7 +233,11 @@ fn run_impl() -> Option<ExitCode> {
     let warnings: Vec<String> = results
         .get("warnings")
         .and_then(Value::as_array)
-        .map(|a| a.iter().filter_map(|v| v.as_str().map(str::to_string)).collect())
+        .map(|a| {
+            a.iter()
+                .filter_map(|v| v.as_str().map(str::to_string))
+                .collect()
+        })
         .unwrap_or_default();
     if !warnings.is_empty() {
         println!("\n  ⚠️ WARNINGS:");
@@ -223,9 +258,15 @@ fn run_impl() -> Option<ExitCode> {
         hist.len()
     );
     if !is_apply && exit_code == 0 {
-        println!("Plan preview completed (0 files modified). Re-run with --apply to write changes.");
+        println!(
+            "Plan preview completed (0 files modified). Re-run with --apply to write changes."
+        );
     }
-    Some(if exit_code == 0 { ExitCode::SUCCESS } else { ExitCode::from(exit_code) })
+    Some(if exit_code == 0 {
+        ExitCode::SUCCESS
+    } else {
+        ExitCode::from(exit_code)
+    })
 }
 
 pub fn run(_command: &str, _matches: &ArgMatches) -> ExitCode {

@@ -91,13 +91,21 @@ fn run_impl() -> Option<ExitCode> {
     } else if !success {
         eprintln!(
             "Error: {}",
-            res.get("error").and_then(Value::as_str).unwrap_or("Hook operation failed")
+            res.get("error")
+                .and_then(Value::as_str)
+                .unwrap_or("Hook operation failed")
         );
     } else {
         println!(
             "Plugin hooks.json : {} ({})",
-            res.get("plugin_hooks_file").and_then(Value::as_str).unwrap_or(""),
-            if res.get("is_readonly_plugin").and_then(Value::as_bool).unwrap_or(false) {
+            res.get("plugin_hooks_file")
+                .and_then(Value::as_str)
+                .unwrap_or(""),
+            if res
+                .get("is_readonly_plugin")
+                .and_then(Value::as_bool)
+                .unwrap_or(false)
+            {
                 "read-only"
             } else {
                 "writable"
@@ -105,24 +113,37 @@ fn run_impl() -> Option<ExitCode> {
         );
         println!(
             "User hooks.json   : {}",
-            res.get("user_hooks_file").and_then(Value::as_str).unwrap_or("")
+            res.get("user_hooks_file")
+                .and_then(Value::as_str)
+                .unwrap_or("")
         );
         if let Some(ws) = res.get("workspace_hooks_file").and_then(Value::as_str) {
             println!("Workspace hooks   : {ws}");
         }
         if let Some(hooks) = res.get("hooks").and_then(Value::as_object) {
             for (id, info) in hooks {
-                let state_lbl = if info.get("effective_enabled").and_then(Value::as_bool).unwrap_or(false) {
+                let state_lbl = if info
+                    .get("effective_enabled")
+                    .and_then(Value::as_bool)
+                    .unwrap_or(false)
+                {
                     "ENABLED"
                 } else {
                     "disabled"
                 };
-                let active_scope = info.get("active_scope").and_then(Value::as_str).unwrap_or("");
+                let active_scope = info
+                    .get("active_scope")
+                    .and_then(Value::as_str)
+                    .unwrap_or("");
                 println!("  - {id}: {state_lbl} (scope={active_scope})");
             }
         }
     }
-    Some(if success { ExitCode::SUCCESS } else { ExitCode::from(2) })
+    Some(if success {
+        ExitCode::SUCCESS
+    } else {
+        ExitCode::from(2)
+    })
 }
 
 pub fn run(_command: &str, _matches: &ArgMatches) -> ExitCode {

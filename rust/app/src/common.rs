@@ -36,7 +36,11 @@ fn escape_string(s: &str, ensure_ascii: bool) -> String {
                 let cp = c as u32;
                 if cp > 0xffff {
                     let v = cp - 0x10000;
-                    out.push_str(&format!("\\u{:04x}\\u{:04x}", 0xd800 + (v >> 10), 0xdc00 + (v & 0x3ff)));
+                    out.push_str(&format!(
+                        "\\u{:04x}\\u{:04x}",
+                        0xd800 + (v >> 10),
+                        0xdc00 + (v & 0x3ff)
+                    ));
                 } else {
                     out.push_str(&format!("\\u{:04x}", cp));
                 }
@@ -57,7 +61,11 @@ fn number_str(n: &serde_json::Number) -> String {
         return "NaN".to_string();
     }
     if f.is_infinite() {
-        return if f < 0.0 { "-Infinity".to_string() } else { "Infinity".to_string() };
+        return if f < 0.0 {
+            "-Infinity".to_string()
+        } else {
+            "Infinity".to_string()
+        };
     }
     let mut s = format!("{}", f);
     if !s.contains('.') && !s.contains('e') && !s.contains('E') {
@@ -66,7 +74,13 @@ fn number_str(n: &serde_json::Number) -> String {
     s
 }
 
-fn write_value(out: &mut String, value: &Value, ensure_ascii: bool, indent: Option<usize>, level: usize) {
+fn write_value(
+    out: &mut String,
+    value: &Value,
+    ensure_ascii: bool,
+    indent: Option<usize>,
+    level: usize,
+) {
     match value {
         Value::Null => out.push_str("null"),
         Value::Bool(true) => out.push_str("true"),
@@ -260,7 +274,11 @@ fn is_py_printable(c: char) -> bool {
 
 /// Python `repr()` of a string.
 pub fn py_repr_str(text: &str) -> String {
-    let quote = if text.contains('\'') && !text.contains('"') { '"' } else { '\'' };
+    let quote = if text.contains('\'') && !text.contains('"') {
+        '"'
+    } else {
+        '\''
+    };
     let mut out = String::new();
     out.push(quote);
     for c in text.chars() {

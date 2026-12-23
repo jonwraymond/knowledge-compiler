@@ -69,7 +69,9 @@ fn run_impl() -> Option<ExitCode> {
             "--federated" => federated = true,
             "--json" => as_json = true,
             _ if word.starts_with("--vault=") => vault = Some(word["--vault=".len()..].to_string()),
-            _ if word.starts_with("--limit=") => limit_raw = Some(word["--limit=".len()..].to_string()),
+            _ if word.starts_with("--limit=") => {
+                limit_raw = Some(word["--limit=".len()..].to_string())
+            }
             _ if word.starts_with("--patterns-path=") => {
                 patterns_path = Some(word["--patterns-path=".len()..].to_string());
             }
@@ -94,7 +96,10 @@ fn run_impl() -> Option<ExitCode> {
     if common::strip(&query).is_empty() {
         let err_msg = "Missing or empty search query.";
         if as_json {
-            println!("{}", common::py_json_dumps(&json!({"error": err_msg}), true, None));
+            println!(
+                "{}",
+                common::py_json_dumps(&json!({"error": err_msg}), true, None)
+            );
         } else {
             eprintln!("Error: {err_msg}");
         }
@@ -136,14 +141,23 @@ fn run_impl() -> Option<ExitCode> {
             println!(
                 "Duplicate Check for {}: create_safety={}",
                 common::py_repr_str(&query),
-                payload.get("create_safety").and_then(Value::as_str).unwrap_or("")
+                payload
+                    .get("create_safety")
+                    .and_then(Value::as_str)
+                    .unwrap_or("")
             );
             if let Some(items) = payload.get("matches").and_then(Value::as_array) {
                 for item in items {
                     let id = item.get("id").and_then(Value::as_str).unwrap_or("");
                     let title = item.get("title").and_then(Value::as_str).unwrap_or("");
-                    let sim = item.get("similarity").and_then(Value::as_f64).unwrap_or(0.0);
-                    let bm25 = item.get("bm25_score").and_then(Value::as_f64).unwrap_or(0.0);
+                    let sim = item
+                        .get("similarity")
+                        .and_then(Value::as_f64)
+                        .unwrap_or(0.0);
+                    let bm25 = item
+                        .get("bm25_score")
+                        .and_then(Value::as_f64)
+                        .unwrap_or(0.0);
                     let reason = item.get("reason").and_then(Value::as_str).unwrap_or("");
                     println!("  - [{id}] {title} (similarity={sim:.2}, bm25={bm25:.2}: {reason})");
                 }
@@ -173,11 +187,17 @@ fn run_impl() -> Option<ExitCode> {
         println!(
             "Vault Query {}: {} result(s)",
             common::py_repr_str(&query),
-            payload.get("total_results").and_then(Value::as_u64).unwrap_or(0)
+            payload
+                .get("total_results")
+                .and_then(Value::as_u64)
+                .unwrap_or(0)
         );
         if let Some(items) = payload.get("results").and_then(Value::as_array) {
             for item in items {
-                let untrusted = item.get("untrusted").and_then(Value::as_bool).unwrap_or(false);
+                let untrusted = item
+                    .get("untrusted")
+                    .and_then(Value::as_bool)
+                    .unwrap_or(false);
                 let score = item.get("score").and_then(Value::as_f64).unwrap_or(0.0);
                 if untrusted {
                     let excerpt = item.get("excerpt").and_then(Value::as_str).unwrap_or("");

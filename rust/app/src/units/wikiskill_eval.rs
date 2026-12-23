@@ -22,7 +22,8 @@ fn run_impl() -> Option<ExitCode> {
     while i < args.len() {
         let word = common::os_str(&args[i]);
         match word.as_str() {
-            "--baseline-skill" | "--candidate-skill" | "--eval-suite" | "--max-bytes" | "--vault" => {
+            "--baseline-skill" | "--candidate-skill" | "--eval-suite" | "--max-bytes"
+            | "--vault" => {
                 i += 1;
                 if i >= args.len() {
                     return None;
@@ -96,7 +97,11 @@ fn run_impl() -> Option<ExitCode> {
             if !expected && !kind.is_empty() {
                 return None;
             }
-            let text = if kind.is_empty() { err.as_str() } else { message };
+            let text = if kind.is_empty() {
+                err.as_str()
+            } else {
+                message
+            };
             if as_json {
                 let payload = json!({"success": false, "error": text});
                 println!("{}", common::py_json_dumps(&payload, true, Some(2)));
@@ -120,11 +125,28 @@ fn run_impl() -> Option<ExitCode> {
         println!("{rendered}");
     } else {
         let decision = report.get("decision").and_then(Value::as_str).unwrap_or("");
-        let bp = report.get("baseline_passed").and_then(Value::as_i64).unwrap_or(0);
-        let cp = report.get("candidate_passed").and_then(Value::as_i64).unwrap_or(0);
-        let total = report.get("total_cases").and_then(Value::as_i64).unwrap_or(0);
-        let regressions = report.get("regressions").and_then(Value::as_array).map(|a| a.len()).unwrap_or(0);
-        let isolation = report.get("isolation_violations").and_then(Value::as_array).map(|a| a.len()).unwrap_or(0);
+        let bp = report
+            .get("baseline_passed")
+            .and_then(Value::as_i64)
+            .unwrap_or(0);
+        let cp = report
+            .get("candidate_passed")
+            .and_then(Value::as_i64)
+            .unwrap_or(0);
+        let total = report
+            .get("total_cases")
+            .and_then(Value::as_i64)
+            .unwrap_or(0);
+        let regressions = report
+            .get("regressions")
+            .and_then(Value::as_array)
+            .map(|a| a.len())
+            .unwrap_or(0);
+        let isolation = report
+            .get("isolation_violations")
+            .and_then(Value::as_array)
+            .map(|a| a.len())
+            .unwrap_or(0);
         println!(
             "WikiSkill Eval [{decision}]: baseline {bp}/{total} -> candidate {cp}/{total} (regressions={regressions}, isolation_violations={isolation})"
         );

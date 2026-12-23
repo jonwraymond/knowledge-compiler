@@ -79,12 +79,24 @@ const CORRECT_VALUES: &[&str] = &[
     "-p",
 ];
 
-const EXTRACT_LONG: &[&str] = &["--help", "--vault", "--force", "--rebuild-cache", "--max-rows"];
+const EXTRACT_LONG: &[&str] = &[
+    "--help",
+    "--vault",
+    "--force",
+    "--rebuild-cache",
+    "--max-rows",
+];
 const EXTRACT_SHORT: &[&str] = &["-h"];
 const EXTRACT_VALUES: &[&str] = &["--vault", "--max-rows"];
 
 const GRAPH_LONG: &[&str] = &[
-    "--help", "--export", "--serve", "--sidecar", "--host", "--port", "--json",
+    "--help",
+    "--export",
+    "--serve",
+    "--sidecar",
+    "--host",
+    "--port",
+    "--json",
 ];
 const GRAPH_SHORT: &[&str] = &["-h"];
 const GRAPH_VALUES: &[&str] = &["--host", "--port"];
@@ -138,7 +150,12 @@ const LINT_LONG: &[&str] = &[
     "--check-okf-upstream",
 ];
 const LINT_SHORT: &[&str] = &["-h"];
-const LINT_VALUES: &[&str] = &["--dedup-manifest", "--apply-manifest", "--approve-human", "--actor"];
+const LINT_VALUES: &[&str] = &[
+    "--dedup-manifest",
+    "--apply-manifest",
+    "--approve-human",
+    "--actor",
+];
 
 const QUERY_LONG: &[&str] = &[
     "--help",
@@ -448,7 +465,11 @@ pub fn intercept(argv: &[OsString]) -> Option<ExitCode> {
         .map(|a| a.to_string_lossy().into_owned())
         .collect();
     if words.len() < 2 || !SCRIPTS.contains(&words[1].as_str()) {
-        let name = if words.len() >= 2 { words[1].as_str() } else { "<none>" };
+        let name = if words.len() >= 2 {
+            words[1].as_str()
+        } else {
+            "<none>"
+        };
         eprintln!(
             "kc_run: unknown script {}; expected one of: {}",
             common::py_repr_str(name),
@@ -484,7 +505,12 @@ pub fn intercept(argv: &[OsString]) -> Option<ExitCode> {
         "vault-hooks" => {
             let action = pos.first().map(String::as_str);
             match action {
-                None => return Some(fail(cmd.help, "the following arguments are required: action")),
+                None => {
+                    return Some(fail(
+                        cmd.help,
+                        "the following arguments are required: action",
+                    ));
+                }
                 Some(a) if !["status", "enable", "disable"].contains(&a) => {
                     return Some(fail(
                         cmd.help,
@@ -510,7 +536,10 @@ pub fn intercept(argv: &[OsString]) -> Option<ExitCode> {
         }
         "vault-sync-patterns" => {
             if sync_subcommand(args).is_none() {
-                return Some(fail(cmd.help, "the following arguments are required: command"));
+                return Some(fail(
+                    cmd.help,
+                    "the following arguments are required: command",
+                ));
             }
         }
         "vault-wikiskill-eval" => {

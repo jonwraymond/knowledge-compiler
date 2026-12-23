@@ -4,18 +4,18 @@ use std::process::ExitCode;
 
 use clap::ArgMatches;
 
-mod init_vault;
-mod extract_source;
-mod vault_lint;
-mod vault_correct;
-mod vault_query;
-mod sync_patterns;
-mod sanitize_check;
 mod analyze_trace;
-mod wikiskill_eval;
-mod vault_hooks;
-mod vault_graph;
+mod extract_source;
+mod init_vault;
 mod install_plugin;
+mod sanitize_check;
+mod sync_patterns;
+mod vault_correct;
+mod vault_graph;
+mod vault_hooks;
+mod vault_lint;
+mod vault_query;
+mod wikiskill_eval;
 
 /// `RUST_ANYTHING_UNIT_<NAME>=original` sends that unit back to the original.
 fn sent_to_original(unit: &str) -> bool {
@@ -25,17 +25,37 @@ fn sent_to_original(unit: &str) -> bool {
 pub fn dispatch(command: &str, matches: &ArgMatches) -> Option<ExitCode> {
     match command {
         "vault-init" if !sent_to_original("INIT_VAULT") => Some(init_vault::run(command, matches)),
-        "vault-extract" if !sent_to_original("EXTRACT_SOURCE") => Some(extract_source::run(command, matches)),
+        "vault-extract" if !sent_to_original("EXTRACT_SOURCE") => {
+            Some(extract_source::run(command, matches))
+        }
         "vault-lint" if !sent_to_original("VAULT_LINT") => Some(vault_lint::run(command, matches)),
-        "vault-correct" if !sent_to_original("VAULT_CORRECT") => Some(vault_correct::run(command, matches)),
-        "vault-query" if !sent_to_original("VAULT_QUERY") => Some(vault_query::run(command, matches)),
-        "vault-sync-patterns" if !sent_to_original("SYNC_PATTERNS") => Some(sync_patterns::run(command, matches)),
-        "vault-sanitize-check" if !sent_to_original("SANITIZE_CHECK") => Some(sanitize_check::run(command, matches)),
-        "vault-analyze-trace" if !sent_to_original("ANALYZE_TRACE") => Some(analyze_trace::run(command, matches)),
-        "vault-wikiskill-eval" if !sent_to_original("WIKISKILL_EVAL") => Some(wikiskill_eval::run(command, matches)),
-        "vault-hooks" if !sent_to_original("VAULT_HOOKS") => Some(vault_hooks::run(command, matches)),
-        "vault-graph" if !sent_to_original("VAULT_GRAPH") => Some(vault_graph::run(command, matches)),
-        "kc-install-plugin" if !sent_to_original("INSTALL_PLUGIN") => Some(install_plugin::run(command, matches)),
+        "vault-correct" if !sent_to_original("VAULT_CORRECT") => {
+            Some(vault_correct::run(command, matches))
+        }
+        "vault-query" if !sent_to_original("VAULT_QUERY") => {
+            Some(vault_query::run(command, matches))
+        }
+        "vault-sync-patterns" if !sent_to_original("SYNC_PATTERNS") => {
+            Some(sync_patterns::run(command, matches))
+        }
+        "vault-sanitize-check" if !sent_to_original("SANITIZE_CHECK") => {
+            Some(sanitize_check::run(command, matches))
+        }
+        "vault-analyze-trace" if !sent_to_original("ANALYZE_TRACE") => {
+            Some(analyze_trace::run(command, matches))
+        }
+        "vault-wikiskill-eval" if !sent_to_original("WIKISKILL_EVAL") => {
+            Some(wikiskill_eval::run(command, matches))
+        }
+        "vault-hooks" if !sent_to_original("VAULT_HOOKS") => {
+            Some(vault_hooks::run(command, matches))
+        }
+        "vault-graph" if !sent_to_original("VAULT_GRAPH") => {
+            Some(vault_graph::run(command, matches))
+        }
+        "kc-install-plugin" if !sent_to_original("INSTALL_PLUGIN") => {
+            Some(install_plugin::run(command, matches))
+        }
         _ => None,
     }
 }

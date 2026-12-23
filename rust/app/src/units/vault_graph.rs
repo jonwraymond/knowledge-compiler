@@ -164,9 +164,7 @@ pub fn run(_command: &str, _matches: &ArgMatches) -> ExitCode {
                         Err(_) => return common::fallback(),
                     }
                 }
-                ExportArg::Path(p) => {
-                    Value::String(pure_path_string(p))
-                }
+                ExportArg::Path(p) => Value::String(pure_path_string(p)),
                 ExportArg::None => unreachable!(),
             };
             let res = match export_graph_html(vault_marker, Some(target), false) {
