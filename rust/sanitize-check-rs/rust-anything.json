@@ -1,0 +1,218 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/sanitize_check.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "sanitize-check-rs",
+  "exports": [
+    {
+      "name": "normalize_shadow_view",
+      "file": "scripts/sanitize_check.py",
+      "line": 48,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "collect_repo_link_targets",
+      "file": "scripts/sanitize_check.py",
+      "line": 186,
+      "params": [
+        {
+          "name": "repo_root",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "set",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detect_private_entity_wikilinks",
+      "file": "scripts/sanitize_check.py",
+      "line": 232,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "valid_targets",
+          "ts_type": "set | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "Record<string, unknown>[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "rewrite_private_entity_wikilinks",
+      "file": "scripts/sanitize_check.py",
+      "line": 309,
+      "params": [
+        {
+          "name": "content",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "valid_targets",
+          "ts_type": "set | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "scan_markdown_file",
+      "file": "scripts/sanitize_check.py",
+      "line": 720,
+      "params": [
+        {
+          "name": "file_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "repo_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "valid_targets",
+          "ts_type": "set | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "dynamic_customers",
+          "ts_type": "set | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "strict",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "True"
+        }
+      ],
+      "returns": "Record<string, unknown>[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "run_sanitize_check",
+      "file": "scripts/sanitize_check.py",
+      "line": 990,
+      "params": [
+        {
+          "name": "targets",
+          "ts_type": "Path[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "repo_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "vault_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "strict",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "True"
+        },
+        {
+          "name": "fix",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "scripts/sanitize_check.py",
+      "line": 1082,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}

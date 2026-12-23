@@ -705,6 +705,7 @@ fn init_patterns_repo(
 
 #[pymodule]
 #[pyo3(name = "_native")]
+#[cfg(feature = "extension")]
 fn native_module(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(get_plugin_data_dir, m)?)?;
     m.add_function(wrap_pyfunction!(normalize_shadow_view, m)?)?;

@@ -1,0 +1,80 @@
+{"fn": "normalize_shadow_view", "args": ["hello world"]}
+{"fn": "normalize_shadow_view", "args": ["a​b­c⁠d"]}
+{"fn": "normalize_shadow_view", "args": ["<!-- hidden -->visible"]}
+{"fn": "normalize_shadow_view", "args": ["before <!--\nmulti\nline\n--> after"]}
+{"fn": "normalize_shadow_view", "args": ["ＡＢＣ"]}
+{"fn": "normalize_shadow_view", "args": ["zero﻿width"]}
+{"fn": "normalize_shadow_view", "args": ["tag󠀁char"]}
+{"fn": "normalize_shadow_view", "args": ["plain͏text"]}
+{"fn": "normalize_shadow_view", "args": [""]}
+{"fn": "collect_repo_link_targets", "args": [""]}
+{"fn": "collect_repo_link_targets", "args": ["/no/such/repo"]}
+{"fn": "collect_repo_link_targets", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo"]}
+{"fn": "collect_repo_link_targets", "args": [5]}
+{"fn": "collect_repo_link_targets", "args": [null]}
+{"fn": "detect_private_entity_wikilinks", "args": ["Wiki: [[wiki/entities/Grand Trunk]] and [[wiki/entities/Cloud Run|Cloud Run]]\nBare [[Grand Trunk]] and [[Private Sponsor]] and [[Clean Note]]\nOther [[wiki/entities/Hidden|Hidden]] and [[wiki/entities/Other Team]]\nCode `[[wiki/entities/Grand Trunk]]`\n```\n[[wiki/entities/Grand Trunk]]\n```\nExternal [[https://example.com]] and [[wiki/entities/Grand Trunk#frag|Alias]]\n"]}
+{"fn": "detect_private_entity_wikilinks", "args": ["Wiki: [[wiki/entities/Grand Trunk]] and [[wiki/entities/Cloud Run|Cloud Run]]\nBare [[Grand Trunk]] and [[Private Sponsor]] and [[Clean Note]]\nOther [[wiki/entities/Hidden|Hidden]] and [[wiki/entities/Other Team]]\nCode `[[wiki/entities/Grand Trunk]]`\n```\n[[wiki/entities/Grand Trunk]]\n```\nExternal [[https://example.com]] and [[wiki/entities/Grand Trunk#frag|Alias]]\n", null, ["Clean Note"]]}
+{"fn": "detect_private_entity_wikilinks", "args": ["Wiki: [[wiki/entities/Grand Trunk]] and [[wiki/entities/Cloud Run|Cloud Run]]\nBare [[Grand Trunk]] and [[Private Sponsor]] and [[Clean Note]]\nOther [[wiki/entities/Hidden|Hidden]] and [[wiki/entities/Other Team]]\nCode `[[wiki/entities/Grand Trunk]]`\n```\n[[wiki/entities/Grand Trunk]]\n```\nExternal [[https://example.com]] and [[wiki/entities/Grand Trunk#frag|Alias]]\n", null, []]}
+{"fn": "detect_private_entity_wikilinks", "args": ["'[[entities/Grand Trunk|GT]]'"]}
+{"fn": "detect_private_entity_wikilinks", "args": ["[[Missing Entity]]"]}
+{"fn": "detect_private_entity_wikilinks", "args": [""]}
+{"fn": "detect_private_entity_wikilinks", "args": ["Wiki: [[wiki/entities/Grand Trunk]] and [[wiki/entities/Cloud Run|Cloud Run]]\nBare [[Grand Trunk]] and [[Private Sponsor]] and [[Clean Note]]\nOther [[wiki/entities/Hidden|Hidden]] and [[wiki/entities/Other Team]]\nCode `[[wiki/entities/Grand Trunk]]`\n```\n[[wiki/entities/Grand Trunk]]\n```\nExternal [[https://example.com]] and [[wiki/entities/Grand Trunk#frag|Alias]]\n", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/vault"]}
+{"fn": "detect_private_entity_wikilinks", "args": ["Wiki: [[wiki/entities/Grand Trunk]] and [[wiki/entities/Cloud Run|Cloud Run]]\nBare [[Grand Trunk]] and [[Private Sponsor]] and [[Clean Note]]\nOther [[wiki/entities/Hidden|Hidden]] and [[wiki/entities/Other Team]]\nCode `[[wiki/entities/Grand Trunk]]`\n```\n[[wiki/entities/Grand Trunk]]\n```\nExternal [[https://example.com]] and [[wiki/entities/Grand Trunk#frag|Alias]]\n", 5]}
+{"fn": "detect_private_entity_wikilinks", "args": ["Wiki: [[wiki/entities/Grand Trunk]] and [[wiki/entities/Cloud Run|Cloud Run]]\nBare [[Grand Trunk]] and [[Private Sponsor]] and [[Clean Note]]\nOther [[wiki/entities/Hidden|Hidden]] and [[wiki/entities/Other Team]]\nCode `[[wiki/entities/Grand Trunk]]`\n```\n[[wiki/entities/Grand Trunk]]\n```\nExternal [[https://example.com]] and [[wiki/entities/Grand Trunk#frag|Alias]]\n", null, "Clean Note"]}
+{"fn": "detect_private_entity_wikilinks", "args": ["Wiki: [[wiki/entities/Grand Trunk]] and [[wiki/entities/Cloud Run|Cloud Run]]\nBare [[Grand Trunk]] and [[Private Sponsor]] and [[Clean Note]]\nOther [[wiki/entities/Hidden|Hidden]] and [[wiki/entities/Other Team]]\nCode `[[wiki/entities/Grand Trunk]]`\n```\n[[wiki/entities/Grand Trunk]]\n```\nExternal [[https://example.com]] and [[wiki/entities/Grand Trunk#frag|Alias]]\n", null, 5]}
+{"fn": "detect_private_entity_wikilinks", "args": [5]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\r\ntype: pattern\r\ntitle: R\r\nsources:\r\n  - raw/note.md\r\n  - Clean Note.md\r\nx-kc-corroborates:\r\n  - wiki/entities/Grand Trunk.md\r\n  - Clean Note.md\r\nauthors:\r\n  - human:jdoe\r\n  - human:cloud-ce\r\naliases:\r\n  - RT\r\n---\r\nBody [[wiki/entities/Grand Trunk|GT]]\r\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\r\ntype: pattern\r\ntitle: R\r\nsources:\r\n  - raw/note.md\r\n  - Clean Note.md\r\nx-kc-corroborates:\r\n  - wiki/entities/Grand Trunk.md\r\n  - Clean Note.md\r\nauthors:\r\n  - human:jdoe\r\n  - human:cloud-ce\r\naliases:\r\n  - RT\r\n---\r\nBody [[wiki/entities/Grand Trunk|GT]]\r\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources: [raw/note.md, Clean Note.md]\nx-kc-corroborates: [wiki/entities/Grand Trunk.md, Clean Note] # c\nx-kc-complements:\n  - 'human:other'\n---\nBody\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources: [raw/note.md, Clean Note.md]\nx-kc-corroborates: [wiki/entities/Grand Trunk.md, Clean Note] # c\nx-kc-complements:\n  - 'human:other'\n---\nBody\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources: []\n---\nTable | [[wiki/entities/Grand Trunk\\|GT]] | [[wiki/entities/Grand Trunk]] |\nEscaped again [[wiki/entities/Grand Trunk\\|Grand Trunk Co]]\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources: []\n---\nTable | [[wiki/entities/Grand Trunk\\|GT]] | [[wiki/entities/Grand Trunk]] |\nEscaped again [[wiki/entities/Grand Trunk\\|Grand Trunk Co]]\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["﻿---\r\ntype: pattern\r\nsources:\r\n  - raw/x.md\r\n---\r\nAfter CRLF [[wiki/entities/Grand Trunk]]\r\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["﻿---\r\ntype: pattern\r\nsources:\r\n  - raw/x.md\r\n---\r\nAfter CRLF [[wiki/entities/Grand Trunk]]\r\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\n---\nCode `[[wiki/entities/Grand Trunk]]` stays; span\n```\n[[wiki/entities/Cloud Run]]\n```\nReal [[wiki/entities/Grand Trunk#frag|GT]] and [[Cloud Run]] and [[Missing Public]]\nPublic path [[wiki/entities/Cloud Run]]\nUnmapped [[wiki/entities/Unknown Co]]\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\n---\nCode `[[wiki/entities/Grand Trunk]]` stays; span\n```\n[[wiki/entities/Cloud Run]]\n```\nReal [[wiki/entities/Grand Trunk#frag|GT]] and [[Cloud Run]] and [[Missing Public]]\nPublic path [[wiki/entities/Cloud Run]]\nUnmapped [[wiki/entities/Unknown Co]]\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\n---\nPrivate [[raw/note]] and [[wiki/sources/Source One|src]] and [[wiki/synthesis/Synthesis One]]\nSkill [[wiki/skill-impact]] and [[sources/x]] and [[synthesis/y]]\nBare [[Grand Trunk]] and [[Source One]] and [[Private Sponsor]]\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\n---\nPrivate [[raw/note]] and [[wiki/sources/Source One|src]] and [[wiki/synthesis/Synthesis One]]\nSkill [[wiki/skill-impact]] and [[sources/x]] and [[synthesis/y]]\nBare [[Grand Trunk]] and [[Source One]] and [[Private Sponsor]]\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\n---\nHuman human:jdoe and \"human:other\" and 'human:third' and human:cloud-ce\nAcmeCorp and acmecorp and Northwind and Contoso and Fabrikam\nNames: Acme Corp, Grand Trunk, Cloud Run\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\n---\nHuman human:jdoe and \"human:other\" and 'human:third' and human:cloud-ce\nAcmeCorp and acmecorp and Northwind and Contoso and Fabrikam\nNames: Acme Corp, Grand Trunk, Cloud Run\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\n---\nEntangled [[wiki/entities/Grand Trunk|Grand Trunk Co]] and [[wiki/entities/Cloud Run|Cloud]] and [[domain/thing]]\nTable [[wiki/entities/Grand Trunk\\|GT|x]]\nHTTP [[https://example.com]] [[http://x]] [[file:///tmp/a]]\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\n---\nEntangled [[wiki/entities/Grand Trunk|Grand Trunk Co]] and [[wiki/entities/Cloud Run|Cloud]] and [[domain/thing]]\nTable [[wiki/entities/Grand Trunk\\|GT|x]]\nHTTP [[https://example.com]] [[http://x]] [[file:///tmp/a]]\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["no frontmatter [[wiki/entities/Grand Trunk|GT]]\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["no frontmatter [[wiki/entities/Grand Trunk|GT]]\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": [""]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\n---\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\n---\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\nmalformed\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\nmalformed\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources:\n  - raw/a.md\n\n# header\n  - raw/b.md\n  - Clean Note.md\n---\nBody\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources:\n  - raw/a.md\n\n# header\n  - raw/b.md\n  - Clean Note.md\n---\nBody\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources:\n  - raw/a.md\n\n  - raw/b.md\n---\nBody\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources:\n  - raw/a.md\n\n  - raw/b.md\n---\nBody\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nx-kc-supersedes: [raw/a.md]\n---\nBody\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nx-kc-supersedes: [raw/a.md]\n---\nBody\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nx-kc-contradicts:\n- raw/a.md\n---\nBody\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nx-kc-contradicts:\n- raw/a.md\n---\nBody\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources: [\n  raw/a.md,\n  Clean Note,\n]\n---\nBody\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\nsources: [\n  raw/a.md,\n  Clean Note,\n]\n---\nBody\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\naliases: [\n  RT,\n  'RT 2',\n]\n---\nBody [[RT]]\n"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["---\ntype: pattern\naliases: [\n  RT,\n  'RT 2',\n]\n---\nBody [[RT]]\n", null, ["Clean Note"]]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["body", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/vault"]}
+{"fn": "rewrite_private_entity_wikilinks", "args": ["body", 5]}
+{"fn": "rewrite_private_entity_wikilinks", "args": [5]}
+{"fn": "scan_markdown_file", "args": [""]}
+{"fn": "scan_markdown_file", "args": ["/no/such/file.md"]}
+{"fn": "scan_markdown_file", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo"]}
+{"fn": "scan_markdown_file", "args": [5]}
+{"fn": "scan_markdown_file", "args": [null]}
+{"fn": "scan_markdown_file", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo"]}
+{"fn": "scan_markdown_file", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo", ["Clean Note"], ["AcmeCorp"], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/vault", false]}
+{"fn": "run_sanitize_check", "args": [[]]}
+{"fn": "run_sanitize_check", "args": [[], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo"]}
+{"fn": "run_sanitize_check", "args": [[], null, null, false, false]}
+{"fn": "run_sanitize_check", "args": [["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo"]]}
+{"fn": "run_sanitize_check", "args": [["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo"], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo"]}
+{"fn": "run_sanitize_check", "args": [["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo"], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/shared-repo", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/sc-record-home/vault", false, true]}
+{"fn": "run_sanitize_check", "args": [[5]]}
+{"fn": "run_sanitize_check", "args": [5]}
+{"fn": "run_sanitize_check", "args": [[""]]}

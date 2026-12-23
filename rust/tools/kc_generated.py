@@ -18,7 +18,10 @@ rust-anything 3.3.0 does not generate pathlib.Path conversions or the license
 header required by this repository. Its refresh command overwrites generated
 files, so those additions must never be hand-maintained in generated output.
 
-Usage: python3 rust/tools/kc_generated.py [--check] <hook-crate>
+Usage: python3 rust/tools/kc_generated.py [--check] <crate-dir>
+
+Works on any generated PyO3 crate in this repository: the Python package is
+found under <crate-dir>/python/*/__init__.py.
 """
 from __future__ import annotations
 
@@ -44,14 +47,13 @@ FROM_PY_PATH = '''    if let Ok(path_type) = obj
         .py()
         .import("pathlib")
         .and_then(|module| module.getattr("Path"))
+        && obj.is_instance(&path_type).map_err(|e| e.to_string())?
     {
-        if obj.is_instance(&path_type).map_err(|e| e.to_string())? {
-            let path = obj
-                .call_method0("__fspath__")
-                .and_then(|value| value.extract::<String>())
-                .map_err(|e| e.to_string())?;
-            return Ok(json!({"$path": path}));
-        }
+        let path = obj
+            .call_method0("__fspath__")
+            .and_then(|value| value.extract::<String>())
+            .map_err(|e| e.to_string())?;
+        return Ok(json!({"$path": path}));
     }
 '''
 
@@ -105,7 +107,10 @@ def main() -> None:
     parser.add_argument("crate", type=Path)
     args = parser.parse_args()
     pyconv = args.crate / "src/pyconv.rs"
-    shim = args.crate / "python/log_tool_failure_rs/__init__.py"
+    shims = sorted((args.crate / "python").glob("*/__init__.py"))
+    if len(shims) != 1:
+        raise SystemExit(f"expected one Python package under {args.crate / 'python'}, found {len(shims)}")
+    shim = shims[0]
     updates = {
         pyconv: patch_pyconv(pyconv.read_text()),
         shim: patch_shim(shim.read_text()),
