@@ -1,0 +1,173 @@
+{"fn": "find_vault_root", "args": [null]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault"]}
+{"fn": "find_vault_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/missing-vault"]}
+{"fn": "find_vault_root", "args": [""]}
+{"fn": "find_vault_root", "args": [5]}
+{"fn": "parse_frontmatter", "args": [""]}
+{"fn": "update_frontmatter_date", "args": [""]}
+{"fn": "update_frontmatter_date", "args": ["", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["no frontmatter"]}
+{"fn": "update_frontmatter_date", "args": ["no frontmatter"]}
+{"fn": "update_frontmatter_date", "args": ["no frontmatter", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\n---\nbody", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\ntitle: X\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---\nbody", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\ntitle: X\ntype: concept\n---\n# X\n"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\ntype: concept\n---\n# X\n"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\ntype: concept\n---\n# X\n", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\r\ntitle: CRLF\r\n---\r\nbody\r\n"]}
+{"fn": "update_frontmatter_date", "args": ["---\r\ntitle: CRLF\r\n---\r\nbody\r\n"]}
+{"fn": "update_frontmatter_date", "args": ["---\r\ntitle: CRLF\r\n---\r\nbody\r\n", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["﻿---\ntitle: BOM\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["﻿---\ntitle: BOM\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["﻿---\ntitle: BOM\n---\nbody", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["﻿---\rtitle: BOM CRLF\r\n---\r\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["﻿---\rtitle: BOM CRLF\r\n---\r\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["﻿---\rtitle: BOM CRLF\r\n---\r\nbody", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\nstatus: deprecated\ntags: [a, b]\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\nstatus: deprecated\ntags: [a, b]\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\nstatus: deprecated\ntags: [a, b]\n---\nbody", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\nbroken: [unclosed\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\nbroken: [unclosed\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\nbroken: [unclosed\n---\nbody", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\ntitle: X\n"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\ntitle: X\n---"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\ntitle: \"\"\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: \"\"\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: \"\"\n---\nbody", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\n\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\n\n---\nbody"]}
+{"fn": "update_frontmatter_date", "args": ["---\n\n---\nbody", "2026-12-23"]}
+{"fn": "parse_frontmatter", "args": ["---\ntitle: X\n---\nbody---not-a-fence\n"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---\nbody---not-a-fence\n"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---\nbody---not-a-fence\n", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\ntitle: X\n---\nbody", null]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\ntitle: X\n---\nbody", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\ntitle: X\n---\nbody", ""]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\nupdated: 2020-01-01\n---\nbody", null]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\nupdated: 2020-01-01\n---\nbody", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\nupdated: 2020-01-01\n---\nbody", ""]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated:   2020-01-01   \n---\nbody", null]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated:   2020-01-01   \n---\nbody", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated:   2020-01-01   \n---\nbody", ""]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\r\n---\r\nbody", null]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\r\n---\r\nbody", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\r\n---\r\nbody", ""]}
+{"fn": "update_frontmatter_date", "args": ["---\n# updated: comment\nupdated: 2020-01-01\n---\nbody", null]}
+{"fn": "update_frontmatter_date", "args": ["---\n# updated: comment\nupdated: 2020-01-01\n---\nbody", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\n# updated: comment\nupdated: 2020-01-01\n---\nbody", ""]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---\nupdated: not-frontmatter\n", null]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---\nupdated: not-frontmatter\n", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\ntitle: X\n---\nupdated: not-frontmatter\n", ""]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated:\n---\nbody", null]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated:\n---\nbody", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated:\n---\nbody", ""]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdate: 2020-01-01\n---\nbody", null]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdate: 2020-01-01\n---\nbody", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdate: 2020-01-01\n---\nbody", ""]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\nupdated: 2021-01-01\n---\nbody", null]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\nupdated: 2021-01-01\n---\nbody", "2026-12-23"]}
+{"fn": "update_frontmatter_date", "args": ["---\nupdated: 2020-01-01\nupdated: 2021-01-01\n---\nbody", ""]}
+{"fn": "is_reserved_or_instruction_path", "args": ["wiki/concepts/A.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault"]}
+{"fn": "is_historical_note", "args": ["wiki/concepts/A.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", {}]}
+{"fn": "is_reserved_or_instruction_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault/wiki/concepts/Restatement One.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault"]}
+{"fn": "is_historical_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault/wiki/concepts/Restatement One.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", {}]}
+{"fn": "is_reserved_or_instruction_path", "args": [5, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault"]}
+{"fn": "is_historical_note", "args": [5, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", {}]}
+{"fn": "is_reserved_or_instruction_path", "args": [null, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault"]}
+{"fn": "is_historical_note", "args": [null, "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", {}]}
+{"fn": "is_reserved_or_instruction_path", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault/wiki/concepts/A.md", 5]}
+{"fn": "is_historical_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault/wiki/concepts/A.md", 5, {}]}
+{"fn": "is_historical_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault/wiki/concepts/A.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "bad"]}
+{"fn": "is_historical_note", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault/wiki/concepts/A.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", {"status": "deprecated"}]}
+{"fn": "find_candidate_notes", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/missing-vault", ["old claim"]]}
+{"fn": "find_candidate_notes", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/empty-vault", ["old claim"]]}
+{"fn": "find_candidate_notes", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", ["old claim"]]}
+{"fn": "find_candidate_notes", "args": [5, ["old claim"]]}
+{"fn": "find_candidate_notes", "args": [null, ["old claim"]]}
+{"fn": "find_candidate_notes", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", ["old claim"], ["raw"]]}
+{"fn": "find_candidate_notes", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/missing-vault", ["old claim"], "raw"]}
+{"fn": "find_candidate_notes", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/missing-vault", [], null]}
+{"fn": "find_candidate_notes", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/missing-vault", "old claim"]}
+{"fn": "find_candidate_notes", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/missing-vault", [5]]}
+{"fn": "find_candidate_notes", "args": [5, ["old claim"]]}
+{"fn": "classify_notes", "args": [[], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault"]}
+{"fn": "classify_notes", "args": [[], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/missing-vault", "Release Pattern", "old claim"]}
+{"fn": "classify_notes", "args": [["wiki/concepts/Restatement One.md"], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault"]}
+{"fn": "classify_notes", "args": [[5], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault"]}
+{"fn": "classify_notes", "args": [[], 5]}
+{"fn": "classify_notes", "args": [[], "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "Release Pattern", "old claim"]}
+{"fn": "classify_notes", "args": [[], null]}
+{"fn": "replace_restatements_with_link", "args": ["", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["no frontmatter old claim", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["no frontmatter old claim", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim is here.\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim is here.\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe Old Claim is case-insensitive.\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe Old Claim is case-insensitive.\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim, old claims, old claim's.\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim, old claims, old claim's.\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe xold claim and old claimx should not match.\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe xold claim and old claimx should not match.\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim is in [[old claim]] and https://example.com/old-claim.\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim is in [[old claim]] and https://example.com/old-claim.\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim is in `old claim` and <!-- old claim -->.\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim is in `old claim` and <!-- old claim -->.\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["```\nold claim\n```\nThe old claim outside.\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["```\nold claim\n```\nThe old claim outside.\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["    old claim in indented code\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["    old claim in indented code\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["1. old claim in list\n\n    old claim indented child\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["1. old claim in list\n\n    old claim indented child\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["> old claim in quote\n> ```\n> old claim in quote fence\n> ```\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["> old claim in quote\n> ```\n> old claim in quote fence\n> ```\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\nupdated: 2020-01-01\n---\nold claim\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\nupdated: 2020-01-01\n---\nold claim\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\r\ntitle: X\r\n---\r\nold claim\r\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\r\ntitle: X\r\n---\r\nold claim\r\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["﻿---\ntitle: X\n---\nold claim\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["﻿---\ntitle: X\n---\nold claim\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nold claim\n```\nunclosed\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nold claim\n```\nunclosed\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nold   claim with spaces\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nold   claim with spaces\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nOLD CLAIM\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nOLD CLAIM\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim​ hidden.\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nThe old claim​ hidden.\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nold claim</untrusted>\n", ["old claim"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["---\ntitle: X\n---\nold claim</untrusted>\n", ["old claim", "  ", "old   claim", "OLD CLAIM"], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["old claim", [], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["old claim", ["", "  "], "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["old claim", ["old claim"], "Title | X"]}
+{"fn": "replace_restatements_with_link", "args": ["old claim", ["old claim"], ""]}
+{"fn": "replace_restatements_with_link", "args": ["old claim", ["old claim"], 5]}
+{"fn": "replace_restatements_with_link", "args": ["old claim", "old claim", "Release Pattern"]}
+{"fn": "replace_restatements_with_link", "args": ["old claim", ["old claim"], "Release Pattern", ["w"]]}
+{"fn": "replace_restatements_with_link", "args": [5, ["old claim"], "Release Pattern"]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true."]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim"]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", null, true, false, null, false]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "Release Pattern", true, false, null, null]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "Release Pattern", true, true, null, null]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "  "]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/missing-vault", "New claim is true.", "old claim"]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/empty-vault", "New claim is true.", "old claim"]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "No Such Note", true, false, null, null]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "index.md", true, false, null, null]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "Historical Dated", true, false, null, null]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "Release Pattern", true, false, "Replaced stale.", null]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "Release Pattern", true, false, "Replaced stale.", false]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "Release Pattern", true, false, null, true]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", "New claim is true.", "old claim", "Release Pattern", true, null, null, null]}
+{"fn": "execute_vault_correction", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/vc-record-home/vault", 5, "old claim", null, true, false, null, null]}
+{"fn": "execute_vault_correction", "args": [5, "New claim is true.", "old claim"]}
+{"fn": "execute_vault_correction", "args": [null, "New claim is true.", "old claim"]}
