@@ -1,0 +1,22 @@
+{"fn": "detect_installed_harnesses", "args": []}
+{"fn": "detect_installed_harnesses", "args": [null]}
+{"fn": "detect_installed_harnesses", "args": ["~/harness-home"]}
+{"fn": "detect_installed_harnesses", "args": [5]}
+{"fn": "detect_installed_harnesses", "args": [true]}
+{"fn": "detect_installed_harnesses", "args": [["~/harness-home"]]}
+{"fn": "install_global_plugin", "args": []}
+{"fn": "install_global_plugin", "args": [null, null, null, true]}
+{"fn": "install_global_plugin", "args": [null, null, null, false]}
+{"fn": "install_global_plugin", "args": [null, null, null, true, "sync"]}
+{"fn": "install_global_plugin", "args": [null, null, null, true, "wikiskill"]}
+{"fn": "install_global_plugin", "args": [null, null, null, true, "bogus"]}
+{"fn": "install_global_plugin", "args": [null, null, null, true, null, "sync"]}
+{"fn": "install_global_plugin", "args": [null, null, null, true, true]}
+{"fn": "install_global_plugin", "args": [null, null, null, true, false, true]}
+{"fn": "install_global_plugin", "args": ["~/some-repo"]}
+{"fn": "install_global_plugin", "args": [null, "/tmp/some-target"]}
+{"fn": "install_global_plugin", "args": [null, null, "~/some-home"]}
+{"fn": "install_global_plugin", "args": [5]}
+{"fn": "install_global_plugin", "args": [null, 5]}
+{"fn": "sync_repo_marketplace_bundle", "args": ["~/some-repo"]}
+{"fn": "sync_repo_marketplace_bundle", "args": [5]}

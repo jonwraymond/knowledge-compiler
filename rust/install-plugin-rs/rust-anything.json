@@ -1,0 +1,111 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/install_plugin.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "install-plugin-rs",
+  "exports": [
+    {
+      "name": "detect_installed_harnesses",
+      "file": "scripts/install_plugin.py",
+      "line": 188,
+      "params": [
+        {
+          "name": "home_dir",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "install_global_plugin",
+      "file": "scripts/install_plugin.py",
+      "line": 216,
+      "params": [
+        {
+          "name": "repo_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "target_plugin_dir",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "home_dir",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "preserve_existing_hooks",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "True"
+        },
+        {
+          "name": "enable_hooks",
+          "ts_type": "string | boolean | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "disable_hooks",
+          "ts_type": "string | boolean | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sync_repo_marketplace_bundle",
+      "file": "scripts/install_plugin.py",
+      "line": 517,
+      "params": [
+        {
+          "name": "repo_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "dict",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "main",
+      "file": "scripts/install_plugin.py",
+      "line": 625,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ]
+}
