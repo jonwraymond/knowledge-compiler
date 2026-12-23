@@ -1,0 +1,216 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/scratch",
+  "unit": "scripts/federation_provider.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "federation-provider-rs",
+  "exports": [
+    {
+      "name": "detect_canonical_products",
+      "file": "scripts/federation_provider.py",
+      "line": 102,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_ce_patterns_root",
+      "file": "scripts/federation_provider.py",
+      "line": 112,
+      "params": [
+        {
+          "name": "explicit_path",
+          "ts_type": "string | Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "Path",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "list_ce_patterns_catalog",
+      "file": "scripts/federation_provider.py",
+      "line": 132,
+      "params": [
+        {
+          "name": "ce_patterns_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "Record<string, unknown>[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalize_okf_concept_id",
+      "file": "scripts/federation_provider.py",
+      "line": 189,
+      "params": [
+        {
+          "name": "title_or_stem",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "defang_non_allowlisted_links",
+      "file": "scripts/federation_provider.py",
+      "line": 197,
+      "params": [
+        {
+          "name": "markdown_text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "allowlisted_domains",
+          "ts_type": "tuple",
+          "optional": true,
+          "rest": false,
+          "default": "DEFAULT_ALLOWLISTED_DOMAINS"
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "polish_markdown_for_okf_export",
+      "file": "scripts/federation_provider.py",
+      "line": 241,
+      "params": [
+        {
+          "name": "markdown_body",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolve_caller_ldap",
+      "file": "scripts/federation_provider.py",
+      "line": 301,
+      "params": [],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "sanitize_query_for_federation",
+      "file": "scripts/federation_provider.py",
+      "line": 316,
+      "params": [
+        {
+          "name": "query",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "obsidian_vault_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "verify_ce_patterns_isolation",
+      "file": "scripts/federation_provider.py",
+      "line": 469,
+      "params": [
+        {
+          "name": "note_path",
+          "ts_type": "Path",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "ce_patterns_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "obsidian_vault_root",
+          "ts_type": "Path | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "tuple",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "run_portable_federated_query",
+      "file": "scripts/federation_provider.py",
+      "line": 545,
+      "reason": "takes `**kwargs`"
+    },
+    {
+      "name": "FederationProvider",
+      "file": "scripts/federation_provider.py",
+      "line": 452,
+      "reason": "class: decorated with `@runtime_checkable`, inherits from Protocol, public class attribute `display_name`, public class attribute `provider_id`"
+    },
+    {
+      "name": "LocalGitPatternProvider",
+      "file": "scripts/federation_provider.py",
+      "line": 502,
+      "reason": "class: public attribute `patterns_root`, public attribute `vault_root`, public class attribute `display_name`, public class attribute `provider_id`"
+    }
+  ]
+}

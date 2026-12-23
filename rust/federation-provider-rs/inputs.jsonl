@@ -1,0 +1,63 @@
+{"fn": "detect_canonical_products", "args": [""]}
+{"fn": "detect_canonical_products", "args": ["No products mentioned here."]}
+{"fn": "detect_canonical_products", "args": ["Use BigQuery and Cloud Run."]}
+{"fn": "detect_canonical_products", "args": ["Google Kubernetes Engine and GKE and kubernetes."]}
+{"fn": "detect_canonical_products", "args": ["Vertex AI and ADK and Gemini and Model Armor."]}
+{"fn": "detect_canonical_products", "args": ["Cloud SQL, AlloyDB, Spanner, Cloud Spanner."]}
+{"fn": "detect_canonical_products", "args": ["PUB/SUB and Memorystore and Cloud Storage and GCS."]}
+{"fn": "detect_canonical_products", "args": ["Apigee and DMS and Migration Center and Security Command Center."]}
+{"fn": "detect_canonical_products", "args": ["Cloud Workstations and Cloud KMS."]}
+{"fn": "detect_canonical_products", "args": ["bigquery on a boundary: BigQueryTable and xBigQuery and BigQuery."]}
+{"fn": "detect_canonical_products", "args": ["Public with Kubernetes."]}
+{"fn": "resolve_ce_patterns_root", "args": [null]}
+{"fn": "resolve_ce_patterns_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/patterns-explicit"]}
+{"fn": "resolve_ce_patterns_root", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/missing-patterns"]}
+{"fn": "resolve_ce_patterns_root", "args": [""]}
+{"fn": "list_ce_patterns_catalog", "args": [null]}
+{"fn": "list_ce_patterns_catalog", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/shared-okf-patterns"]}
+{"fn": "list_ce_patterns_catalog", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/patterns-explicit"]}
+{"fn": "list_ce_patterns_catalog", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/patterns-empty"]}
+{"fn": "list_ce_patterns_catalog", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/missing-patterns"]}
+{"fn": "normalize_okf_concept_id", "args": [""]}
+{"fn": "normalize_okf_concept_id", "args": ["Clean Concept"]}
+{"fn": "normalize_okf_concept_id", "args": ["Clean Concept.md"]}
+{"fn": "normalize_okf_concept_id", "args": ["  [Alias] Not a Link  "]}
+{"fn": "normalize_okf_concept_id", "args": ["Release Pattern [draft]"]}
+{"fn": "normalize_okf_concept_id", "args": ["McKinsey & Co. / 2026"]}
+{"fn": "normalize_okf_concept_id", "args": ["UPPER CASE"]}
+{"fn": "normalize_okf_concept_id", "args": ["!!!"]}
+{"fn": "normalize_okf_concept_id", "args": ["a.md.md"]}
+{"fn": "defang_non_allowlisted_links", "args": [""]}
+{"fn": "defang_non_allowlisted_links", "args": ["Plain text with no links."]}
+{"fn": "defang_non_allowlisted_links", "args": ["[ok](https://cloud.google.com/x) and [bad](https://evil.example.com/x)"]}
+{"fn": "defang_non_allowlisted_links", "args": ["[insecure](http://example.com/x) and [bad2](https://bad.example.org/y)"]}
+{"fn": "defang_non_allowlisted_links", "args": ["Bare https://github.com/a/b and https://evil.example.com/c."]}
+{"fn": "defang_non_allowlisted_links", "args": ["Bare http://insecure.example.com/path, and (https://docs.google.com/x)."]}
+{"fn": "defang_non_allowlisted_links", "args": ["Domain suffix https://sub.cloud.google.com/x and https://notcloud.google.com/x."]}
+{"fn": "defang_non_allowlisted_links", "args": ["[label](https://okf.md/x) plus bare https://okf.md/y."]}
+{"fn": "defang_non_allowlisted_links", "args": ["[trail](https://example.com/a.b,c;d:)"]}
+{"fn": "defang_non_allowlisted_links", "args": ["[ftp](ftp://example.com/x)"]}
+{"fn": "defang_non_allowlisted_links", "args": ["[custom](https://custom.example.com/x) and [ok](https://allowed.test/y)", ["allowed.test"]]}
+{"fn": "polish_markdown_for_okf_export", "args": [""]}
+{"fn": "polish_markdown_for_okf_export", "args": ["Body text with [[Target|Alias]] and [[Other]]."]}
+{"fn": "polish_markdown_for_okf_export", "args": ["Body text with [[folder/Deep Note]] and `code`."]}
+{"fn": "polish_markdown_for_okf_export", "args": ["Keep this.\n\n---\n## 🔗 Related Notes\n- [[One]]\n- [[Two]]\n"]}
+{"fn": "polish_markdown_for_okf_export", "args": ["Before\n## Related Notes and Vault Assets\nstuff"]}
+{"fn": "polish_markdown_for_okf_export", "args": ["Code ```\n[[Inside Fence|Fence Alias]]\n``` and [[Outside|Alias]]."]}
+{"fn": "polish_markdown_for_okf_export", "args": ["### Related notes\nall gone"]}
+{"fn": "polish_markdown_for_okf_export", "args": ["Nothing to polish here."]}
+{"fn": "resolve_caller_ldap", "args": []}
+{"fn": "sanitize_query_for_federation", "args": [""]}
+{"fn": "sanitize_query_for_federation", "args": ["AcmeCorp releases Cloud Run patterns"]}
+{"fn": "sanitize_query_for_federation", "args": ["Northwind data and Contoso notes"]}
+{"fn": "sanitize_query_for_federation", "args": ["secret base salary details"]}
+{"fn": "sanitize_query_for_federation", "args": ["check /home/alice/work/file.txt and /Users/bob/x"]}
+{"fn": "sanitize_query_for_federation", "args": ["AcmeCorp and Cloud Run at /home/alice/work/file.txt with base salary"]}
+{"fn": "sanitize_query_for_federation", "args": ["No sensitive terms here."]}
+{"fn": "sanitize_query_for_federation", "args": ["Fabrikam, Soylent Corp, BigQuery"]}
+{"fn": "sanitize_query_for_federation", "args": ["AcmeCorp notes", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/ObsidianVault"]}
+{"fn": "sanitize_query_for_federation", "args": ["AcmeCorp notes", null]}
+{"fn": "verify_ce_patterns_isolation", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/shared-okf-patterns/wiki/concepts/Clean Concept.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/shared-okf-patterns", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/ObsidianVault"]}
+{"fn": "verify_ce_patterns_isolation", "args": ["/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/ObsidianVault/wiki/concepts/Note One.md", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/shared-okf-patterns", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/ObsidianVault"]}
+{"fn": "verify_ce_patterns_isolation", "args": ["", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/shared-okf-patterns", "/home/hermes-exec/workspace/rust-anything-work/knowledge-compiler/fed-record-home/ObsidianVault"]}
+{"fn": "verify_ce_patterns_isolation", "args": [null, null, null]}
