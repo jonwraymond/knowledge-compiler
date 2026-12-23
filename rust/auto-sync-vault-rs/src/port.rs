@@ -13,13 +13,11 @@
 
 #![forbid(unsafe_code)]
 
-mod gitops;
-mod merge;
-mod proc;
-mod pypath;
-mod pystr;
-mod pytext;
 mod sync;
+
+// Shared with session-sync-rs (plain crate, no PyO3): two rust-anything
+// crates cannot link each other because both export `PyInit__native`.
+use kc_vault_shared::{gitops, merge, proc, pypath};
 
 use serde_json::Value;
 

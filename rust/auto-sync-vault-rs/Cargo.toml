@@ -18,6 +18,9 @@ serde_json = { version = "1", features = ["preserve_order", "float_roundtrip", "
 ryu = "1"
 sha2 = "0.10"
 
+# Shared vault helpers (plain crate shared with session-sync-rs).
+kc-vault-shared = { path = "../kc-vault-shared" }
+
 [profile.release]
 lto = true
 

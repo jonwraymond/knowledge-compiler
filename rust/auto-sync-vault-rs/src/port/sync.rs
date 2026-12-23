@@ -9,16 +9,16 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 
-use super::gitops::{
+use kc_vault_shared::gitops::{
     get_active_branch, has_in_progress_git_operation, has_origin_remote, rebase_onto_origin,
 };
-use super::proc::{has_output, run_cmd};
-use super::pypath::{
+use kc_vault_shared::proc::{has_output, run_cmd};
+use kc_vault_shared::pypath::{
     exists, is_file, path_join_str, path_marker, path_method, py_expanduser, py_resolve,
     py_type_name, value_string,
 };
-use super::pystr::{py_str, py_truthy};
-use super::pytext::py_strip;
+use kc_vault_shared::pystr::{py_str, py_truthy};
+use kc_vault_shared::pytext::py_strip;
 
 const OKF_STAGE_PATHS: [&str; 8] = [
     "wiki",
@@ -174,7 +174,7 @@ fn check_and_mark_debounce(tag: &str, target_path: &Path, debounce_seconds: f64)
     if made {
         let _ = std::fs::set_permissions(&stamp_dir, std::fs::Permissions::from_mode(0o700));
     } else {
-        stamp_dir = super::pypath::py_tempdir();
+        stamp_dir = kc_vault_shared::pypath::py_tempdir();
     }
     let stamp_file = stamp_dir.join(format!("kc_hook_{tag}_{digest}.stamp"));
     let now = now_seconds();
@@ -210,7 +210,7 @@ fn acquire_vault_lock(vault_path: &Path) -> VaultLock {
         .unwrap_or_else(|| "user".to_string());
     let lock_dirs = [
         get_plugin_data_dir().join("locks"),
-        super::pypath::py_tempdir().join(format!("kc-locks-{uid_part}")),
+        kc_vault_shared::pypath::py_tempdir().join(format!("kc-locks-{uid_part}")),
     ];
     let mut file: Option<File> = None;
     for lock_dir in lock_dirs {
@@ -257,7 +257,7 @@ fn run_vault_lint_fix(vault_path: &Value) {
     let Ok(Some(script)) = find_lint_script() else {
         return;
     };
-    let Some(script_path) = super::pypath::marker_path(&script) else {
+    let Some(script_path) = kc_vault_shared::pypath::marker_path(&script) else {
         return;
     };
     let exe = std::env::current_exe()
