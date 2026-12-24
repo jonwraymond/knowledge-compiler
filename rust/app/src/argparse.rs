@@ -443,17 +443,17 @@ fn sync_subcommand(args: &[String]) -> Option<String> {
 }
 
 fn help_for(command: &str, args: &[String]) -> &'static str {
-    if command == "vault-sync-patterns" {
-        if let Some(sub) = sync_subcommand(args) {
-            return match sub.as_str() {
-                "audit" => SYNC_AUDIT_HELP,
-                "init-repo" => SYNC_INIT_REPO_HELP,
-                "pull" => SYNC_PULL_HELP,
-                "sanitize" => SYNC_SANITIZE_HELP,
-                "share" => SYNC_SHARE_HELP,
-                _ => SYNC_HELP,
-            };
-        }
+    if command == "vault-sync-patterns"
+        && let Some(sub) = sync_subcommand(args)
+    {
+        return match sub.as_str() {
+            "audit" => SYNC_AUDIT_HELP,
+            "init-repo" => SYNC_INIT_REPO_HELP,
+            "pull" => SYNC_PULL_HELP,
+            "sanitize" => SYNC_SANITIZE_HELP,
+            "share" => SYNC_SHARE_HELP,
+            _ => SYNC_HELP,
+        };
     }
     spec(command).map(|c| c.help).unwrap_or("")
 }
@@ -470,6 +470,8 @@ pub fn intercept(argv: &[OsString]) -> Option<ExitCode> {
         } else {
             "<none>"
         };
+        // Legacy launcher wording retained verbatim: the recorded app-cases
+        // assert this exact stderr text for unknown-script traps.
         eprintln!(
             "kc_run: unknown script {}; expected one of: {}",
             common::py_repr_str(name),
@@ -571,11 +573,9 @@ pub fn intercept(argv: &[OsString]) -> Option<ExitCode> {
                 return Some(ExitCode::from(1));
             }
         }
-        "vault-lint" => {
-            if option_value(args, "--dedup-manifest") == Some("") {
-                eprint!("{LINT_EMPTY_MANIFEST_TRACEBACK}");
-                return Some(ExitCode::from(1));
-            }
+        "vault-lint" if option_value(args, "--dedup-manifest") == Some("") => {
+            eprint!("{LINT_EMPTY_MANIFEST_TRACEBACK}");
+            return Some(ExitCode::from(1));
         }
         _ => {}
     }

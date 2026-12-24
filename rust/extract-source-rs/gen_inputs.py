@@ -236,7 +236,6 @@ def targets(home: Path) -> None:
     empty = home / "vault-empty"
     find = home / "vault-find"
     plain = home / "vault-plain"
-    obsidian = home / "ObsidianVault"
 
     # Target not found: absolute, relative, and raw/ fallback.
     add("process_target", str(inbox / "nope.pptx"), str(basic))

@@ -21,7 +21,7 @@ human verification stamping.
   `use_pyyaml=False` for those inputs and no `known-diffs.jsonl` entries remain.
 - **Generated bindings patch.** `src/lib.rs` maps `OKFParseError` to a real
   `ValueError` subclass and converts Python `datetime` / `date` objects through
-  internal `$py_datetime` / `$py_date` markers. `rust/tools/kc_generated.py`
+  internal `$py_datetime` / `$py_date` markers. `rust/tools` (`kc-tools generated`)
   adds the `Path` marker support to `src/pyconv.rs` and the Python shim plus
   the license header; the `FromPy` Path branch is collapsed to a let-chain.
 - **Clock.** `stamp_human_verification(..., at_iso=None)` uses the pinned
@@ -34,11 +34,11 @@ human verification stamping.
 . rust/okf-rs/record-env.sh
 python3 rust/okf-rs/gen_inputs.py > rust/okf-rs/inputs.jsonl
 rust-anything record rust/okf-rs --count 0 --inputs rust/okf-rs/inputs.jsonl --pin-clock
-python3 rust/tools/kc_generated.py rust/okf-rs
+cargo run --quiet --manifest-path rust/tools/Cargo.toml -- generated rust/okf-rs
 rust-anything build rust/okf-rs
 rust-anything diff rust/okf-rs
 python3 rust/okf-rs/kc_verify_okf.py
-python3 rust/tools/kc_generated.py --check rust/okf-rs
+cargo run --quiet --manifest-path rust/tools/Cargo.toml -- generated --check rust/okf-rs
 rust-anything gate rust/okf-rs --json
 ```
 

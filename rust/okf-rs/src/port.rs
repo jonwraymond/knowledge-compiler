@@ -15,7 +15,7 @@
 //! `OKFParseError` exception (a `ValueError` subclass in the source) and
 //! converts Python `datetime`/`date` objects to the internal JSON markers
 //! `{"$datetime": ...}` / `{"$date": ...}` (and back for
-//! `parse_iso_datetime`). `rust/tools/kc_generated.py` supplies the `Path`
+//! `parse_iso_datetime`). `rust/tools` (`kc-tools generated`) supplies the `Path`
 //! marker additions to `src/pyconv.rs` and the Python shim, plus the license
 //! header.
 

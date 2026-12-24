@@ -657,7 +657,6 @@ def path_cases() -> None:
     home = Path(os.environ.get("OKF_RECORD_HOME", str(PARENT / "okf-record-home")))
     bundle = str(home / "okf-fixtures" / "bundle")
     index = str(home / "okf-fixtures" / "bundle" / "index.md")
-    note_a = str(home / "okf-fixtures" / "bundle" / "notes" / "a.md")
 
     # Plain string Path parameters record the AttributeError contract, except
     # the external cases that return before any Path method is called.

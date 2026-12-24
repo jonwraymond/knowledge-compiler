@@ -28,7 +28,6 @@ import zipfile
 from pathlib import Path
 
 from docx import Document
-from docx.shared import Inches
 from openpyxl import Workbook
 from pptx import Presentation
 from pptx.util import Inches as PptxInches

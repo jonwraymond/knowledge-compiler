@@ -38,7 +38,7 @@ For every unit:
 
 **Value-level vs type-name-level evidence**
 - Gate `behavior 328/328` is type-name level for `Path` results (the recorder driver falls back to `{"$repr": type(v).__name__}` on every run).
-- Direct value-level proof lives in `kc_verify_paths.py` (9/9 exact matches, including real `pathlib.Path` `cwd` arguments).
+- Direct value-level proof lives in `rust/log-tool-failure-rs/tests/path_values.rs` (9/9 exact matches, including real `pathlib.Path` `cwd` arguments).
 - Report both numbers honestly; never claim value-level parity from gate output alone.
 
 **Known-diffs**
@@ -52,7 +52,7 @@ For every unit:
 
 | Unit | Crate | Status | Commit | Gate | Cases | Notes |
 |------|-------|--------|--------|------|-------|-------|
-| `log_tool_failure` | `log-tool-failure-rs` | gated | `9f8fbfa` | 12/12, 328/328 (type), 9/9 value | 328 | Path parity proven via `kc_verify_paths.py`; driver patches non-durable |
+| `log_tool_failure` | `log-tool-failure-rs` | gated | `9f8fbfa` | 12/12, 328/328 (type), 9/9 value | 328 | Path parity proven via `rust/log-tool-failure-rs/tests/path_values.rs`; driver patches non-durable |
 | (next) | — | pending | — | — | — | — |
 
 **Whole-app status**
@@ -70,7 +70,7 @@ For every unit:
 - Wave 1: `sanitize_check`, `vault_query`, `vault_correct`, `extract_source` + `skills/ingest`, `sync_patterns`, `vault_lint`, `okf`, `vault_graph`.
 
 **Evidence sources (never guess)**
-- Gate output, `kc_verify_paths.py` 9/9, `rust-anything report`, commit SHAs, `git ls-remote`, CI job logs.
+- Gate output, `rust/log-tool-failure-rs/tests/path_values.rs` 9/9, `rust-anything report`, commit SHAs, `git ls-remote`, CI job logs.
 - All numbers above were produced by the commands listed in the per-unit procedure and verified on the live tree at the stated commit.
 
 **Safety reminders**

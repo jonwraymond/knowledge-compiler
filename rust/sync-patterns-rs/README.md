@@ -24,7 +24,7 @@ init repo operations.
   PyO3 crates do not both export `PyInit__native`.
 - **Generated bindings patch.** `src/lib.rs` maps `SecurityException` (the
   source's `Exception` subclass) and `FileNotFoundError` to real Python
-  exception classes; `rust/tools/kc_generated.py` supplies the `Path` marker
+  exception classes; `rust/tools` (`kc-tools generated`) supplies the `Path` marker
   additions to `src/pyconv.rs` and the Python shim plus the license header,
   and the `FromPy` Path branch is collapsed to a let-chain.
 - **Path operands.** A plain string passed where the source assumes a `Path`
@@ -50,7 +50,7 @@ init repo operations.
 . rust/sync-patterns-rs/record-env.sh
 python3 rust/sync-patterns-rs/gen_inputs.py > rust/sync-patterns-rs/inputs.jsonl
 rust-anything record rust/sync-patterns-rs --count 0 --inputs rust/sync-patterns-rs/inputs.jsonl
-python3 rust/tools/kc_generated.py rust/sync-patterns-rs
+cargo run --quiet --manifest-path rust/tools/Cargo.toml -- generated rust/sync-patterns-rs
 rust-anything build rust/sync-patterns-rs
 rust-anything diff rust/sync-patterns-rs
 python3 rust/sync-patterns-rs/kc_verify_sync_patterns.py

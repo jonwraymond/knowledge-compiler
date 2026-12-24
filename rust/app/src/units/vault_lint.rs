@@ -312,7 +312,6 @@ fn print_report(results: &Value, auto_fix: bool, strict: bool) {
 
 fn run_impl() -> Option<ExitCode> {
     let args: Vec<OsString> = common::after_command();
-    let mut vault_arg: Option<String> = None;
     let mut auto_fix = false;
     let mut migrate_sources = false;
     let mut migrate_v03 = false;
@@ -373,7 +372,7 @@ fn run_impl() -> Option<ExitCode> {
     if positionals.len() > 1 {
         return None;
     }
-    vault_arg = positionals.into_iter().next();
+    let vault_arg = positionals.into_iter().next();
     let _ = actor;
     if approve_human.is_some() || apply_manifest.is_some() {
         return None;

@@ -165,10 +165,10 @@ pub fn expanduser(path: &str) -> String {
         }
         return path.to_string();
     }
-    if let Some(rest) = path.strip_prefix("~/") {
-        if let Ok(home) = std::env::var("HOME") {
-            return format!("{}/{}", home.trim_end_matches('/'), rest);
-        }
+    if let Some(rest) = path.strip_prefix("~/")
+        && let Ok(home) = std::env::var("HOME")
+    {
+        return format!("{}/{}", home.trim_end_matches('/'), rest);
     }
     path.to_string()
 }
@@ -200,19 +200,6 @@ pub fn py_resolve_path(raw: &str) -> std::path::PathBuf {
         std::env::current_dir().unwrap_or_default().join(path)
     };
     std::fs::canonicalize(&absolute).unwrap_or_else(|_| lexical_clean(&absolute))
-}
-
-/// Python `int(text)` for decimal/underscored integers, clamping to i64 for very large values.
-pub fn parse_py_int(text: &str) -> Option<i64> {
-    let cleaned = text.trim().replace('_', "");
-    if cleaned.is_empty() {
-        return None;
-    }
-    if let Ok(v) = cleaned.parse::<i64>() {
-        return Some(v);
-    }
-    // Values outside i64 are left to the Python fallback.
-    None
 }
 
 /// Python `int(text)` for decimal integers, clamping values outside i64 to the nearest bound.
@@ -253,7 +240,7 @@ fn is_py_printable(c: char) -> bool {
     if cp < 0x20 || (0x7f..=0x9f).contains(&cp) {
         return false;
     }
-    matches!(
+    !matches!(
         cp,
         0xa0 | 0xad | 0x1680 | 0x180e
             | 0x2000..=0x200f
@@ -269,7 +256,7 @@ fn is_py_printable(c: char) -> bool {
             | 0x1d173..=0x1d17a
             | 0xe0001
             | 0xe0020..=0xe007f
-    ) == false
+    )
 }
 
 /// Python `repr()` of a string.

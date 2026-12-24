@@ -30,7 +30,6 @@ the real `AttributeError` / `TypeError` contracts for path-taking functions
 
 from __future__ import annotations
 
-import datetime
 import hashlib
 import json
 import os
@@ -58,9 +57,6 @@ def main() -> int:
     share_target = str(home / "share-target")
     pull_src = str(home / "pull-src")
     pull_dest = str(home / "pull-dest")
-    new_repo = str(home / "new-repo")
-    empty_vault = str(home / "empty-vault")
-    nested = str(home / "nested" / "a" / "b")
     gitrepo = str(home / "gitrepo")
 
     # get_plugin_data_dir

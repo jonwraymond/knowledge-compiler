@@ -376,8 +376,11 @@ def default_log_checks(tree: Path, original: Any, rust: Any) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text("".join(json.dumps(r) + "\n" for r in records), encoding="utf-8")
 
-    share = lambda h: h / ".local" / "share" / "knowledge-compiler" / "logs" / "error_traces.jsonl"
-    state = lambda h: h / ".local" / "state" / "knowledge-compiler" / "logs" / "error_traces.jsonl"
+    def share(h):
+        return h / ".local" / "share" / "knowledge-compiler" / "logs" / "error_traces.jsonl"
+
+    def state(h):
+        return h / ".local" / "state" / "knowledge-compiler" / "logs" / "error_traces.jsonl"
 
     setup("home-local-share", {}, lambda h: write_log(share(h), [{"tool_name": "a", "error": "one"}]))
     setup("home-local-share-and-state", {}, lambda h: (

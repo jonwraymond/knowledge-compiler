@@ -18,7 +18,6 @@ fn marker_to_path(value: &Value) -> Option<PathBuf> {
 
 fn run_impl() -> Option<ExitCode> {
     let args: Vec<OsString> = common::after_command();
-    let mut fact: Option<String> = None;
     let mut stale: Option<String> = None;
     let mut target: Option<String> = None;
     let mut replacement: Option<String> = None;
@@ -68,8 +67,7 @@ fn run_impl() -> Option<ExitCode> {
     if positionals.len() > 1 {
         return None;
     }
-    fact = positionals.into_iter().next();
-    let fact = match fact {
+    let fact = match positionals.into_iter().next() {
         Some(f) if !f.trim().is_empty() => f,
         _ => return None,
     };
@@ -80,10 +78,7 @@ fn run_impl() -> Option<ExitCode> {
             Ok(v) => v,
             Err(_) => return None,
         };
-        match marker_to_path(&found) {
-            Some(p) => p,
-            None => return None,
-        }
+        marker_to_path(&found)?
     };
     let root_str = vault_root.to_string_lossy().into_owned();
     let valid = vault_root.is_dir() && vault_root.join("wiki").is_dir();

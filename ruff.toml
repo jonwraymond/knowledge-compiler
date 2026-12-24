@@ -1,2 +1,8 @@
+# Recorded replay fixtures (`rust/app-cases`) and rust-anything's generated
+# driver directories are program output, not maintained source: the fixtures
+# deliberately contain Python with `[..]` placeholders and broken syntax.
+# ruff reads this file, not `[tool.ruff]` in pyproject.toml.
+extend-exclude = ["rust/app-cases", "rust/*/.rust-anything"]
+
 [lint]
 select = ["E4", "E7", "E9", "F"]

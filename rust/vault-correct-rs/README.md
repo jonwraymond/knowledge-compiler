@@ -60,7 +60,7 @@ rust-anything gate .     # fmt, clippy, tests, unsafe, API, diff
   proves `--apply` results and the written trees on fresh copies, including
   a second idempotent apply.
 - **Generated bindings patch.** `src/lib.rs` imports `Value` for Value
-  parameters; `kc_generated.py` adds the `Path` marker branches.
+  parameters; `kc-tools generated` adds the `Path` marker branches.
 
 ## Proof
 
@@ -69,7 +69,7 @@ rust-anything gate .     # fmt, clippy, tests, unsafe, API, diff
 python3 rust/vault-correct-rs/gen_inputs.py > rust/vault-correct-rs/inputs.jsonl
 rust-anything record rust/vault-correct-rs --count 0 --inputs rust/vault-correct-rs/inputs.jsonl
 rust-anything refresh rust/vault-correct-rs
-python3 rust/tools/kc_generated.py rust/vault-correct-rs
+cargo run --quiet --manifest-path rust/tools/Cargo.toml -- generated rust/vault-correct-rs
 rust-anything build rust/vault-correct-rs
 rust-anything diff rust/vault-correct-rs
 python3 rust/vault-correct-rs/kc_verify_vault_correct.py

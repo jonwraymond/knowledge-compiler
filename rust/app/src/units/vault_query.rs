@@ -39,7 +39,6 @@ fn resolve_vault(explicit: Option<&str>) -> PathBuf {
 
 fn run_impl() -> Option<ExitCode> {
     let args: Vec<OsString> = common::after_command();
-    let mut query: Option<String> = None;
     let mut vault: Option<String> = None;
     let mut limit_raw: Option<String> = None;
     let mut include_raw = false;
@@ -83,8 +82,7 @@ fn run_impl() -> Option<ExitCode> {
     if positionals.len() > 1 {
         return None;
     }
-    query = positionals.into_iter().next();
-    let query = query.unwrap_or_default();
+    let query = positionals.into_iter().next().unwrap_or_default();
     let limit = match &limit_raw {
         Some(raw) => {
             let parsed = common::parse_py_int_saturating(raw)?;

@@ -50,7 +50,7 @@ rust-anything gate .     # fmt, clippy, tests, unsafe, API, diff
   by `json.dumps`, which agrees for the fixture targets.
 - **Generated bindings patch.** `src/lib.rs` maps `Value` parameters and
   `src/pyconv.rs` becomes a let-chain for clippy via
-  `rust/tools/kc_generated.py`; `main` stays Python.
+  `rust/tools` (`kc-tools generated`); `main` stays Python.
 
 ## Proof
 
@@ -59,7 +59,7 @@ rust-anything gate .     # fmt, clippy, tests, unsafe, API, diff
 python3 rust/sanitize-check-rs/gen_inputs.py > rust/sanitize-check-rs/inputs.jsonl
 rust-anything record rust/sanitize-check-rs --count 0 --inputs rust/sanitize-check-rs/inputs.jsonl
 rust-anything refresh rust/sanitize-check-rs
-python3 rust/tools/kc_generated.py rust/sanitize-check-rs
+cargo run --quiet --manifest-path rust/tools/Cargo.toml -- generated rust/sanitize-check-rs
 rust-anything build rust/sanitize-check-rs
 rust-anything diff rust/sanitize-check-rs
 python3 rust/sanitize-check-rs/kc_verify_sanitize_check.py

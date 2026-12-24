@@ -51,7 +51,7 @@ rust-anything gate .     # fmt, clippy, tests, unsafe, API, diff
   results are sorted by relative POSIX path. Fixture paths are rebuilt under
   the synthetic HOME by `record-env.sh`.
 - **Generated bindings patch.** `src/lib.rs` imports `Value` for the Value
-  parameters; `kc_generated.py` adds the `Path` marker branches. `main` stays
+  parameters; `kc-tools generated` adds the `Path` marker branches. `main` stays
   Python.
 
 ## Proof
@@ -61,7 +61,7 @@ rust-anything gate .     # fmt, clippy, tests, unsafe, API, diff
 python3 rust/vault-query-rs/gen_inputs.py > rust/vault-query-rs/inputs.jsonl
 rust-anything record rust/vault-query-rs --count 0 --inputs rust/vault-query-rs/inputs.jsonl
 rust-anything refresh rust/vault-query-rs
-python3 rust/tools/kc_generated.py rust/vault-query-rs
+cargo run --quiet --manifest-path rust/tools/Cargo.toml -- generated rust/vault-query-rs
 rust-anything build rust/vault-query-rs
 rust-anything diff rust/vault-query-rs
 python3 rust/vault-query-rs/kc_verify_vault_query.py

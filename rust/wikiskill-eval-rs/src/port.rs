@@ -10,7 +10,7 @@
 //! `init_vault_rs::init_templates` supplies the `skill-impact.md` template,
 //! and `fancy-regex` matches Python's `re` patterns. `main` stays in Python.
 //! `src/lib.rs` maps `FileNotFoundError` (added after `rust-anything
-//! refresh`); `rust/tools/kc_generated.py` supplies the `Path` marker
+//! refresh`); `rust/tools` (`kc-tools generated`) supplies the `Path` marker
 //! additions to `src/pyconv.rs` and the Python shim.
 
 #![forbid(unsafe_code)]

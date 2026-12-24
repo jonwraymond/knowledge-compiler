@@ -26,7 +26,7 @@ append, and `evaluate_skill_update`.
   (>200 lines) and the `n=2` / `lineterm=""` formatting; the summary
   truncates after 60 diff lines.
 - **Generated bindings patch.** `src/lib.rs` maps `FileNotFoundError` to a
-  real Python exception class; `rust/tools/kc_generated.py` supplies the
+  real Python exception class; `rust/tools` (`kc-tools generated`) supplies the
   `Path` marker additions to `src/pyconv.rs` and the Python shim plus the
   license header, and the `FromPy` Path branch is collapsed to a let-chain
   for clippy.
@@ -48,7 +48,7 @@ append, and `evaluate_skill_update`.
 . rust/wikiskill-eval-rs/record-env.sh
 python3 rust/wikiskill-eval-rs/gen_inputs.py > rust/wikiskill-eval-rs/inputs.jsonl
 rust-anything record rust/wikiskill-eval-rs --count 0 --inputs rust/wikiskill-eval-rs/inputs.jsonl
-python3 rust/tools/kc_generated.py rust/wikiskill-eval-rs
+cargo run --quiet --manifest-path rust/tools/Cargo.toml -- generated rust/wikiskill-eval-rs
 rust-anything build rust/wikiskill-eval-rs
 rust-anything diff rust/wikiskill-eval-rs
 python3 rust/wikiskill-eval-rs/kc_verify_wikiskill_eval.py
